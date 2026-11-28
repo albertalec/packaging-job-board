@@ -1,17 +1,16 @@
 {
-  "ingestedAt": "2026-11-27T20:53:22.335Z",
-  "total": 26,
+  "ingestedAt": "2026-11-28T19:43:32.205Z",
+  "total": 25,
   "stats": {
-    "scanned": 4957,
-    "classifierPass": 39,
-    "kept": 26,
+    "scanned": 4736,
+    "classifierPass": 36,
+    "kept": 25,
     "classifierDrops": {
-      "not a BCM/DR role": 3953,
-      "product/SRE resilience noise": 77,
-      "off-target function": 238,
-      "generic IT title": 568,
-      "manufacturing capacity resiliency": 67,
-      "insurance underwriting": 15
+      "not a BCM/DR role": 3802,
+      "generic IT title": 518,
+      "off-target function": 239,
+      "product/SRE resilience noise": 74,
+      "manufacturing capacity resiliency": 67
     }
   },
   "jobs": [
@@ -23,8 +22,8 @@
       "companySlug": "jpmorgan-chase",
       "title": "Securities Services Operations Resiliency Manager, Vice President",
       "department": null,
-      "location": "United States",
-      "state": null,
+      "location": "New York, NY, United States",
+      "state": "NY",
       "remote": false,
       "postedAt": "2026-11-27",
       "applyUrl": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811913",
@@ -464,24 +463,6 @@
       "salary": null,
       "niche": null,
       "source": "greenhouse"
-    },
-    {
-      "id": "freddie-mac-10b52bac15840fe4",
-      "sourceId": "/job/McLean-VA/Operational-Resilience-Senior-Analyst_JR17788",
-      "hash": "10b52bac15840fe4",
-      "company": "Freddie Mac",
-      "companySlug": "freddie-mac",
-      "title": "Operational Resilience Senior Analyst",
-      "department": null,
-      "location": "McLean, VA",
-      "state": "VA",
-      "remote": false,
-      "postedAt": "Posted 4 Days Ago",
-      "applyUrl": "https://freddiemac.wd5.myworkdayjobs.com/External/job/McLean-VA/Operational-Resilience-Senior-Analyst_JR17788",
-      "description": "Operational Resilience Senior Analyst",
-      "salary": null,
-      "niche": "finance",
-      "source": "workday"
     }
   ],
   "reports": [
@@ -548,16 +529,12 @@
     {
       "company": "Morgan Stanley",
       "ats": "workday",
-      "scanned": 144,
+      "scanned": 0,
       "classifierPass": 0,
       "kept": 0,
       "fetched": 0,
-      "classifierDrops": {
-        "not a BCM/DR role": 121,
-        "product/SRE resilience noise": 4,
-        "off-target function": 4,
-        "generic IT title": 15
-      }
+      "classifierDrops": {},
+      "error": "Workday Morgan Stanley 429 https://ms.wd5.myworkdayjobs.com/wday/cxs/ms/External/jobs"
     },
     {
       "company": "Capital One",
@@ -592,25 +569,29 @@
     {
       "company": "TD Bank",
       "ats": "workday",
-      "scanned": 179,
-      "classifierPass": 4,
+      "scanned": 178,
+      "classifierPass": 3,
       "kept": 0,
-      "fetched": 4,
+      "fetched": 3,
       "classifierDrops": {
-        "not a BCM/DR role": 152,
+        "not a BCM/DR role": 153,
         "generic IT title": 19,
-        "off-target function": 4
+        "off-target function": 3
       }
     },
     {
       "company": "BMO",
       "ats": "workday",
-      "scanned": 0,
-      "classifierPass": 0,
+      "scanned": 78,
+      "classifierPass": 1,
       "kept": 0,
-      "fetched": 0,
-      "classifierDrops": {},
-      "error": "Workday BMO 429 https://bmo.wd3.myworkdayjobs.com/wday/cxs/bmo/External/jobs"
+      "fetched": 1,
+      "classifierDrops": {
+        "not a BCM/DR role": 67,
+        "generic IT title": 2,
+        "off-target function": 6,
+        "product/SRE resilience noise": 2
+      }
     },
     {
       "company": "PayPal",
@@ -625,14 +606,14 @@
     {
       "company": "JPMorgan Chase",
       "ats": "oracle",
-      "scanned": 322,
-      "classifierPass": 30,
+      "scanned": 321,
+      "classifierPass": 28,
       "kept": 21,
-      "fetched": 30,
+      "fetched": 28,
       "classifierDrops": {
-        "not a BCM/DR role": 202,
+        "not a BCM/DR role": 207,
         "off-target function": 15,
-        "generic IT title": 58,
+        "generic IT title": 54,
         "product/SRE resilience noise": 17
       }
     },
@@ -644,8 +625,8 @@
       "kept": 1,
       "fetched": 1,
       "classifierDrops": {
-        "not a BCM/DR role": 131,
-        "off-target function": 10,
+        "not a BCM/DR role": 132,
+        "off-target function": 9,
         "generic IT title": 7,
         "product/SRE resilience noise": 4,
         "manufacturing capacity resiliency": 1
@@ -689,8 +670,8 @@
       "kept": 1,
       "fetched": 1,
       "classifierDrops": {
-        "not a BCM/DR role": 72,
-        "off-target function": 8,
+        "not a BCM/DR role": 71,
+        "off-target function": 9,
         "generic IT title": 4,
         "manufacturing capacity resiliency": 1,
         "product/SRE resilience noise": 2
@@ -699,14 +680,12 @@
     {
       "company": "Travelers",
       "ats": "workday",
-      "scanned": 58,
+      "scanned": 0,
       "classifierPass": 0,
       "kept": 0,
       "fetched": 0,
-      "classifierDrops": {
-        "not a BCM/DR role": 46,
-        "generic IT title": 12
-      }
+      "classifierDrops": {},
+      "error": "Workday Travelers 429 https://travelers.wd5.myworkdayjobs.com/wday/cxs/travelers/External/jobs"
     },
     {
       "company": "AIG",
@@ -764,13 +743,13 @@
     {
       "company": "Waymo",
       "ats": "greenhouse",
-      "scanned": 356,
+      "scanned": 354,
       "classifierPass": 2,
       "kept": 2,
       "fetched": 2,
       "classifierDrops": {
-        "generic IT title": 56,
-        "not a BCM/DR role": 282,
+        "generic IT title": 55,
+        "not a BCM/DR role": 281,
         "off-target function": 9,
         "product/SRE resilience noise": 5,
         "manufacturing capacity resiliency": 2
@@ -791,28 +770,22 @@
     {
       "company": "The Hartford",
       "ats": "workday",
-      "scanned": 68,
+      "scanned": 0,
       "classifierPass": 0,
       "kept": 0,
       "fetched": 0,
-      "classifierDrops": {
-        "not a BCM/DR role": 37,
-        "generic IT title": 15,
-        "insurance underwriting": 15,
-        "product/SRE resilience noise": 1
-      }
+      "classifierDrops": {},
+      "error": "Workday The Hartford 429 https://thehartford.wd5.myworkdayjobs.com/wday/cxs/thehartford/Careers_External/jobs"
     },
     {
       "company": "Freddie Mac",
       "ats": "workday",
-      "scanned": 19,
-      "classifierPass": 1,
-      "kept": 1,
-      "fetched": 1,
-      "classifierDrops": {
-        "not a BCM/DR role": 13,
-        "generic IT title": 5
-      }
+      "scanned": 0,
+      "classifierPass": 0,
+      "kept": 0,
+      "fetched": 0,
+      "classifierDrops": {},
+      "error": "Workday Freddie Mac 429 https://freddiemac.wd5.myworkdayjobs.com/wday/cxs/freddiemac/External/jobs"
     },
     {
       "company": "Horizon Blue Cross Blue Shield of New Jersey",
@@ -837,12 +810,12 @@
     {
       "company": "Roche",
       "ats": "workday",
-      "scanned": 49,
+      "scanned": 51,
       "classifierPass": 0,
       "kept": 0,
       "fetched": 0,
       "classifierDrops": {
-        "not a BCM/DR role": 43,
+        "not a BCM/DR role": 45,
         "generic IT title": 4,
         "product/SRE resilience noise": 1,
         "off-target function": 1
@@ -878,12 +851,12 @@
     {
       "company": "SpaceX",
       "ats": "greenhouse",
-      "scanned": 2890,
+      "scanned": 2891,
       "classifierPass": 0,
       "kept": 0,
       "fetched": 0,
       "classifierDrops": {
-        "not a BCM/DR role": 2298,
+        "not a BCM/DR role": 2299,
         "generic IT title": 356,
         "off-target function": 132,
         "manufacturing capacity resiliency": 63,
@@ -998,12 +971,12 @@
     {
       "company": "Navy Federal Credit Union",
       "ats": "oracle",
-      "scanned": 63,
+      "scanned": 54,
       "classifierPass": 0,
       "kept": 0,
       "fetched": 0,
       "classifierDrops": {
-        "not a BCM/DR role": 62,
+        "not a BCM/DR role": 53,
         "off-target function": 1
       }
     },

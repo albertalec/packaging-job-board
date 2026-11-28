@@ -1,74 +1,20 @@
 {
-  "ingestedAt": "2026-11-27T20:48:40.860Z",
-  "total": 29,
+  "ingestedAt": "2026-11-28T19:39:49.738Z",
+  "total": 15,
   "stats": {
-    "scanned": 2820,
-    "classifierPass": 44,
-    "kept": 29,
+    "scanned": 1699,
+    "classifierPass": 20,
+    "kept": 15,
     "classifierDrops": {
-      "not a packaging role": 2107,
-      "warehouse/ops title": 122,
-      "off-target function": 522,
-      "plant process engineering": 17,
-      "semiconductor/electronics packaging": 7,
+      "warehouse/ops title": 89,
+      "not a packaging role": 1142,
+      "off-target function": 427,
+      "plant process engineering": 14,
+      "semiconductor/electronics packaging": 6,
       "electronics/mechanical packaging": 1
     }
   },
   "jobs": [
-    {
-      "id": "campbells-d00780de78bac2f6",
-      "sourceId": "/job/USA---NJ---Camden/Packaging-Engineer_Req-69622",
-      "hash": "d00780de78bac2f6",
-      "company": "Campbell's",
-      "companySlug": "campbells",
-      "title": "Packaging Engineer",
-      "department": null,
-      "location": "USA - NJ - Camden",
-      "state": "NJ",
-      "remote": false,
-      "postedAt": "Posted 7 Days Ago",
-      "applyUrl": "https://campbellsoup.wd5.myworkdayjobs.com/ExternalCareers_GlobalSite/job/USA---NJ---Camden/Packaging-Engineer_Req-69622",
-      "description": "Packaging Engineer",
-      "salary": null,
-      "niche": "food-beverage",
-      "source": "workday"
-    },
-    {
-      "id": "campbells-296b407f97e13ac4",
-      "sourceId": "/job/USA---NJ---Camden/Packaging-Engineer-Co-Op_Req-68753",
-      "hash": "296b407f97e13ac4",
-      "company": "Campbell's",
-      "companySlug": "campbells",
-      "title": "Packaging Engineer Co-Op",
-      "department": null,
-      "location": "USA - NJ - Camden",
-      "state": "NJ",
-      "remote": false,
-      "postedAt": "Posted 30+ Days Ago",
-      "applyUrl": "https://campbellsoup.wd5.myworkdayjobs.com/ExternalCareers_GlobalSite/job/USA---NJ---Camden/Packaging-Engineer-Co-Op_Req-68753",
-      "description": "Packaging Engineer Co-Op",
-      "salary": null,
-      "niche": "food-beverage",
-      "source": "workday"
-    },
-    {
-      "id": "campbells-c1fb01aaf2f9de48",
-      "sourceId": "/job/USA---NJ---Camden/Packaging-Engineer-Co-Op_Req-68221",
-      "hash": "c1fb01aaf2f9de48",
-      "company": "Campbell's",
-      "companySlug": "campbells",
-      "title": "Packaging Engineer Co-Op",
-      "department": null,
-      "location": "USA - NJ - Camden",
-      "state": "NJ",
-      "remote": false,
-      "postedAt": "Posted 30+ Days Ago",
-      "applyUrl": "https://campbellsoup.wd5.myworkdayjobs.com/ExternalCareers_GlobalSite/job/USA---NJ---Camden/Packaging-Engineer-Co-Op_Req-68221",
-      "description": "Packaging Engineer Co-Op",
-      "salary": null,
-      "niche": "food-beverage",
-      "source": "workday"
-    },
     {
       "id": "sealed-air-d827d1712729bc1c",
       "sourceId": "https://jobs.sealedair.com/job/Duncan-Electrical-Controls-&-Sustaining-Senior-Engineer-Vertical-Pouch-Packaging-%28VPP%29-SC-29334/1435587800/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
@@ -86,42 +32,6 @@
       "salary": null,
       "niche": "food-beverage",
       "source": "successfactors"
-    },
-    {
-      "id": "autoliv-508bca4710ac964d",
-      "sourceId": "176f61f1-f4dd-4c31-817b-8cc03fd9b482",
-      "hash": "508bca4710ac964d",
-      "company": "Autoliv",
-      "companySlug": "autoliv",
-      "title": "Packaging Lead Engineer",
-      "department": null,
-      "location": "Ogden, Autoliv Americas - AAM, 84401, US",
-      "state": "UT",
-      "remote": false,
-      "postedAt": "2026-02-10T16:37:28-05:00",
-      "applyUrl": "https://careerunitedstates.autoliv.com/jobs/7208186-packaging-lead-engineer",
-      "description": "Packaging Lead Engineer\n\nIn this role you will be responsible for setting up the enterprise packaging strategy and technology roadmap while leading a group of engineers.\n\nDevelop, implement, and maintain comprehensive process standards and documentation to support all end-to-end packaging business and engineering workflows.\n\nEstablish packaging standards and lead execution of automation, returnable, and expendable plans while setting the standard on how Autoliv will achieve cost, quality, and sustainability goals. Assign workload to a team of engineers for new launch.\n\nShould you be interested in overseeing these tasks and aiming for enhanced performance standards, your role will involve :\n\nWhat you'll do\n\n• Establish and maintain packaging standards for automation, returnable, and expendable execution; publish controlled specifications and playbooks\n\n• Lead governance for exceptions/waivers; chair the standards review board and manage change control (ECO/ECN)\n\n• Define common footprints and automation execution standards; align with safety/quality and sustainability requirements.\n\n• Own enterprise packaging data architecture and tools (spec/PFEP, cartonization, labeling, image vaults): governance, permissions, and data-quality SLAs.\n\n• Standardize master data (part-to-pack links, dunnage IDs, test results, sustainability attributes) and audit routines; lead training and adoption.\n\n• Select/administer cartonization and labeling systems (GS1/AIAG compliant), including template libraries and formal change control.\n\n• Set/enforce ID standards (serialization, barcode/QR/RFID), labeling, and traceability checkpoints (ship/receive scans, gate checks).\n\n• Own the portfolio/roadmap for packaging materials, formats, and automation; prioritize pilots with success criteria and scale proven solutions.\n\n• Conduct market/technology scouting; partner with suppliers/startups to mature innovations into standards.\n\n• Develop KPIs/dashboards; monitor compliance and drive corrective actions with site leaders.\n\n• Mentor regional teams; build capability via training, playbooks, and office hours\n\n• Lead and set workload for a team of packaging engineers for new model launch and serialization projects\n\nWhat is required\n\n• BS in Packaging Engineering (preferred) or ME/IE\n\n• 7–10+ years in packaging or logistics engineering, including multi-site standards/systems ownership in automotive/Tier-1 or similar high-volume manufacturing.\n\n• Hands-on with PFEP/spec databases, cartonization (TOPS/Cape or WMS-native), labeling, and GS1/AIAG compliance.\n\n• Experience integrating packaging data with ERP/PLM/WMS (e.g., SAP/Oracle; Teamcenter/Windchill); strong Excel/BI; familiarity with APIs/MDM concepts.\n\n• Working knowledge of ISTA/ASTM transit testing, load-securement, and sustainability/EPR considerations.\n\n• CAD & Packaging: SolidWorks/NX/CATIA; ArtiosCAD for corrugated/dunnage; read drawings, GD&T, basic tolerance stacks.\n\nWhat’s in it for you\n\n• Attractive compensation package\n\n• Recognition awards, company events, family events, university discount options and many more perks.\n\n• Gender Pay Equality\n\nEqual opportunity employer\n\nAutoliv is proud to be an equal opportunity employer. Autoliv does not discriminate in any aspect of employment based on race, color, religion, national origin, ancestry, gender, sexual orientation, gender identify and/or expression, age, disability, or any other characteristic protected by federal, state, or local employment discrimination laws where Autoliv does business.",
-      "salary": null,
-      "niche": "automotive",
-      "source": "teamtailor"
-    },
-    {
-      "id": "general-motors-9c7c1ce6c6b1aae8",
-      "sourceId": "/job/Detroit-Michigan-United-States-of-America/Packaging-Engineer_JR-202624381",
-      "hash": "9c7c1ce6c6b1aae8",
-      "company": "General Motors",
-      "companySlug": "general-motors",
-      "title": "Packaging Engineer",
-      "department": null,
-      "location": "Detroit, Michigan, United States of America",
-      "state": "MI",
-      "remote": false,
-      "postedAt": "Posted 4 Days Ago",
-      "applyUrl": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Detroit-Michigan-United-States-of-America/Packaging-Engineer_JR-202624381",
-      "description": "Packaging Engineer",
-      "salary": null,
-      "niche": "automotive",
-      "source": "workday"
     },
     {
       "id": "sealed-air-81f35d88b21eb576",
@@ -142,82 +52,6 @@
       "source": "successfactors"
     },
     {
-      "id": "amazon-2fa0af544f9d6b37",
-      "sourceId": "10608439",
-      "hash": "2fa0af544f9d6b37",
-      "company": "Amazon",
-      "companySlug": "amazon",
-      "title": "Packaging Engineer II, Amazon Leo",
-      "department": "Aerospace MFG Engineer",
-      "location": "Everett, Washington, USA",
-      "state": "WA",
-      "remote": false,
-      "postedAt": "2026-11-19T00:00:00.000Z",
-      "applyUrl": "https://www.amazon.jobs/en/jobs/10608439/packaging-engineer-ii-amazon-leo",
-      "description": "LEO is Amazon’s low Earth orbit satellite broadband network. Its mission is to deliver fast, reliable internet to customers and communities around the world, and we’ve designed the system with the capacity, flexibility, and performance to serve a wide range of customers, from individual households to schools, hospitals, businesses, government agencies, and other organizations operating in locations without reliable connectivity.\n\nExport Control Requirement: Due to applicable export control laws and regulations, candidates must be a U.S. citizen or national, U.S. permanent resident (i.e., current Green Card holder), or lawfully admitted into the U.S. as a refugee or granted asylum.\n\nThe LEO team is looking for an exceptional Packaging Engineer to join our team and drive standardization and efficiency for product packaging in our supply chain. The Packaging Engineer will work closely with Engineering, Global Commodity Management, Supplier Quality Management, and Operations teams in the US and abroad to define efficient, robust, and standardized packaging for our products. You will be a critical escalation path for packaging issues and work closely with partner teams to ensure cross-functional collaboration is effective.\n\nThe team is looking for knowledge in the following fields of focus:\n- Clean room compliant packaging\n- Manufacturing kit packaging\n- Manufacturing shadow form solutions\n- Transportation solutions\n- Labeling and barcoding (including developing supplier standards for labeling/barcoding)\n- Proven strong organizational and problem-solving skills\n- Demonstrated critical thinking capability\n- Enthusiasm for getting “hands on” with your team in collaborative environments\n- Ability to identify risks, develop clear mitigation plans, and communicate effectively to executive stakeholders while handling multiple competing priorities in a fast-paced rapidly evolving environment\n\nKey job responsibilities\n- Partner with operations to identify packaging/labeling defects impacting operations, including safety hazards created by packaging.\n- Manage the development of Packaging concepts with Packaging Vendors and Component part Suppliers, ensuring material conformity and personnel safety.\n- Plan and direct activities concerned with design and development of packaging. Analyze engineering drawings and specifications of product to determine physical characteristics of component, special handling and safety requirements.\n- Create detailed packaging specifications for both components and manufacturing kits, including clean room compliance.\n- Define standard labeling and barcoding specifications and partner with supply chain to drive adoption by suppliers. Monitor adherence to standards and drive corrective actions as appropriate.\n- Scope new technology and/or opportunities in the packaging space.",
-      "salary": null,
-      "niche": "industrial",
-      "source": "amazon"
-    },
-    {
-      "id": "pepsico-730e93dff5db03e2",
-      "sourceId": "478512",
-      "hash": "730e93dff5db03e2",
-      "company": "PepsiCo",
-      "companySlug": "pepsico",
-      "title": "R&D Packaging Sr Principal Engineer",
-      "department": [
-        " R&D"
-      ],
-      "location": "Plano, Texas",
-      "state": "TX",
-      "remote": false,
-      "postedAt": "2026-10-23T20:47:00+0000",
-      "applyUrl": "https://www.pepsicojobs.com/main/jobs/478512",
-      "description": "Overview Job Title: R&D Packaging Sr Principal Engineer Employer: PepsiCo, Inc. Location: 7701 Legacy Drive, Plano, Collin, TX 75024 Responsibilities Food packaging design for multi-layer high barrier rigid containers. Food packaging design for multi-layer high barrier flexible pillow packages. Develop innovative packaging containers to be used in direct food contact applications. Package machine and system design for proprietary filling and sealing rigid canisters. Package machine and system design for conversion of proprietary flexible film-based packages. Conduct acceptance testing and manufacture plant validations of packaging systems and materials. #LI-DNI Qualifications Bachelor's degree (US or Foreign Equivalent) in Packaging Science, Mechanical Engineering, Chemical Engineering and 9 years of experience in packaging and packaging system design and development. Must have nine (9) years of experience developing, writing, and maintaining packaging material specifications. Must have eight (8) years of experience packaging design for multi-layer high barrier rigid containers and flexible film based barrier packs. Must have seven (7) years of experience identifying, analyzing, and improving existing packaging and processes to drive continuous improvement programs and competitive advantage for the business. Must have five (5) years of experience with the following: Packaging system design and development supporting the implementation of new packaging systems into a production environment; overseeing execution of Commissioning – Qualification – Validation processes during commercialization of new packaging technologies; developing project update documentation and updating Senior Management with program progress on a regular basis; identifying new technologies and assessing applicability to deliver differentiated packaging productivity, sustainability and innovation programs; and creating robust business case analysis supporting program justification and program sell in to senior leadership teams. 30% of domestic and international travel required to US, Europe, Asia, and Latin America. Salary: $130,728 - 176,500/ year QUALIFIED APPLICANTS: Visit http://www.pepsicojobs.com and search req ID # 478512 or job title. Click on matching job and follow directions to submit resume. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, protected veteran status, or disability status. PepsiCo is an equal opportunity employer. Minorities/Females/Disability/Protected Veteran. EEO Statement Our Company will consider for employment qualified applicants with criminal histories in a manner consistent with the requirements of the Fair Credit Reporting Act, and all other applicable laws, including but not limited to, San Francisco Police Code Sections 4901-4919, commonly referred to as the San Francisco Fair Chance Ordinance; and Chapter XVII, Article 9 of the Los Angeles Municipal Code, commonly referred to as the Fair Chance Initiative for Hiring Ordinance. All qualified applicants will receive consideration for employment without regard to age, race, color, religion, sex, sexual orientation, gender identity, national origin, protected veteran status, or disability status. PepsiCo is an\n\nEqual Opportunity Employer\n\nFemale / Minority / Disability / Protected Veteran / Sexual Orientation / Gender Identity / Age If you'd like more information about your EEO rights as an applicant under the law, please download the available EEO is the Law & EEO is the Law Supplement documents. View PepsiCo EEO Policy. Please view our Pay Transparency Statement",
-      "salary": null,
-      "niche": "food-beverage",
-      "source": "jibe"
-    },
-    {
-      "id": "pepsico-f8db542f7ba52dd2",
-      "sourceId": "476791",
-      "hash": "f8db542f7ba52dd2",
-      "company": "PepsiCo",
-      "companySlug": "pepsico",
-      "title": "Associate Principal Engineer - Automation Packaging Engineering",
-      "department": [
-        " Supply Chain"
-      ],
-      "location": "Chicago, Illinois; Plano, Texas",
-      "state": "TX",
-      "remote": false,
-      "postedAt": "2026-09-23T17:18:00+0000",
-      "applyUrl": "https://www.pepsicojobs.com/main/jobs/476791",
-      "description": "Overview The Quaker Supply Chain & Transformation Engineering – Automation Engineer is accountable for executing projects aimed at transforming Quaker packaging operations. This role will also assist in development of the multi-year equipment and capital strategy, development & standardization of manufacturing capabilities, leading continuous improvement efforts. This role leads cross-functional collaboration of internal and external partners, as well as headquarters and field stakeholders. Responsibilities Lead scope development, design recommendations, and vendor selection for Quaker packaging projects. Lead continuous improvement and lessons-learned practices. Support project execution for new capacity production lines and productivity projects at 4 Quaker facilities and occasionally contract manufacturers. Develop, manage, and execute equipment installation and start-up plans while supervising outside contractors and vendors. Support development and execution of the multi-year equipment strategy and commercialization for the Quaker fleet across 4 facilities. Support and lead cross-functional teams consisting of Headquarters, Operations, Maintenance, R&D, Equipment Vendors, Systems Integrators, External Engineering and Construction Contractors. Apply Engineering principles to problem solving and managing unexpected changes. Partner with OEMs to continuously improve equipment offerings, upgrades, training, and maintenance initiatives. Supports and encourages knowledge development of peers and partners. Develop into a subject matter expert (SME) for Quaker’s packaging equipment.\n\nCompensation and Benefits\n\nThe expected compensation range for this position is between $93,500 - $156,450. Location confirmed job-related skills, experience, and education will be considered in setting actual starting salary. Your recruiter can share more about the specific salary range during the hiring process. Bonus based on performance and eligibility target payout is 10% of annual salary paid out annually. Paid time off subject to eligibility, including paid parental leave, vacation, sick, and bereavement. In addition to salary, PepsiCo offers a comprehensive benefits package to support our employees and their families, subject to elections and eligibility: Medical, Dental, Vision, Disability, Health, and Dependent Care Reimbursement Accounts, Employee Assistance Program (EAP), Insurance (Accident, Group Legal, Life), Defined Contribution Retirement Plan. Qualifications Adequately manage, communicate and mitigate project risks. BS in Engineering/Science in a relevant field (e.g. Mechanical, Electrical, Chemical, Industrial Engineering). 7+ years of relevant experience Technical Leadership Skills: Scope development Drawing review and approval Design review leadership Development of selection criteria and option evaluation Start-Up, Commissioning, & Post-Commission support of equipment and processes Vendor bid evaluation Strong technical curiosity with a desire to continuously learn. Solid understanding of manufacturing plant operations. Ability to manage multiple simultaneous projects and competing priorities Effective verbal and written communication skills with ability to communicate well to project stakeholders, senior leadership, and cross-functional partners Manufacturing & equipment development experience is preferred Ability to travel up to 40% EEO Statement Our Company will consider for employment qualified applicants with criminal histories in a manner consistent with the requirements of the Fair Credit Reporting Act, and all other applicable laws, including but not limited to, San Francisco Police Code Sections 4901-4919, commonly referred to as the San Francisco Fair Chance Ordinance; and Chapter XVII, Article 9 of the Los Angeles Municipal Code, commonly referred to as the Fair Chance Initiative for Hiring Ordinance. All qualified applicants will receive consideration for employment without regard to age, race, color, religion, sex, sexual orientation, gender identity, national origin, protected veteran status, or disability status. PepsiCo is an\n\nEqual Opportunity Employer\n\nFemale / Minority / Disability / Protected Veteran / Sexual Orientation / Gender Identity / Age If you'd like more information about your EEO rights as an applicant under the law, please download the available EEO is the Law & EEO is the Law Supplement documents. View PepsiCo EEO Policy. Please view our Pay Transparency Statement.",
-      "salary": null,
-      "niche": "food-beverage",
-      "source": "jibe"
-    },
-    {
-      "id": "unilever-453a5ee37bd1eb85",
-      "sourceId": "/job/Hoboken-US-HQ/Packaging-Manager-North-America---Rigids--PCR---Global-Molds-SME_R-1189586",
-      "hash": "453a5ee37bd1eb85",
-      "company": "Unilever",
-      "companySlug": "unilever",
-      "title": "Packaging Manager North America – Rigids, PCR & Global Molds SME",
-      "department": null,
-      "location": "Hoboken US HQ, United States of America",
-      "state": null,
-      "remote": false,
-      "postedAt": "Posted 10 Days Ago",
-      "applyUrl": "https://unilever.wd3.myworkdayjobs.com/Unilever_Experienced_Professionals/job/Hoboken-US-HQ/Packaging-Manager-North-America---Rigids--PCR---Global-Molds-SME_R-1189586",
-      "description": "Earlier this year, Unilever announced an agreement to combine its Foods business with McCormick & Company, creating a scaled global flavor powerhouse. The proposed combination would bring together iconic Foods brands, including Hellmann’s and Knorr, with McCormick’s portfolio to create a global leader across spices, seasonings, condiments and complementary food categories, supported by strong retail and foodservice platforms. McCormick brings more than 135 years of heritage, a presence in 150+ countries and territories, and a portfolio of trusted brands. The transaction remains subject to regulatory approvals and other customary closing conditions, with completion estimated for mid-2027.\n\nJob Title Packaging Manager North America – Rigids, PCR & Global Molds SME\n\nFunction Procurement\n\nWork Level and Grade WL2C\n\nReports to Packaging Director – North America & Global Rigids Lead, WL3X\n\nScope North America & Global\n\nCountry Location and Worksite Details Hoboken US HQ\n\nJOB PURPOSE\n\nThis role leads procurement for the North America rigid-packaging portfolio and PCR agenda, translating business, portfolio, regulatory and sustainability priorities into a multi-year commercial roadmap across approximately €110+ million managed spend. The role also serves as the Global Molds subject-matter expert, establishing sourcing standards, supplier strategies, should-cost models, asset governance and lifecycle-value approaches across injection and blow-molding applications. In close partnership with R&D, Engineering, Supply Chain, Quality, Finance, Legal, Sustainability, global portfolio teams and markets, the role delivers competitive sourcing, verified recycled-material supply, mold investment and health, innovation, supplier transitions and on-time industrialization.\n\nKEY RESPONSIBILITIES\n\n• Lead, develop and empower the North America Rigids, PCR and Global Molds Procurement team of two FTEs, including this Manager role, with one Assistant Manager reporting directly, responsible for approximately €110+ million managed spend.\n• Own the North America rigid-packaging, PCR and Global Molds procurement portfolio, translating business, growth, regulatory and sustainability priorities into a multi-year category strategy and value-creation roadmap.\n• Develop and execute sourcing strategies informed by resin and feedstock dynamics, conversion economics, should-cost models, supplier capability, regional demand, technology developments and regulatory requirements.\n• Lead supplier selection, negotiation, contracting and performance governance, delivering competitiveness, cash, working capital, innovation, quality, service and resilient supplier capacity.\n• Own the North America PCR sourcing and supplier-development roadmap, securing competitive and scalable recycled-material supply with robust chain-of-custody, certification, traceability, food-contact compliance, quality controls and performance standards.\n• Act as the Global Molds subject-matter expert, setting sourcing and ownership standards, supplier strategies, cost models and governance across mold design, build, qualification, maintenance, health, capacity, refurbishment, replacement and decommissioning.\n• Build strategic partnerships with resin suppliers, converters, recyclers and mold makers to unlock value engineering, specification optimization, technology adoption, cycle-time improvement, circularity and speed to market.\n• Partner with R&D, Engineering, Supply Chain, Quality, Finance, Legal, Sustainability, global portfolio teams and markets to govern mold investment, support innovation and trials, manage supplier transitions and deliver on-time industrialization and launches.\n\nREQUIRED QUALIFICATIONS\n\n• University degree with 7–10 years of relevant experience in Procurement, Supply Chain, Packaging or Engineering within an international FMCG or manufacturing environment, including strategic sourcing responsibility.\n• Demonstrated success leading regional packaging procurement strategies and complex sourcing programs, with experience operating at comparable spend and organizational scale.\n• Deep knowledge of rigid-packaging value chains, injection and blow molding, resins, PCR materials, packaging technologies, recycled-content compliance and circular-economy opportunities.\n• Strong technical and commercial understanding of mold design, manufacture, ownership models, qualification, maintenance, validation, capacity, cost drivers and lifecycle management.\n• Strong strategic-sourcing, negotiation and contracting capability, supported by financial acumen, should-cost modelling, market analysis, price forecasting and supplier-performance management.\n• Enterprise leadership mindset, with the ability to set clear priorities, lead through ambiguity and packaging-market change, balance strategic thinking with execution, build trusted senior stakeholder relationships and develop the Assistant Manager while contributing to broader procurement capability development.\n\nPREFERRED QUALIFICATIONS\n\n• Relevant technical, engineering, packaging or commercial postgraduate qualification.\n• Experience developing PCR supply markets, including certification, chain-of-custody, food-contact, regulatory, traceability, quality and supplier-performance requirements.\n• Experience leading global mold programs, tooling governance, supplier transitions, innovation or change programs across functions and geographies.\n\nWe welcome applicants from all walks of life and are committed to creating an environment where everyone can thrive/succeed. All applicants will receive fair and respectful consideration, and we actively support the growth and development of every employee.\n\nWe are committed to making reasonable adjustments to provide a positive, barrier-free recruitment journey. Should you require additional information or reasonable adjustments to allow you to present your best self during this process, please contact your Talent Partner.\n\n------------------------------------\n\nAt Unilever, inclusion is at the heart of everything we do . We welcome applicants from all walks of life and are committed to creating an environment where everyone can thrive/succeed. All applicants will receive fair and respectful consideration, and we actively support the growth and development of every employee.\n\nUnilever is an Equal Opportunity Employer/Protected Veterans/Persons with Disabilities.\n\nFor more information on your federal rights, please see Know Your Rights: Workplace Discrimination is Illegal\n\nEmployment is subject to verification of pre-screening tests, which may include drug screening, background check, credit check and DMV check.\n\nIf you are an individual with a disability in need of assistance at any time during our recruitment process, please contact us at NA.Accommodations@unilever.com . Please note: This email is reserved for individuals with disabilities in need of assistance and is not a means of inquiry about positions or application statuses. The Protected Veterans or Individuals with Disabilities AAP narratives are available for inspection by any employee or applicant for employment Monday through Friday during normal business hours at establishment.",
-      "salary": null,
-      "niche": "cpg",
-      "source": "workday"
-    },
-    {
       "id": "mars-757d841813858a0d",
       "sourceId": "MARSGLOBALR169636EXTERNALENGLOBAL",
       "hash": "757d841813858a0d",
@@ -234,6 +68,24 @@
       "salary": null,
       "niche": "food-beverage",
       "source": "phenom"
+    },
+    {
+      "id": "amazon-2fa0af544f9d6b37",
+      "sourceId": "10608439",
+      "hash": "2fa0af544f9d6b37",
+      "company": "Amazon",
+      "companySlug": "amazon",
+      "title": "Packaging Engineer II, Amazon Leo",
+      "department": "Aerospace MFG Engineer",
+      "location": "Everett, Washington, USA",
+      "state": "WA",
+      "remote": false,
+      "postedAt": "2026-11-19T00:00:00.000Z",
+      "applyUrl": "https://www.amazon.jobs/en/jobs/10608439/packaging-engineer-ii-amazon-leo",
+      "description": "LEO is Amazon’s low Earth orbit satellite broadband network. Its mission is to deliver fast, reliable internet to customers and communities around the world, and we’ve designed the system with the capacity, flexibility, and performance to serve a wide range of customers, from individual households to schools, hospitals, businesses, government agencies, and other organizations operating in locations without reliable connectivity.\n\nExport Control Requirement: Due to applicable export control laws and regulations, candidates must be a U.S. citizen or national, U.S. permanent resident (i.e., current Green Card holder), or lawfully admitted into the U.S. as a refugee or granted asylum.\n\nThe LEO team is looking for an exceptional Packaging Engineer to join our team and drive standardization and efficiency for product packaging in our supply chain. The Packaging Engineer will work closely with Engineering, Global Commodity Management, Supplier Quality Management, and Operations teams in the US and abroad to define efficient, robust, and standardized packaging for our products. You will be a critical escalation path for packaging issues and work closely with partner teams to ensure cross-functional collaboration is effective.\n\nThe team is looking for knowledge in the following fields of focus:\n- Clean room compliant packaging\n- Manufacturing kit packaging\n- Manufacturing shadow form solutions\n- Transportation solutions\n- Labeling and barcoding (including developing supplier standards for labeling/barcoding)\n- Proven strong organizational and problem-solving skills\n- Demonstrated critical thinking capability\n- Enthusiasm for getting “hands on” with your team in collaborative environments\n- Ability to identify risks, develop clear mitigation plans, and communicate effectively to executive stakeholders while handling multiple competing priorities in a fast-paced rapidly evolving environment\n\nKey job responsibilities\n- Partner with operations to identify packaging/labeling defects impacting operations, including safety hazards created by packaging.\n- Manage the development of Packaging concepts with Packaging Vendors and Component part Suppliers, ensuring material conformity and personnel safety.\n- Plan and direct activities concerned with design and development of packaging. Analyze engineering drawings and specifications of product to determine physical characteristics of component, special handling and safety requirements.\n- Create detailed packaging specifications for both components and manufacturing kits, including clean room compliance.\n- Define standard labeling and barcoding specifications and partner with supply chain to drive adoption by suppliers. Monitor adherence to standards and drive corrective actions as appropriate.\n- Scope new technology and/or opportunities in the packaging space.",
+      "salary": null,
+      "niche": "industrial",
+      "source": "amazon"
     },
     {
       "id": "amazon-d99e3bd9fed374d5",
@@ -308,6 +160,26 @@
       "source": "phenom"
     },
     {
+      "id": "pepsico-730e93dff5db03e2",
+      "sourceId": "478512",
+      "hash": "730e93dff5db03e2",
+      "company": "PepsiCo",
+      "companySlug": "pepsico",
+      "title": "R&D Packaging Sr Principal Engineer",
+      "department": [
+        " R&D"
+      ],
+      "location": "Plano, Texas",
+      "state": "TX",
+      "remote": false,
+      "postedAt": "2026-10-23T20:47:00+0000",
+      "applyUrl": "https://www.pepsicojobs.com/main/jobs/478512",
+      "description": "Overview Job Title: R&D Packaging Sr Principal Engineer Employer: PepsiCo, Inc. Location: 7701 Legacy Drive, Plano, Collin, TX 75024 Responsibilities Food packaging design for multi-layer high barrier rigid containers. Food packaging design for multi-layer high barrier flexible pillow packages. Develop innovative packaging containers to be used in direct food contact applications. Package machine and system design for proprietary filling and sealing rigid canisters. Package machine and system design for conversion of proprietary flexible film-based packages. Conduct acceptance testing and manufacture plant validations of packaging systems and materials. #LI-DNI Qualifications Bachelor's degree (US or Foreign Equivalent) in Packaging Science, Mechanical Engineering, Chemical Engineering and 9 years of experience in packaging and packaging system design and development. Must have nine (9) years of experience developing, writing, and maintaining packaging material specifications. Must have eight (8) years of experience packaging design for multi-layer high barrier rigid containers and flexible film based barrier packs. Must have seven (7) years of experience identifying, analyzing, and improving existing packaging and processes to drive continuous improvement programs and competitive advantage for the business. Must have five (5) years of experience with the following: Packaging system design and development supporting the implementation of new packaging systems into a production environment; overseeing execution of Commissioning – Qualification – Validation processes during commercialization of new packaging technologies; developing project update documentation and updating Senior Management with program progress on a regular basis; identifying new technologies and assessing applicability to deliver differentiated packaging productivity, sustainability and innovation programs; and creating robust business case analysis supporting program justification and program sell in to senior leadership teams. 30% of domestic and international travel required to US, Europe, Asia, and Latin America. Salary: $130,728 - 176,500/ year QUALIFIED APPLICANTS: Visit http://www.pepsicojobs.com and search req ID # 478512 or job title. Click on matching job and follow directions to submit resume. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, protected veteran status, or disability status. PepsiCo is an equal opportunity employer. Minorities/Females/Disability/Protected Veteran. EEO Statement Our Company will consider for employment qualified applicants with criminal histories in a manner consistent with the requirements of the Fair Credit Reporting Act, and all other applicable laws, including but not limited to, San Francisco Police Code Sections 4901-4919, commonly referred to as the San Francisco Fair Chance Ordinance; and Chapter XVII, Article 9 of the Los Angeles Municipal Code, commonly referred to as the Fair Chance Initiative for Hiring Ordinance. All qualified applicants will receive consideration for employment without regard to age, race, color, religion, sex, sexual orientation, gender identity, national origin, protected veteran status, or disability status. PepsiCo is an\n\nEqual Opportunity Employer\n\nFemale / Minority / Disability / Protected Veteran / Sexual Orientation / Gender Identity / Age If you'd like more information about your EEO rights as an applicant under the law, please download the available EEO is the Law & EEO is the Law Supplement documents. View PepsiCo EEO Policy. Please view our Pay Transparency Statement",
+      "salary": null,
+      "niche": "food-beverage",
+      "source": "jibe"
+    },
+    {
       "id": "amazon-3a0f7ae8d9e0dd50",
       "sourceId": "10587435",
       "hash": "3a0f7ae8d9e0dd50",
@@ -362,166 +234,24 @@
       "source": "phenom"
     },
     {
-      "id": "abbott-01fcd9a1710d63ff",
-      "sourceId": "/job/United-States---Ohio---Columbus/Program-Manager--Packaging-Product-Stewardship---Nutrition---Columbus--OH_31164411-2",
-      "hash": "01fcd9a1710d63ff",
-      "company": "Abbott",
-      "companySlug": "abbott",
-      "title": "Program Manager, Packaging Product Stewardship - Nutrition - Columbus, OH",
-      "department": null,
-      "location": "United States - Ohio - Columbus",
-      "state": null,
+      "id": "pepsico-f8db542f7ba52dd2",
+      "sourceId": "476791",
+      "hash": "f8db542f7ba52dd2",
+      "company": "PepsiCo",
+      "companySlug": "pepsico",
+      "title": "Associate Principal Engineer - Automation Packaging Engineering",
+      "department": [
+        " Supply Chain"
+      ],
+      "location": "Chicago, Illinois; Plano, Texas",
+      "state": "TX",
       "remote": false,
-      "postedAt": "Posted 29 Days Ago",
-      "applyUrl": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---Ohio---Columbus/Program-Manager--Packaging-Product-Stewardship---Nutrition---Columbus--OH_31164411-2",
-      "description": "Program Manager, Packaging Product Stewardship - Nutrition - Columbus, OH",
+      "postedAt": "2026-09-23T17:18:00+0000",
+      "applyUrl": "https://www.pepsicojobs.com/main/jobs/476791",
+      "description": "Overview The Quaker Supply Chain & Transformation Engineering – Automation Engineer is accountable for executing projects aimed at transforming Quaker packaging operations. This role will also assist in development of the multi-year equipment and capital strategy, development & standardization of manufacturing capabilities, leading continuous improvement efforts. This role leads cross-functional collaboration of internal and external partners, as well as headquarters and field stakeholders. Responsibilities Lead scope development, design recommendations, and vendor selection for Quaker packaging projects. Lead continuous improvement and lessons-learned practices. Support project execution for new capacity production lines and productivity projects at 4 Quaker facilities and occasionally contract manufacturers. Develop, manage, and execute equipment installation and start-up plans while supervising outside contractors and vendors. Support development and execution of the multi-year equipment strategy and commercialization for the Quaker fleet across 4 facilities. Support and lead cross-functional teams consisting of Headquarters, Operations, Maintenance, R&D, Equipment Vendors, Systems Integrators, External Engineering and Construction Contractors. Apply Engineering principles to problem solving and managing unexpected changes. Partner with OEMs to continuously improve equipment offerings, upgrades, training, and maintenance initiatives. Supports and encourages knowledge development of peers and partners. Develop into a subject matter expert (SME) for Quaker’s packaging equipment.\n\nCompensation and Benefits\n\nThe expected compensation range for this position is between $93,500 - $156,450. Location confirmed job-related skills, experience, and education will be considered in setting actual starting salary. Your recruiter can share more about the specific salary range during the hiring process. Bonus based on performance and eligibility target payout is 10% of annual salary paid out annually. Paid time off subject to eligibility, including paid parental leave, vacation, sick, and bereavement. In addition to salary, PepsiCo offers a comprehensive benefits package to support our employees and their families, subject to elections and eligibility: Medical, Dental, Vision, Disability, Health, and Dependent Care Reimbursement Accounts, Employee Assistance Program (EAP), Insurance (Accident, Group Legal, Life), Defined Contribution Retirement Plan. Qualifications Adequately manage, communicate and mitigate project risks. BS in Engineering/Science in a relevant field (e.g. Mechanical, Electrical, Chemical, Industrial Engineering). 7+ years of relevant experience Technical Leadership Skills: Scope development Drawing review and approval Design review leadership Development of selection criteria and option evaluation Start-Up, Commissioning, & Post-Commission support of equipment and processes Vendor bid evaluation Strong technical curiosity with a desire to continuously learn. Solid understanding of manufacturing plant operations. Ability to manage multiple simultaneous projects and competing priorities Effective verbal and written communication skills with ability to communicate well to project stakeholders, senior leadership, and cross-functional partners Manufacturing & equipment development experience is preferred Ability to travel up to 40% EEO Statement Our Company will consider for employment qualified applicants with criminal histories in a manner consistent with the requirements of the Fair Credit Reporting Act, and all other applicable laws, including but not limited to, San Francisco Police Code Sections 4901-4919, commonly referred to as the San Francisco Fair Chance Ordinance; and Chapter XVII, Article 9 of the Los Angeles Municipal Code, commonly referred to as the Fair Chance Initiative for Hiring Ordinance. All qualified applicants will receive consideration for employment without regard to age, race, color, religion, sex, sexual orientation, gender identity, national origin, protected veteran status, or disability status. PepsiCo is an\n\nEqual Opportunity Employer\n\nFemale / Minority / Disability / Protected Veteran / Sexual Orientation / Gender Identity / Age If you'd like more information about your EEO rights as an applicant under the law, please download the available EEO is the Law & EEO is the Law Supplement documents. View PepsiCo EEO Policy. Please view our Pay Transparency Statement.",
       "salary": null,
-      "niche": "pharma",
-      "source": "workday"
-    },
-    {
-      "id": "thermo-fisher-34bb7a7c31d724ab",
-      "sourceId": "/job/Morrisville-North-Carolina-USA/SrManager--Logistics-and-Packaging-Process-Owner_R-01370395",
-      "hash": "34bb7a7c31d724ab",
-      "company": "Thermo Fisher Scientific",
-      "companySlug": "thermo-fisher",
-      "title": "Sr.Manager, Logistics and Packaging Process Owner",
-      "department": null,
-      "location": "2 Locations",
-      "state": null,
-      "remote": false,
-      "postedAt": "Posted 2 Days Ago",
-      "applyUrl": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Morrisville-North-Carolina-USA/SrManager--Logistics-and-Packaging-Process-Owner_R-01370395",
-      "description": "Sr.Manager, Logistics and Packaging Process Owner",
-      "salary": null,
-      "niche": "pharma",
-      "source": "workday"
-    },
-    {
-      "id": "thermo-fisher-150f2635e1631ddf",
-      "sourceId": "/job/Allentown-Pennsylvania-USA/Manager--Packaging-Labeling--2nd-Shift-_R-01367901",
-      "hash": "150f2635e1631ddf",
-      "company": "Thermo Fisher Scientific",
-      "companySlug": "thermo-fisher",
-      "title": "Manager, Packaging/Labeling (2nd Shift)",
-      "department": null,
-      "location": "Allentown, Pennsylvania, USA",
-      "state": "PA",
-      "remote": false,
-      "postedAt": "Posted 30+ Days Ago",
-      "applyUrl": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Allentown-Pennsylvania-USA/Manager--Packaging-Labeling--2nd-Shift-_R-01367901",
-      "description": "Manager, Packaging/Labeling (2nd Shift)",
-      "salary": null,
-      "niche": "pharma",
-      "source": "workday"
-    },
-    {
-      "id": "thermo-fisher-ad6b6d695100c59c",
-      "sourceId": "/job/Allentown-Pennsylvania-USA/Manager--Packaging-Labeling--3rd-Shift-_R-01367900",
-      "hash": "ad6b6d695100c59c",
-      "company": "Thermo Fisher Scientific",
-      "companySlug": "thermo-fisher",
-      "title": "Manager, Packaging/Labeling (3rd Shift)",
-      "department": null,
-      "location": "Allentown, Pennsylvania, USA",
-      "state": "PA",
-      "remote": false,
-      "postedAt": "Posted 30+ Days Ago",
-      "applyUrl": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Allentown-Pennsylvania-USA/Manager--Packaging-Labeling--3rd-Shift-_R-01367900",
-      "description": "Manager, Packaging/Labeling (3rd Shift)",
-      "salary": null,
-      "niche": "pharma",
-      "source": "workday"
-    },
-    {
-      "id": "thermo-fisher-5460f993886f0250",
-      "sourceId": "/job/Rochester-New-York-USA/Packaging-Engineering-Co-op_R-01366624",
-      "hash": "5460f993886f0250",
-      "company": "Thermo Fisher Scientific",
-      "companySlug": "thermo-fisher",
-      "title": "Packaging Engineering Co-op",
-      "department": null,
-      "location": "Rochester, New York, USA",
-      "state": "NY",
-      "remote": false,
-      "postedAt": "Posted 30+ Days Ago",
-      "applyUrl": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Rochester-New-York-USA/Packaging-Engineering-Co-op_R-01366624",
-      "description": "Packaging Engineering Co-op",
-      "salary": null,
-      "niche": "pharma",
-      "source": "workday"
-    },
-    {
-      "id": "thermo-fisher-c0ca38aa4d7aee7a",
-      "sourceId": "/job/Allentown-Pennsylvania-USA/Packaging-Project-Manager_R-01374950",
-      "hash": "c0ca38aa4d7aee7a",
-      "company": "Thermo Fisher Scientific",
-      "companySlug": "thermo-fisher",
-      "title": "Packaging Project Manager",
-      "department": null,
-      "location": "Allentown, Pennsylvania, USA",
-      "state": "PA",
-      "remote": false,
-      "postedAt": "Posted 4 Days Ago",
-      "applyUrl": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Allentown-Pennsylvania-USA/Packaging-Project-Manager_R-01374950",
-      "description": "Packaging Project Manager",
-      "salary": null,
-      "niche": "pharma",
-      "source": "workday"
-    },
-    {
-      "id": "thermo-fisher-3efea537d6e1e358",
-      "sourceId": "/job/Allentown-Pennsylvania-USA/Packaging-Project-Manager_R-01374951",
-      "hash": "3efea537d6e1e358",
-      "company": "Thermo Fisher Scientific",
-      "companySlug": "thermo-fisher",
-      "title": "Packaging Project Manager",
-      "department": null,
-      "location": "Allentown, Pennsylvania, USA",
-      "state": "PA",
-      "remote": false,
-      "postedAt": "Posted 14 Days Ago",
-      "applyUrl": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Allentown-Pennsylvania-USA/Packaging-Project-Manager_R-01374951",
-      "description": "Packaging Project Manager",
-      "salary": null,
-      "niche": "pharma",
-      "source": "workday"
-    },
-    {
-      "id": "thermo-fisher-bc7bf9e436eaeeba",
-      "sourceId": "/job/Mount-Prospect-Illinois-USA/Packaging-project-Manager_R-01374310",
-      "hash": "bc7bf9e436eaeeba",
-      "company": "Thermo Fisher Scientific",
-      "companySlug": "thermo-fisher",
-      "title": "Packaging project Manager",
-      "department": null,
-      "location": "Mount Prospect, Illinois, USA, United States of America",
-      "state": "IL",
-      "remote": false,
-      "postedAt": "Posted 22 Days Ago",
-      "applyUrl": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Mount-Prospect-Illinois-USA/Packaging-project-Manager_R-01374310",
-      "description": "Work Schedule\n\nStandard (Mon-Fri)\n\nEnvironmental Conditions\n\nAdherence to all Good Manufacturing Practices (GMP) Safety Standards, Office, Warehouse\n\nJob Description\n\nAs part of the Thermo Fisher Scientific team, you’ll discover meaningful work that makes a positive impact on a global scale. Join our colleagues in bringing our Mission to life every single day to enable our customers to make the world healthier, cleaner and safer. We provide our global teams with the resources needed to achieve individual career goals while helping to take science a step beyond by developing solutions for some of the world’s toughest challenges, like protecting the environment, making sure our food is safe or helping find cures for cancer.\n\nDESCRIPTION:\nJoin Thermo Fisher Scientific as a Client Services Project Manager III and make a meaningful impact on global healthcare. You'll independently manage a portfolio of moderate to strategic client projects, leading end-to-end delivery of technical and service aspects while developing effective solutions for optimal outcomes. As part of our collaborative team, you'll serve as the key liaison between customers and internal stakeholders, ensuring consistent project execution from initial discussions through completion. This role offers the opportunity to shape client strategy, improve processes, and support team members while contributing to our mission of enabling customers to make the world healthier, cleaner and safer.\n\nREQUIREMENTS\n\n• Advanced Degree plus 3 years of experience, or Bachelor's Degree plus 5 years of experience in project management or client-facing roles\n• Preferred Fields of Study: Life Sciences, Engineering, or health-related field\n• Project Management Professional (PMP) certification or equivalent preferred\n• Expertise in clinical trials, pharmaceutical, or biotech industry preferred\n• Strong proficiency in project management methodologies, tools and best practices\n• Advanced skills in budget management, forecasting, and financial tracking\n• Demonstrated ability to manage complex, multi-stakeholder projects independently\n• Excellent communication and presentation skills, with ability to work effectively at all levels\n• Strong problem-solving abilities and record of implementing effective solutions\n• Proficiency in relevant systems (Salesforce, ERP, MS Office Suite, project management tools)\n• Experience with GMP/GxP regulations and quality management systems\n• Proven ability to build and maintain strategic client relationships\n• Exceptional organizational and time management capabilities\n• Ability to support and guide team members and provide project leadership\n• May require up to 25% travel\n• Foreign language skills beneficial\n• Ability to work effectively in a collaborative matrix organization\n\nCompensation and Benefits\n\nThe salary range estimated for this position based in Illinois is $69,800.00–$93,000.00.\n\nThis position may also be eligible to receive a variable annual bonus based on company, team, and/or individual performance results in accordance with company policy. We offer a comprehensive Total Rewards package that our U.S. colleagues and their families can count on, which includes:\n\n• A choice of national medical and dental plans, and a national vision plan, including health incentive programs\n\n• Employee assistance and family support programs, including commuter benefits and tuition reimbursement\n\n• At least 120 hours paid time off (PTO), 10 paid holidays annually, paid parental leave (3 weeks for bonding and 8 weeks for caregiver leave), accident and life insurance, and short- and long-term disability in accordance with company policy\n\n• Retirement and savings programs, such as our competitive 401(k) U.S. retirement savings plan\n\n• Employees’ Stock Purchase Plan (ESPP) offers eligible colleagues the opportunity to purchase company stock at a discount\n\nFor more information on our benefits, please visit: https://jobs.thermofisher.com/global/en/total-rewards",
-      "salary": null,
-      "niche": "pharma",
-      "source": "workday"
-    },
-    {
-      "id": "edwards-4b6017130683243d",
-      "sourceId": "/job/USA---California--Irvine/Senior-Engineer--Packaging_Req-51595-1",
-      "hash": "4b6017130683243d",
-      "company": "Edwards Lifesciences",
-      "companySlug": "edwards",
-      "title": "Senior Engineer, Packaging",
-      "department": null,
-      "location": "USA - California – Irvine",
-      "state": null,
-      "remote": false,
-      "postedAt": "Posted 14 Days Ago",
-      "applyUrl": "https://edwards.wd5.myworkdayjobs.com/EdwardsCareers/job/USA---California--Irvine/Senior-Engineer--Packaging_Req-51595-1",
-      "description": "Senior Engineer, Packaging",
-      "salary": null,
-      "niche": "pharma",
-      "source": "workday"
+      "niche": "food-beverage",
+      "source": "jibe"
     },
     {
       "id": "zimmer-biomet-5f5903eb7b294579",
@@ -540,6 +270,24 @@
       "salary": null,
       "niche": "pharma",
       "source": "phenom"
+    },
+    {
+      "id": "autoliv-508bca4710ac964d",
+      "sourceId": "176f61f1-f4dd-4c31-817b-8cc03fd9b482",
+      "hash": "508bca4710ac964d",
+      "company": "Autoliv",
+      "companySlug": "autoliv",
+      "title": "Packaging Lead Engineer",
+      "department": null,
+      "location": "Ogden, Autoliv Americas - AAM, 84401, US",
+      "state": "UT",
+      "remote": false,
+      "postedAt": "2026-02-10T16:37:28-05:00",
+      "applyUrl": "https://careerunitedstates.autoliv.com/jobs/7208186-packaging-lead-engineer",
+      "description": "Packaging Lead Engineer\n\nIn this role you will be responsible for setting up the enterprise packaging strategy and technology roadmap while leading a group of engineers.\n\nDevelop, implement, and maintain comprehensive process standards and documentation to support all end-to-end packaging business and engineering workflows.\n\nEstablish packaging standards and lead execution of automation, returnable, and expendable plans while setting the standard on how Autoliv will achieve cost, quality, and sustainability goals. Assign workload to a team of engineers for new launch.\n\nShould you be interested in overseeing these tasks and aiming for enhanced performance standards, your role will involve :\n\nWhat you'll do\n\n• Establish and maintain packaging standards for automation, returnable, and expendable execution; publish controlled specifications and playbooks\n\n• Lead governance for exceptions/waivers; chair the standards review board and manage change control (ECO/ECN)\n\n• Define common footprints and automation execution standards; align with safety/quality and sustainability requirements.\n\n• Own enterprise packaging data architecture and tools (spec/PFEP, cartonization, labeling, image vaults): governance, permissions, and data-quality SLAs.\n\n• Standardize master data (part-to-pack links, dunnage IDs, test results, sustainability attributes) and audit routines; lead training and adoption.\n\n• Select/administer cartonization and labeling systems (GS1/AIAG compliant), including template libraries and formal change control.\n\n• Set/enforce ID standards (serialization, barcode/QR/RFID), labeling, and traceability checkpoints (ship/receive scans, gate checks).\n\n• Own the portfolio/roadmap for packaging materials, formats, and automation; prioritize pilots with success criteria and scale proven solutions.\n\n• Conduct market/technology scouting; partner with suppliers/startups to mature innovations into standards.\n\n• Develop KPIs/dashboards; monitor compliance and drive corrective actions with site leaders.\n\n• Mentor regional teams; build capability via training, playbooks, and office hours\n\n• Lead and set workload for a team of packaging engineers for new model launch and serialization projects\n\nWhat is required\n\n• BS in Packaging Engineering (preferred) or ME/IE\n\n• 7–10+ years in packaging or logistics engineering, including multi-site standards/systems ownership in automotive/Tier-1 or similar high-volume manufacturing.\n\n• Hands-on with PFEP/spec databases, cartonization (TOPS/Cape or WMS-native), labeling, and GS1/AIAG compliance.\n\n• Experience integrating packaging data with ERP/PLM/WMS (e.g., SAP/Oracle; Teamcenter/Windchill); strong Excel/BI; familiarity with APIs/MDM concepts.\n\n• Working knowledge of ISTA/ASTM transit testing, load-securement, and sustainability/EPR considerations.\n\n• CAD & Packaging: SolidWorks/NX/CATIA; ArtiosCAD for corrugated/dunnage; read drawings, GD&T, basic tolerance stacks.\n\nWhat’s in it for you\n\n• Attractive compensation package\n\n• Recognition awards, company events, family events, university discount options and many more perks.\n\n• Gender Pay Equality\n\nEqual opportunity employer\n\nAutoliv is proud to be an equal opportunity employer. Autoliv does not discriminate in any aspect of employment based on race, color, religion, national origin, ancestry, gender, sexual orientation, gender identify and/or expression, age, disability, or any other characteristic protected by federal, state, or local employment discrimination laws where Autoliv does business.",
+      "salary": null,
+      "niche": "automotive",
+      "source": "teamtailor"
     }
   ],
   "reports": [
@@ -586,15 +334,12 @@
     {
       "company": "Kenvue",
       "ats": "workday",
-      "scanned": 60,
-      "classifierPass": 2,
+      "scanned": 0,
+      "classifierPass": 0,
       "kept": 0,
-      "fetched": 2,
-      "classifierDrops": {
-        "not a packaging role": 53,
-        "warehouse/ops title": 1,
-        "off-target function": 4
-      }
+      "fetched": 0,
+      "classifierDrops": {},
+      "error": "Workday Kenvue 429 https://kenvue.wd5.myworkdayjobs.com/wday/cxs/kenvue/kenvue/jobs"
     },
     {
       "company": "Clorox",
@@ -619,26 +364,24 @@
     {
       "company": "Campbell's",
       "ats": "workday",
-      "scanned": 191,
-      "classifierPass": 3,
-      "kept": 3,
-      "fetched": 3,
-      "classifierDrops": {
-        "warehouse/ops title": 26,
-        "not a packaging role": 143,
-        "plant process engineering": 1,
-        "off-target function": 18
-      }
-    },
-    {
-      "company": "Church & Dwight",
-      "ats": "workday",
       "scanned": 0,
       "classifierPass": 0,
       "kept": 0,
       "fetched": 0,
       "classifierDrops": {},
-      "error": "Workday Church & Dwight 429 https://churchdwight.wd1.myworkdayjobs.com/wday/cxs/churchdwight/chdcareers/jobs"
+      "error": "Workday Campbell's 429 https://campbellsoup.wd5.myworkdayjobs.com/wday/cxs/campbellsoup/ExternalCareers_GlobalSite/jobs"
+    },
+    {
+      "company": "Church & Dwight",
+      "ats": "workday",
+      "scanned": 41,
+      "classifierPass": 0,
+      "kept": 0,
+      "fetched": 0,
+      "classifierDrops": {
+        "warehouse/ops title": 6,
+        "not a packaging role": 35
+      }
     },
     {
       "company": "SC Johnson",
@@ -653,16 +396,12 @@
     {
       "company": "J.M. Smucker",
       "ats": "workday",
-      "scanned": 54,
+      "scanned": 0,
       "classifierPass": 0,
       "kept": 0,
       "fetched": 0,
-      "classifierDrops": {
-        "not a packaging role": 48,
-        "off-target function": 4,
-        "warehouse/ops title": 1,
-        "plant process engineering": 1
-      }
+      "classifierDrops": {},
+      "error": "Workday J.M. Smucker 429 https://smucker.wd5.myworkdayjobs.com/wday/cxs/smucker/US_External_Careers/jobs"
     },
     {
       "company": "Silgan Containers",
@@ -692,21 +431,21 @@
       "kept": 0,
       "fetched": 0,
       "classifierDrops": {
-        "not a packaging role": 14,
+        "not a packaging role": 15,
         "warehouse/ops title": 4,
-        "off-target function": 2
+        "off-target function": 1
       }
     },
     {
       "company": "Autoliv",
       "ats": "teamtailor",
-      "scanned": 55,
+      "scanned": 53,
       "classifierPass": 1,
       "kept": 1,
       "fetched": 1,
       "classifierDrops": {
         "warehouse/ops title": 1,
-        "not a packaging role": 46,
+        "not a packaging role": 44,
         "plant process engineering": 5,
         "off-target function": 2
       }
@@ -714,14 +453,12 @@
     {
       "company": "General Motors",
       "ats": "workday",
-      "scanned": 40,
-      "classifierPass": 1,
-      "kept": 1,
-      "fetched": 1,
-      "classifierDrops": {
-        "not a packaging role": 35,
-        "off-target function": 4
-      }
+      "scanned": 0,
+      "classifierPass": 0,
+      "kept": 0,
+      "fetched": 0,
+      "classifierDrops": {},
+      "error": "Workday General Motors 429 https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
     },
     {
       "company": "Magna",
@@ -755,9 +492,9 @@
       "kept": 0,
       "fetched": 0,
       "classifierDrops": {
-        "warehouse/ops title": 4,
-        "not a packaging role": 42,
-        "off-target function": 4
+        "warehouse/ops title": 6,
+        "off-target function": 4,
+        "not a packaging role": 40
       }
     },
     {
@@ -776,13 +513,13 @@
     {
       "company": "Unilever",
       "ats": "workday",
-      "scanned": 45,
-      "classifierPass": 2,
-      "kept": 1,
-      "fetched": 2,
+      "scanned": 46,
+      "classifierPass": 1,
+      "kept": 0,
+      "fetched": 1,
       "classifierDrops": {
-        "warehouse/ops title": 7,
-        "not a packaging role": 35,
+        "warehouse/ops title": 8,
+        "not a packaging role": 36,
         "off-target function": 1
       }
     },
@@ -850,13 +587,13 @@
     {
       "company": "Mars",
       "ats": "phenom",
-      "scanned": 392,
+      "scanned": 388,
       "classifierPass": 4,
       "kept": 4,
       "fetched": 4,
       "classifierDrops": {
         "warehouse/ops title": 33,
-        "not a packaging role": 215,
+        "not a packaging role": 211,
         "off-target function": 140
       }
     },
@@ -868,9 +605,9 @@
       "kept": 0,
       "fetched": 0,
       "classifierDrops": {
-        "not a packaging role": 16,
-        "warehouse/ops title": 2,
-        "off-target function": 2
+        "not a packaging role": 14,
+        "off-target function": 4,
+        "warehouse/ops title": 2
       }
     },
     {
@@ -881,8 +618,9 @@
       "kept": 2,
       "fetched": 2,
       "classifierDrops": {
-        "not a packaging role": 17,
-        "off-target function": 1
+        "not a packaging role": 15,
+        "off-target function": 2,
+        "semiconductor/electronics packaging": 1
       }
     },
     {
@@ -946,15 +684,12 @@
     {
       "company": "Abbott",
       "ats": "workday",
-      "scanned": 84,
-      "classifierPass": 5,
-      "kept": 1,
-      "fetched": 5,
-      "classifierDrops": {
-        "not a packaging role": 71,
-        "off-target function": 4,
-        "warehouse/ops title": 4
-      }
+      "scanned": 0,
+      "classifierPass": 0,
+      "kept": 0,
+      "fetched": 0,
+      "classifierDrops": {},
+      "error": "Workday Abbott 429 https://abbott.wd5.myworkdayjobs.com/wday/cxs/abbott/abbottcareers/jobs"
     },
     {
       "company": "Pfizer",
@@ -999,68 +734,52 @@
     {
       "company": "Tyson Foods",
       "ats": "workday",
-      "scanned": 29,
+      "scanned": 0,
       "classifierPass": 0,
       "kept": 0,
       "fetched": 0,
-      "classifierDrops": {
-        "not a packaging role": 22,
-        "off-target function": 6,
-        "warehouse/ops title": 1
-      }
+      "classifierDrops": {},
+      "error": "Workday Tyson Foods 429 https://tysonfoods.wd5.myworkdayjobs.com/wday/cxs/tysonfoods/TSN/jobs"
     },
     {
       "company": "Constellation Brands",
       "ats": "workday",
-      "scanned": 40,
+      "scanned": 0,
       "classifierPass": 0,
       "kept": 0,
       "fetched": 0,
-      "classifierDrops": {
-        "not a packaging role": 36,
-        "off-target function": 3,
-        "semiconductor/electronics packaging": 1
-      }
+      "classifierDrops": {},
+      "error": "Workday Constellation Brands 429 https://cbrands.wd5.myworkdayjobs.com/wday/cxs/cbrands/CBI_External_Careers/jobs"
     },
     {
       "company": "Target",
       "ats": "workday",
-      "scanned": 56,
+      "scanned": 0,
       "classifierPass": 0,
       "kept": 0,
       "fetched": 0,
-      "classifierDrops": {
-        "not a packaging role": 50,
-        "off-target function": 5,
-        "warehouse/ops title": 1
-      }
+      "classifierDrops": {},
+      "error": "Workday Target 429 https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
     },
     {
       "company": "CHEP",
       "ats": "workday",
-      "scanned": 42,
+      "scanned": 0,
       "classifierPass": 0,
       "kept": 0,
       "fetched": 0,
-      "classifierDrops": {
-        "not a packaging role": 30,
-        "off-target function": 12
-      }
+      "classifierDrops": {},
+      "error": "Workday CHEP 429 https://brambles.wd5.myworkdayjobs.com/wday/cxs/brambles/Brambles_Careers/jobs"
     },
     {
       "company": "Thermo Fisher Scientific",
       "ats": "workday",
-      "scanned": 528,
-      "classifierPass": 11,
-      "kept": 7,
-      "fetched": 11,
-      "classifierDrops": {
-        "not a packaging role": 461,
-        "off-target function": 43,
-        "semiconductor/electronics packaging": 1,
-        "plant process engineering": 2,
-        "warehouse/ops title": 10
-      }
+      "scanned": 0,
+      "classifierPass": 0,
+      "kept": 0,
+      "fetched": 0,
+      "classifierDrops": {},
+      "error": "Workday Thermo Fisher Scientific 429 https://thermofisher.wd5.myworkdayjobs.com/wday/cxs/thermofisher/ThermoFisherCareers/jobs"
     },
     {
       "company": "BD",
@@ -1075,22 +794,25 @@
     {
       "company": "The Hershey Company",
       "ats": "successfactors",
-      "scanned": 0,
-      "classifierPass": 0,
-      "kept": 0,
-      "fetched": 0,
-      "classifierDrops": {},
-      "error": "fetch failed"
-    },
-    {
-      "company": "Eastman",
-      "ats": "successfactors",
-      "scanned": 29,
+      "scanned": 25,
       "classifierPass": 0,
       "kept": 0,
       "fetched": 0,
       "classifierDrops": {
-        "not a packaging role": 25,
+        "not a packaging role": 12,
+        "off-target function": 9,
+        "warehouse/ops title": 4
+      }
+    },
+    {
+      "company": "Eastman",
+      "ats": "successfactors",
+      "scanned": 28,
+      "classifierPass": 0,
+      "kept": 0,
+      "fetched": 0,
+      "classifierDrops": {
+        "not a packaging role": 24,
         "off-target function": 3,
         "plant process engineering": 1
       }
@@ -1103,33 +825,33 @@
       "kept": 0,
       "fetched": 0,
       "classifierDrops": {
-        "not a packaging role": 21,
-        "off-target function": 4
+        "not a packaging role": 19,
+        "off-target function": 6
       }
     },
     {
       "company": "Reckitt",
       "ats": "successfactors",
-      "scanned": 27,
+      "scanned": 28,
       "classifierPass": 0,
       "kept": 0,
       "fetched": 0,
       "classifierDrops": {
+        "not a packaging role": 23,
         "plant process engineering": 2,
-        "not a packaging role": 20,
-        "warehouse/ops title": 3,
+        "warehouse/ops title": 1,
         "off-target function": 2
       }
     },
     {
       "company": "E&J Gallo",
       "ats": "successfactors",
-      "scanned": 32,
+      "scanned": 29,
       "classifierPass": 0,
       "kept": 0,
       "fetched": 0,
       "classifierDrops": {
-        "not a packaging role": 29,
+        "not a packaging role": 26,
         "warehouse/ops title": 1,
         "off-target function": 2
       }
@@ -1137,24 +859,26 @@
     {
       "company": "Colgate-Palmolive",
       "ats": "successfactors",
-      "scanned": 28,
+      "scanned": 29,
       "classifierPass": 1,
       "kept": 0,
       "fetched": 1,
       "classifierDrops": {
-        "not a packaging role": 27
+        "not a packaging role": 26,
+        "off-target function": 1,
+        "plant process engineering": 1
       }
     },
     {
       "company": "Perrigo",
       "ats": "successfactors",
-      "scanned": 29,
+      "scanned": 30,
       "classifierPass": 0,
       "kept": 0,
       "fetched": 0,
       "classifierDrops": {
+        "not a packaging role": 24,
         "warehouse/ops title": 1,
-        "not a packaging role": 23,
         "off-target function": 4,
         "plant process engineering": 1
       }
@@ -1162,14 +886,12 @@
     {
       "company": "Edwards Lifesciences",
       "ats": "workday",
-      "scanned": 34,
-      "classifierPass": 1,
-      "kept": 1,
-      "fetched": 1,
-      "classifierDrops": {
-        "not a packaging role": 31,
-        "off-target function": 2
-      }
+      "scanned": 0,
+      "classifierPass": 0,
+      "kept": 0,
+      "fetched": 0,
+      "classifierDrops": {},
+      "error": "Workday Edwards Lifesciences 429 https://edwards.wd5.myworkdayjobs.com/wday/cxs/edwards/EdwardsCareers/jobs"
     },
     {
       "company": "Medtronic",
@@ -1184,14 +906,14 @@
     {
       "company": "Zimmer Biomet",
       "ats": "phenom",
-      "scanned": 370,
+      "scanned": 362,
       "classifierPass": 2,
       "kept": 1,
       "fetched": 2,
       "classifierDrops": {
-        "not a packaging role": 222,
+        "not a packaging role": 216,
         "warehouse/ops title": 5,
-        "off-target function": 141
+        "off-target function": 139
       }
     },
     {
@@ -1210,14 +932,12 @@
     {
       "company": "GSK",
       "ats": "workday",
-      "scanned": 15,
+      "scanned": 0,
       "classifierPass": 0,
       "kept": 0,
       "fetched": 0,
-      "classifierDrops": {
-        "not a packaging role": 13,
-        "off-target function": 2
-      }
+      "classifierDrops": {},
+      "error": "Workday GSK 429 https://gsk.wd5.myworkdayjobs.com/wday/cxs/gsk/GSKCareers/jobs"
     }
   ]
 }
