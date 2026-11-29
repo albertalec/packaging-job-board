@@ -1,15 +1,15 @@
 {
-  "ingestedAt": "2026-11-28T19:39:49.738Z",
-  "total": 15,
+  "ingestedAt": "2026-11-29T20:02:45.153Z",
+  "total": 14,
   "stats": {
-    "scanned": 1699,
-    "classifierPass": 20,
-    "kept": 15,
+    "scanned": 1996,
+    "classifierPass": 21,
+    "kept": 14,
     "classifierDrops": {
-      "warehouse/ops title": 89,
-      "not a packaging role": 1142,
-      "off-target function": 427,
-      "plant process engineering": 14,
+      "not a packaging role": 1409,
+      "warehouse/ops title": 90,
+      "off-target function": 451,
+      "plant process engineering": 18,
       "semiconductor/electronics packaging": 6,
       "electronics/mechanical packaging": 1
     }
@@ -31,24 +31,6 @@
       "description": "Sealed Air designs and delivers packaging solutions that protect essential goods transported worldwide, preserve food, enable e-commerce and digital connectivity, and help create a global supply chain that is touchless, safer, less wasteful, and more resilient. We strive to foster a caring, high-performance growth culture that will deliver consistent, sustainable profitable growth and accelerate our performance – a culture where accountability is clear and aligned, and where we reward business outcomes and impact. That culture guides everything we do, including how we partner with our customers and suppliers, how we attract and retain top talent, and how we create and deliver value to our stakeholders. In 2025, Sealed Air generated $5.4 billion in sales and has approximately 16,100 employees who serve customers in 119 countries/territories. To learn more, visit www.sealedair.com .\n\nWhat will you do as an Electrical Controls & Sustaining Senior Engineer at Sealed Air?\n\nAs an Electrical Controls & Sustaining Senior Engineer, you will serve as the electrical controls engineering owner for assigned Vertical Pouch Packaging (VPP) equipment throughout its lifecycle, from commercialization through sustaining support and end-of-service-life.\n\nYou will design, develop, troubleshoot, and improve electrical control systems for VPP equipment, with a strong focus on industrial controls, machine troubleshooting, equipment reliability, and continuous improvement. You will work hands-on with PLCs, HMIs, servo systems, VFDs, motion control, sensors, and other machine control technologies.\n\nYou will partner with Mechanical Engineering, Manufacturing, Quality, Supply Chain, Technical Service, Product Management, Sales, and suppliers to resolve complex equipment issues, support commercialization of new equipment, and improve the reliability, serviceability, safety, and long-term performance of VPP platforms.\n\nWhy do we need you?\n\n• Own the electrical controls engineering lifecycle for assigned VPP equipment platforms and provide technical direction from commercialization through sustaining support.\n\n• Design, modify, debug, and maintain PLC, HMI, servo, VFD, and motion control systems for new and existing VPP equipment.\n\n• Investigate complex electrical and controls-related equipment issues, perform root cause analysis, and implement practical corrective actions that minimize customer downtime.\n\n• Support machine testing, commissioning, field validation, customer equipment evaluations, and engineering investigations.\n\n• Develop and maintain electrical schematics, wiring diagrams, panel layouts, BOMs, engineering documentation, and equipment configuration records.\n\n• Lead Engineering Change Orders (ECOs), component replacements, obsolescence activities, and other lifecycle engineering changes.\n\n• Use controller logic, fault history, equipment performance data, service records, drawings, remote connectivity, and field information to diagnose complex machine issues.\n\n• Provide advanced technical support to Technical Service Representatives and field personnel and communicate field lessons learned to engineering teams.\n\n• Drive reliability improvement, component standardization, design simplification, commonization, and cost reduction initiatives.\n\n• Partner with cross-functional teams and suppliers to improve equipment manufacturability, serviceability, safety, and long-term supportability.\n\nWhat skills will help you succeed?\n\n• Bachelor's degree in Electrical Engineering or a related engineering discipline, or equivalent technical background and experience.\n\n• Approximately 5–7 years of professional experience designing, troubleshooting, and supporting industrial automation, electrical controls, or automated machinery.\n\n• Strong hands-on experience with industrial controls, particularly PLCs, HMIs, drives, motion control, and servo systems.\n\n• Experience programming, debugging, and troubleshooting industrial control systems in real-world manufacturing or equipment environments.\n\n• Experience with Allen-Bradley/Rockwell Automation, Siemens, Omron, Mitsubishi, or comparable control platforms.\n\n• Experience reading and developing electrical schematics, wiring diagrams, BOMs, and engineering documentation.\n\n• Strong troubleshooting, root cause analysis, and problem-solving skills.\n\n• Experience working directly with automated equipment in a manufacturing or plant environment; customer-site experience is also valuable.\n\n• Experience with packaging equipment or food packaging is highly valued, but experience with other automated machinery, conveyors, material handling, or similar equipment will also be considered.\n\n• Working knowledge of machine safety and applicable electrical standards such as NEC, NFPA 79, UL, and CE.\n\n• Ability to communicate complex technical information effectively with engineering, manufacturing, technical service, customers, and other stakeholders.\n\n• Ability to work independently while collaborating effectively across functions.\n\n• Willingness and ability to travel approximately 20%, including occasional overnight, domestic, and international travel.\n\n• Experience with VPP, form-fill-seal, flexible-film packaging, or other high-speed packaging equipment is a plus .\n\n• Bachelor's degree in Electrical Engineering or a related engineering discipline, or equivalent technical background and experience.\n\n• Approximately 5–7 years of professional experience designing, troubleshooting, and supporting industrial automation, electrical controls, or automated machinery.\n\n• Strong hands-on experience with industrial controls, particularly PLCs, HMIs, drives, motion control, and servo systems.\n\n• Experience programming, debugging, and troubleshooting industrial control systems in real-world manufacturing or equipment environments.\n\n• Experience with Allen-Bradley/Rockwell Automation, Siemens, Omron, Mitsubishi, or comparable control platforms.\n\n• Experience reading and developing electrical schematics, wiring diagrams, BOMs, and engineering documentation.\n\n• Strong troubleshooting, root cause analysis, and problem-solving skills.\n\n• Experience working directly with automated equipment in a manufacturing or plant environment; customer-site experience is also valuable.\n\n• Experience with packaging equipment or food packaging is highly valued, but experience with other automated machinery, conveyors, material handling, or similar equipment will also be considered.\n\n• Working knowledge of machine safety and applicable electrical standards such as NEC, NFPA 79, UL, and CE.\n\n• Ability to communicate complex technical information effectively with engineering, manufacturing, technical service, customers, and other stakeholders.\n\n• Ability to work independently while collaborating effectively across functions.\n\n• Willingness and ability to travel approximately 20%, including occasional overnight, domestic, and international travel.\n\n• Experience with VPP, form-fill-seal, flexible-film packaging, or other high-speed packaging equipment is a plus .\n\nPay Transparency\n\n$122,900 – $141,335 annually\n\nThe range disclosed complies with applicable state and local pay transparency laws. Offers within this range will be determined by considering relevant factors including education, experience, internal equity, and business needs.\n\nRequisition id: 56751\n\nRelocation: Yes\n\nSealed Air is committed to attracting, selecting, and developing talent that reflects the diversity of the communities and customers we serve. We take pride in our selection process to identify, infuse, and grow talent to align with our culture, values, and norms. Sealed Air prioritizes talent development, fostering a culture of continuous growth and career progression. The company is committed to providing equal employment opportunities to all applicants for employment and to all employees, without regard to race, color, religion, gender identity or expression, national origin, age, protected disability, veteran status, or any other protected status in accordance with applicable federal, state and local laws.\n\n*Please be cautious of fraudulent recruiting efforts using the Sealed Air name or logo. Sealed Air will never request private information during the application process, such as a Driver's License or Social Security Number. If you have any concerns about information received from SEE during the application process, please reach out to us directly at globalta@sealedair.com.\n\nLINK1 MON1",
       "salary": null,
       "niche": "food-beverage",
-      "source": "successfactors"
-    },
-    {
-      "id": "sealed-air-81f35d88b21eb576",
-      "sourceId": "https://jobs.sealedair.com/job/Duncan-Mechanical-Sustaining-Senior-Engineer-Vertical-Packaging-SC-29334/1435588900/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-      "hash": "81f35d88b21eb576",
-      "company": "Sealed Air",
-      "companySlug": "sealed-air",
-      "title": "Mechanical Sustaining Senior Engineer Vertical Packaging",
-      "department": null,
-      "location": "Duncan, SC, US, 29334",
-      "state": "SC",
-      "remote": false,
-      "postedAt": "Fri, 27 Nov 2026 8:00:00 GMT",
-      "applyUrl": "https://jobs.sealedair.com/job/Duncan-Mechanical-Sustaining-Senior-Engineer-Vertical-Packaging-SC-29334/1435588900/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-      "description": "Sealed Air designs and delivers packaging solutions that protect essential goods transported worldwide, preserve food, enable e-commerce and digital connectivity, and help create a global supply chain that is touchless, safer, less wasteful, and more resilient. We strive to foster a caring, high-performance growth culture that will deliver consistent, sustainable profitable growth and accelerate our performance – a culture where accountability is clear and aligned, and where we reward business outcomes and impact. That culture guides everything we do, including how we partner with our customers and suppliers, how we attract and retain top talent, and how we create and deliver value to our stakeholders. In 2025, Sealed Air generated $5.4 billion in sales and has approximately 16,100 employees who serve customers in 119 countries/territories. To learn more, visit www.sealedair.com .\n\nWhat will you do as a Mechanical Equipment Sustaining Senior Engineer at Sealed Air?\n\nAs a Mechanical Equipment Sustaining Senior Engineer, you will serve as the mechanical engineering owner for Vertical Pouch Packaging (VPP) equipment throughout its lifecycle—from commercialization and production through sustaining support, continuous improvement, and equipment obsolescence.\n\nYou will work closely with Research & Development and cross-functional teams to transition equipment into sustaining engineering, troubleshoot field and manufacturing issues, improve equipment reliability and performance, and develop mechanical modifications that keep equipment operating safely and efficiently.\n\nThis role combines hands-on mechanical engineering, equipment troubleshooting, 3D CAD design, root cause analysis, project management, and technical documentation. You will work with automated equipment used in demanding manufacturing environments where equipment uptime, reliability, and customer performance are critical.\n\nWhy do we need you?\n\n• Own the mechanical engineering support and lifecycle of assigned VPP equipment, driving improvements in reliability, uptime, serviceability, safety, throughput, and cost.\n\n• Investigate equipment performance and field issues, perform root cause analysis, and implement corrective and preventive solutions that minimize downtime.\n\n• Design and implement mechanical modifications to commercialized equipment, including components, assemblies, mechanisms, and machine improvements using 3D CAD.\n\n• Partner with R&D as equipment transitions from development into sustaining engineering, ensuring designs, documentation, and support requirements are complete and production-ready.\n\n• Lead equipment improvements, engineering changes, component obsolescence, supplier changes, and technology upgrades throughout the equipment lifecycle.\n\n• Develop and maintain mechanical drawings, 3D models, assemblies, bills of material, equipment manuals, spare parts recommendations, and other technical documentation.\n\n• Partner with Supply Chain and inventory teams to evaluate spare parts requirements, recommended inventory levels, component availability, and purchasing considerations.\n\n• Support equipment troubleshooting, commissioning, field investigations, and customer or manufacturing issues as needed.\n\n• Collaborate with R&D, Manufacturing, Supply Chain, Quality, Technical Service, Field Service, suppliers, and other engineering teams to resolve complex equipment issues and implement sustainable solutions.\n\nWhat skills will help you succeed?\n\n• Bachelor’s degree in Mechanical Engineering or a related engineering discipline.\n\n• 5+ years of engineering experience with automated equipment, industrial machinery, packaging equipment, manufacturing equipment, or sustaining engineering.\n\n• Experience with mechanical design and 3D CAD, including creating and modifying parts, assemblies, layouts, and engineering drawings.\n\n• Experience troubleshooting automated equipment and performing root cause analysis, corrective actions, and continuous improvement.\n\n• Strong understanding of mechanical systems including mechanisms, power transmission, bearings, shafts, gears, belts, chains, pneumatics, conveyors, and machine structures.\n\n• Experience supporting equipment after commercialization, including sustaining engineering, field issues, equipment modifications, reliability improvements, or lifecycle management.\n\n• Experience creating and maintaining engineering documentation, including BOMs, equipment manuals, spare parts recommendations, drawings, and technical specifications.\n\n• Ability to work effectively in manufacturing or shop-floor environments and collaborate with technicians, engineers, suppliers, and cross-functional partners.\n\n• Strong analytical, problem-solving, project management, communication, and collaboration skills.\n\n• Experience in packaging, food processing, or food manufacturing environments is preferred, but experience with automated equipment in industries such as automotive, robotics, textiles, agricultural equipment, material handling, or other industrial machinery environments will also be considered.\n\n• Experience with high-speed equipment, assembly lines, customer-facing equipment support, FMEA, engineering change processes, component obsolescence, or structured continuous improvement is a plus.\n\nPay Transparency\n\n$122,900 – $141,335 annually\n\nThe range disclosed complies with applicable state and local pay transparency laws. Offers within this range will be determined by considering relevant factors including education, experience, internal equity, and business needs.\n\nRequisition id: 56802\n\nRelocation: Yes\n\nSealed Air is committed to attracting, selecting, and developing talent that reflects the diversity of the communities and customers we serve. We take pride in our selection process to identify, infuse, and grow talent to align with our culture, values, and norms. Sealed Air prioritizes talent development, fostering a culture of continuous growth and career progression. The company is committed to providing equal employment opportunities to all applicants for employment and to all employees, without regard to race, color, religion, gender identity or expression, national origin, age, protected disability, veteran status, or any other protected status in accordance with applicable federal, state and local laws.\n\n*Please be cautious of fraudulent recruiting efforts using the Sealed Air name or logo. Sealed Air will never request private information during the application process, such as a Driver's License or Social Security Number. If you have any concerns about information received from SEE during the application process, please reach out to us directly at globalta@sealedair.com.\n\nLINK1 MON1",
-      "salary": null,
-      "niche": "automotive",
       "source": "successfactors"
     },
     {
@@ -334,12 +316,15 @@
     {
       "company": "Kenvue",
       "ats": "workday",
-      "scanned": 0,
-      "classifierPass": 0,
+      "scanned": 57,
+      "classifierPass": 1,
       "kept": 0,
-      "fetched": 0,
-      "classifierDrops": {},
-      "error": "Workday Kenvue 429 https://kenvue.wd5.myworkdayjobs.com/wday/cxs/kenvue/kenvue/jobs"
+      "fetched": 1,
+      "classifierDrops": {
+        "not a packaging role": 51,
+        "warehouse/ops title": 1,
+        "off-target function": 4
+      }
     },
     {
       "company": "Clorox",
@@ -374,14 +359,12 @@
     {
       "company": "Church & Dwight",
       "ats": "workday",
-      "scanned": 41,
+      "scanned": 0,
       "classifierPass": 0,
       "kept": 0,
       "fetched": 0,
-      "classifierDrops": {
-        "warehouse/ops title": 6,
-        "not a packaging role": 35
-      }
+      "classifierDrops": {},
+      "error": "Workday Church & Dwight 429 https://churchdwight.wd1.myworkdayjobs.com/wday/cxs/churchdwight/chdcareers/jobs"
     },
     {
       "company": "SC Johnson",
@@ -416,12 +399,15 @@
     {
       "company": "Silgan Dispensing",
       "ats": "workday",
-      "scanned": 0,
+      "scanned": 23,
       "classifierPass": 0,
       "kept": 0,
       "fetched": 0,
-      "classifierDrops": {},
-      "error": "Workday Silgan Dispensing 429 https://silgandispensing.wd501.myworkdayjobs.com/wday/cxs/silgandispensing/silgan/jobs"
+      "classifierDrops": {
+        "not a packaging role": 18,
+        "off-target function": 4,
+        "plant process engineering": 1
+      }
     },
     {
       "company": "Aptar",
@@ -493,8 +479,8 @@
       "fetched": 0,
       "classifierDrops": {
         "warehouse/ops title": 6,
-        "off-target function": 4,
-        "not a packaging role": 40
+        "not a packaging role": 40,
+        "off-target function": 4
       }
     },
     {
@@ -513,14 +499,15 @@
     {
       "company": "Unilever",
       "ats": "workday",
-      "scanned": 46,
+      "scanned": 45,
       "classifierPass": 1,
       "kept": 0,
       "fetched": 1,
       "classifierDrops": {
-        "warehouse/ops title": 8,
-        "not a packaging role": 36,
-        "off-target function": 1
+        "warehouse/ops title": 7,
+        "not a packaging role": 35,
+        "off-target function": 1,
+        "plant process engineering": 1
       }
     },
     {
@@ -605,20 +592,20 @@
       "kept": 0,
       "fetched": 0,
       "classifierDrops": {
-        "not a packaging role": 14,
-        "off-target function": 4,
-        "warehouse/ops title": 2
+        "not a packaging role": 15,
+        "warehouse/ops title": 2,
+        "off-target function": 3
       }
     },
     {
       "company": "Sealed Air",
       "ats": "successfactors",
       "scanned": 20,
-      "classifierPass": 2,
-      "kept": 2,
-      "fetched": 2,
+      "classifierPass": 1,
+      "kept": 1,
+      "fetched": 1,
       "classifierDrops": {
-        "not a packaging role": 15,
+        "not a packaging role": 16,
         "off-target function": 2,
         "semiconductor/electronics packaging": 1
       }
@@ -694,12 +681,14 @@
     {
       "company": "Pfizer",
       "ats": "workday",
-      "scanned": 0,
+      "scanned": 71,
       "classifierPass": 0,
       "kept": 0,
       "fetched": 0,
-      "classifierDrops": {},
-      "error": "Workday Pfizer 429 https://pfizer.wd1.myworkdayjobs.com/wday/cxs/pfizer/PfizerCareers/jobs"
+      "classifierDrops": {
+        "not a packaging role": 70,
+        "off-target function": 1
+      }
     },
     {
       "company": "Baxter",
@@ -714,12 +703,15 @@
     {
       "company": "Stryker",
       "ats": "workday",
-      "scanned": 0,
-      "classifierPass": 0,
+      "scanned": 86,
+      "classifierPass": 1,
       "kept": 0,
-      "fetched": 0,
-      "classifierDrops": {},
-      "error": "Workday Stryker 429 https://stryker.wd1.myworkdayjobs.com/wday/cxs/stryker/StrykerCareers/jobs"
+      "fetched": 1,
+      "classifierDrops": {
+        "not a packaging role": 71,
+        "off-target function": 13,
+        "warehouse/ops title": 1
+      }
     },
     {
       "company": "Catalent",
@@ -784,12 +776,16 @@
     {
       "company": "BD",
       "ats": "workday",
-      "scanned": 0,
+      "scanned": 100,
       "classifierPass": 0,
       "kept": 0,
       "fetched": 0,
-      "classifierDrops": {},
-      "error": "Workday BD 429 https://bdx.wd1.myworkdayjobs.com/wday/cxs/bdx/EXTERNAL_CAREER_SITE_USA/jobs"
+      "classifierDrops": {
+        "not a packaging role": 88,
+        "plant process engineering": 2,
+        "off-target function": 4,
+        "warehouse/ops title": 6
+      }
     },
     {
       "company": "The Hershey Company",
@@ -799,9 +795,9 @@
       "kept": 0,
       "fetched": 0,
       "classifierDrops": {
-        "not a packaging role": 12,
-        "off-target function": 9,
-        "warehouse/ops title": 4
+        "not a packaging role": 14,
+        "off-target function": 8,
+        "warehouse/ops title": 3
       }
     },
     {
@@ -832,14 +828,14 @@
     {
       "company": "Reckitt",
       "ats": "successfactors",
-      "scanned": 28,
+      "scanned": 31,
       "classifierPass": 0,
       "kept": 0,
       "fetched": 0,
       "classifierDrops": {
-        "not a packaging role": 23,
+        "not a packaging role": 25,
         "plant process engineering": 2,
-        "warehouse/ops title": 1,
+        "warehouse/ops title": 2,
         "off-target function": 2
       }
     },
@@ -865,8 +861,8 @@
       "fetched": 1,
       "classifierDrops": {
         "not a packaging role": 26,
-        "off-target function": 1,
-        "plant process engineering": 1
+        "plant process engineering": 1,
+        "off-target function": 1
       }
     },
     {
@@ -906,12 +902,12 @@
     {
       "company": "Zimmer Biomet",
       "ats": "phenom",
-      "scanned": 362,
+      "scanned": 361,
       "classifierPass": 2,
       "kept": 1,
       "fetched": 2,
       "classifierDrops": {
-        "not a packaging role": 216,
+        "not a packaging role": 215,
         "warehouse/ops title": 5,
         "off-target function": 139
       }

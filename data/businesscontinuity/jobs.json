@@ -1,14 +1,14 @@
 {
-  "ingestedAt": "2026-11-28T19:43:32.205Z",
+  "ingestedAt": "2026-11-29T20:06:37.264Z",
   "total": 25,
   "stats": {
-    "scanned": 4736,
+    "scanned": 4734,
     "classifierPass": 36,
     "kept": 25,
     "classifierDrops": {
       "not a BCM/DR role": 3802,
-      "generic IT title": 518,
-      "off-target function": 239,
+      "generic IT title": 514,
+      "off-target function": 241,
       "product/SRE resilience noise": 74,
       "manufacturing capacity resiliency": 67
     }
@@ -606,14 +606,14 @@
     {
       "company": "JPMorgan Chase",
       "ats": "oracle",
-      "scanned": 321,
+      "scanned": 320,
       "classifierPass": 28,
       "kept": 21,
       "fetched": 28,
       "classifierDrops": {
-        "not a BCM/DR role": 207,
-        "off-target function": 15,
-        "generic IT title": 54,
+        "not a BCM/DR role": 210,
+        "off-target function": 16,
+        "generic IT title": 49,
         "product/SRE resilience noise": 17
       }
     },
@@ -626,8 +626,8 @@
       "fetched": 1,
       "classifierDrops": {
         "not a BCM/DR role": 132,
-        "off-target function": 9,
         "generic IT title": 7,
+        "off-target function": 9,
         "product/SRE resilience noise": 4,
         "manufacturing capacity resiliency": 1
       }
@@ -665,14 +665,14 @@
     {
       "company": "UnitedHealth Group",
       "ats": "talentbrew",
-      "scanned": 88,
+      "scanned": 86,
       "classifierPass": 1,
       "kept": 1,
       "fetched": 1,
       "classifierDrops": {
-        "not a BCM/DR role": 71,
-        "off-target function": 9,
-        "generic IT title": 4,
+        "not a BCM/DR role": 67,
+        "off-target function": 10,
+        "generic IT title": 5,
         "manufacturing capacity resiliency": 1,
         "product/SRE resilience noise": 2
       }
@@ -743,13 +743,13 @@
     {
       "company": "Waymo",
       "ats": "greenhouse",
-      "scanned": 354,
+      "scanned": 353,
       "classifierPass": 2,
       "kept": 2,
       "fetched": 2,
       "classifierDrops": {
         "generic IT title": 55,
-        "not a BCM/DR role": 281,
+        "not a BCM/DR role": 280,
         "off-target function": 9,
         "product/SRE resilience noise": 5,
         "manufacturing capacity resiliency": 2
@@ -824,12 +824,12 @@
     {
       "company": "AbbVie",
       "ats": "smartrecruiters",
-      "scanned": 369,
+      "scanned": 371,
       "classifierPass": 0,
       "kept": 0,
       "fetched": 0,
       "classifierDrops": {
-        "not a BCM/DR role": 346,
+        "not a BCM/DR role": 348,
         "off-target function": 20,
         "product/SRE resilience noise": 2,
         "generic IT title": 1
