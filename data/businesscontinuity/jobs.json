@@ -1,19 +1,127 @@
 {
-  "ingestedAt": "2026-11-29T20:06:37.264Z",
-  "total": 25,
+  "ingestedAt": "2026-12-01T01:25:41.137Z",
+  "total": 29,
   "stats": {
-    "scanned": 4734,
-    "classifierPass": 36,
-    "kept": 25,
+    "scanned": 5145,
+    "classifierPass": 43,
+    "kept": 29,
     "classifierDrops": {
-      "not a BCM/DR role": 3802,
-      "generic IT title": 514,
-      "off-target function": 241,
-      "product/SRE resilience noise": 74,
-      "manufacturing capacity resiliency": 67
+      "not a BCM/DR role": 4107,
+      "generic IT title": 575,
+      "off-target function": 265,
+      "product/SRE resilience noise": 87,
+      "manufacturing capacity resiliency": 68
     }
   },
   "jobs": [
+    {
+      "id": "td-bank-055f93e0e06760ff",
+      "sourceId": "/job/Mount-Laurel-New-Jersey/Information-Security-Specialist---Cyber-Resiliency_R_1517740",
+      "hash": "055f93e0e06760ff",
+      "company": "TD Bank",
+      "companySlug": "td-bank",
+      "title": "Information Security Specialist - Cyber Resiliency",
+      "department": null,
+      "location": "Mount Laurel, New Jersey",
+      "state": "NJ",
+      "remote": false,
+      "postedAt": "Posted Today",
+      "applyUrl": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Mount-Laurel-New-Jersey/Information-Security-Specialist---Cyber-Resiliency_R_1517740",
+      "description": "Information Security Specialist - Cyber Resiliency",
+      "salary": null,
+      "niche": "finance",
+      "source": "workday"
+    },
+    {
+      "id": "paypal-28fd894e406b9621",
+      "sourceId": "/job/Scottsdale-Arizona-United-States-of-America/Sr-Director--Sourcing-and-Third-Party-Risk-Management_R0139219",
+      "hash": "28fd894e406b9621",
+      "company": "PayPal",
+      "companySlug": "paypal",
+      "title": "Sr. Director, Sourcing and Third-Party Risk Management",
+      "department": null,
+      "location": "Scottsdale, Arizona, United States of America, United States of America",
+      "state": "AZ",
+      "remote": true,
+      "postedAt": "Posted Today",
+      "applyUrl": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Scottsdale-Arizona-United-States-of-America/Sr-Director--Sourcing-and-Third-Party-Risk-Management_R0139219",
+      "description": "The Company\n\nPayPal has been revolutionizing commerce globally for more than 25 years. Creating innovative experiences that make moving money, selling, and shopping simple, personalized, and secure, PayPal empowers consumers and businesses in approximately 200 markets to join and thrive in the global economy.\n\nWe operate a global, two-sided network at scale that connects hundreds of millions of merchants and consumers. We help merchants and consumers connect, transact, and complete payments, whether they are online or in person. PayPal is more than a connection to third-party payment networks. We provide proprietary payment solutions accepted by merchants that enable the completion of payments on our platform on behalf of our customers.\n\nWe offer our customers the flexibility to use their accounts to purchase and receive payments for goods and services, as well as the ability to transfer and withdraw funds. We enable consumers to exchange funds more safely with merchants using a variety of funding sources, which may include a bank account, a PayPal or Venmo account balance, PayPal and Venmo branded credit products, a credit card, a debit card, certain cryptocurrencies, or other stored value products such as gift cards, and eligible credit card rewards. Our PayPal, Venmo, and Xoom products also make it safer and simpler for friends and family to transfer funds to each other. We offer merchants an end-to-end payments solution that provides authorization and settlement capabilities, as well as instant access to funds and payouts. We also help merchants connect with their customers, process exchanges and returns, and manage risk. We enable consumers to engage in cross-border shopping and merchants to extend their global reach while reducing the complexity and friction involved in enabling cross-border trade.\n\nOur beliefs are the foundation for how we conduct business every day. We live each day guided by our core values of Inclusion, Innovation, Collaboration, and Wellness. Together, our values ensure that we work together as one global team with our customers at the center of everything we do – and they push us to ensure we take care of ourselves, each other, and our communities.\n\nJob Summary:\n\nPayPal is seeking a Sr. Director, Sourcing and 3rd Party Risk Management to lead a team of approximately 30 professionals who source the goods and services PayPal runs on and who protect the company from the risks that third parties introduce. The role owns two connected mandates: delivering value, speed and supplier performance across the company's global spend, and overseeing the Third Party Risk Management (TPRM) organization that governs vendor onboarding and risk assessment.\nAs a global fintech company serving hundreds of millions of consumers and merchants in more than 200 markets, PayPal operates in a heavily regulated environment where suppliers are often embedded in payments, data and technology operations. This leader ensures that every significant supplier relationship is commercially sound, resilient and compliant with regulatory expectations across jurisdictions, without slowing the business down.\n\nJob Description\n\nEssential Responsibilities:\n\n• Define and implement the organization's overall sourcing strategy, ensuring alignment with business objectives and goals.\n• Lead and mentor a team of sourcing professionals, providing guidance, training, and performance evaluations.\n• Build and maintain strategic relationships with key suppliers to ensure high-quality and timely delivery of goods and services.\n• Identify and implement cost-saving opportunities through strategic sourcing initiatives and negotiations with suppliers.\n• Develop and implement risk management strategies to mitigate supply chain disruptions and ensure business continuity.\n• Conduct market analysis to identify trends, opportunities, and potential risks in the supply chain.\n\nMinimum Qualifications\n\n• 12+ years relevant experience and a Bachelor’s degree OR Any equivalent combination of education and experience.\n\nAdditional Responsibilities &\n\nPreferred Qualifications\n\nThe Sr. Director leads roughly 30 team members across four areas: three category-based sourcing groups and the Third Party Risk Management organization.\n\nArea\n\nScope\n\nTechnology Sourcing - Cloud and infrastructure, software and SaaS, network and telecom, hardware, professional services and engineering contractors\n\nPayments, Credit and Data Sourcing - Card networks, processors and acquirers, bank and payment partners, credit and lending infrastructure, data providers, fraud and identity data, and analytics vendors\n\nCorporate Services Sourcing - Labor and contingent workforce, marketing and advertising, real estate and facilities, travel, and other indirect spend\n\nThird Party Risk Management - Vendor onboarding, risk assessment and tiering, due diligence, ongoing monitoring, issue management and regulatory readiness\n\nKey Responsibilities\n\nSourcing strategy and execution\n\n• Define and execute a global sourcing strategy across Technology, Payments/Credit/Data and Corporate Services that balances cost, quality, speed, innovation and risk.\n• Lead category strategies, negotiations and supplier consolidation for the company's largest and most strategic agreements, including multi-year and multi-region contracts.\n• Build strategic partnerships with key suppliers, with clear performance management, business reviews and value-realization tracking.\n• Partner with Finance to deliver measurable savings, cost avoidance and spend visibility, and with Legal on contract structure, terms and risk allocation.\n• Streamline the intake-to-contract process so business partners get fast, predictable support.\nThird party risk oversight\n\n• Oversee the TPRM organization and its role in vendor onboarding, inherent risk tiering, due diligence and risk assessment across security, privacy, financial, operational, resilience, compliance and geographic dimensions.\n• Ensure the TPRM program meets regulatory and supervisory expectations across PayPal's operating jurisdictions, and keep it audit-ready.\n• Establish clear risk acceptance, escalation and exception processes, and partner with Information Security, Compliance, Legal, Privacy and Business Continuity on high-risk and critical suppliers.\n• Integrate sourcing and TPRM workflows so risk is assessed early and onboarding is efficient, without trading off control rigor.\n• Report on third party risk posture, key issues and program health to senior leadership, risk committees and, as required, the Board.\nLeadership and operations\n\n• Lead, develop and retain a team of approximately 30 across sourcing and TPRM, building a high-performance, inclusive and globally distributed culture.\n• Set operating cadence, KPIs and governance, including policy, standards, controls and spend-approval frameworks.\n• Drive adoption of technology and automation, including procurement platforms, risk-assessment tooling and data analytics, to improve speed, transparency and decision quality.\n• Manage the organization's budget and resourcing, and use AI-enabled tools where appropriate to modernize sourcing and risk processes.\nQualifications\n\nRequired\n\n• 15+ years of progressive experience in strategic sourcing, procurement, vendor management or third party risk, including 8+ years leading large teams.\n• Proven track record sourcing across technology and complex services categories at a global company, ideally in financial services, payments or fintech.\n• Deep understanding of third party risk management frameworks and regulatory expectations for financial institutions and regulated entities (for example OCC, FFIEC, EBA outsourcing guidelines, DORA and comparable global requirements).\n• Experience negotiating and closing complex, high-value, multi-year commercial agreements with strategic suppliers.\n• Demonstrated ability to partner with and influence senior executives, Legal, Security, Compliance and Finance.\n• Experience with procurement and TPRM platforms, and with using data and analytics to manage spend and risk.\n• Bachelor's degree in business, finance, supply chain or a related field.\nPreferred\n\n• MBA or other advanced degree.\n• Experience building or transforming a TPRM program, including operating model, tiering methodology and tooling.\n• Exposure to payments, credit, data and real estate or facilities categories.\n• Professional certifications such as CPSM, CIPS, CTPRP or CISA.\n• Experience leading globally distributed teams across multiple regions and time zones.\nLeadership Competencies and Success Measures\n\nCompetencies\n\n• Strategic and commercial judgment: weighs cost, speed, innovation and risk, and makes sound decisions with incomplete information.\n• Risk-aware business partnership: enables the business to move quickly while holding a firm line on control standards.\n• Executive presence: communicates clearly and credibly with the C-suite, regulators, auditors and suppliers.\n• Talent leadership: attracts, develops and retains strong leaders and builds a collaborative, accountable team culture.\n• Global mindset: understands regional differences in regulation, supplier markets and ways of working.\nHow success is measured\n\n• Savings, cost avoidance and spend under management delivered against plan.\n• Time to onboard and contract new suppliers, and business partner satisfaction.\n• Percentage of critical and high-risk suppliers assessed and monitored on schedule.\n• Audit and regulatory findings related to third party oversight, and time to remediate.\n• Supplier performance, resilience and concentration-risk outcomes.\n• Team engagement, development and retention.\n\nSubsidiary:\n\nPayPal\n\nTravel Percent:\n\n0\n\n-\n\nThe base pay for this role will depend on where you work and the relevant experience and expertise you bring. The expected range of pay for this role by location is:&#xa;\n\nPrimary Location\n\n| Pay Range:\n\nScottsdale, Arizona: ($169,500.00 - $251,900.00 Annually)&#xa;\nAdditional Location(s) | Pay Range:\n\nChicago, Illinois: ($178,500.00 - $265,100.00 Annually)&#xa;San Jose, California: ($196,500.00 - $291,500.00 Annually)&#xa;&#xa;Additional compensation for this role may include an annual performance bonus, equity, or other incentive compensation, as applicable.\n\nPayPal does not charge candidates any fees for courses, applications, resume reviews, interviews, background checks, or onboarding. When making an application directly, we will never ask you to share passwords, one-time passcodes (OTP), or verification codes. Any such request is a red flag and likely part of a scam. All communication regarding your application will come from official PayPal email domains. If you suspect fraudulent activity, please report it immediately. To learn more about how to identify and avoid recruitment fraud please visit https://careers.pypl.com/contact-us .\n\nFor the majority of employees, PayPal's balanced hybrid work model offers 3 days in the office for effective in-person collaboration and 2 days at your choice of either the PayPal office or your home workspace, ensuring that you equally have the benefits and conveniences of both locations.\n\nOur Benefits:\n\nAt PayPal, we’re committed to building an equitable and inclusive global economy. And we can’t do this without our most important asset-you. That’s why we offer comprehensive, choice-based programs, to support all aspects of personal wellbeing—physical, emotional, and financial—delivering meaningful value where it matters most. We strive to create a flexible, balanced work culture with a holistic approach to benefits, including generous paid time off, healthcare coverage for you and your family, and resources to create financial security and support your mental health.\n\nWho We Are\n\nClick Here to learn more about our culture and community.\n\nCommitment to Diversity and Inclusion\n\nPayPal provides equal employment opportunity (EEO) to all persons regardless of age, color, national origin, citizenship status, physical or mental disability, race, religion, creed, gender, sex, pregnancy, sexual orientation, gender identity and/or expression, genetic information, marital status, status with regard to public assistance, veteran status, or any other characteristic protected by federal, state, or local law. In addition, PayPal will provide reasonable accommodations for qualified individuals with disabilities. If you are unable to submit an application because of incompatible assistive technology or a disability, please contact us at paypalglobaltalentacquisition@paypal.com .\n\nBelonging at PayPal:\n\nOur employees are central to advancing our mission, and we strive to create an environment where everyone can do their best work with a sense of purpose and belonging. Belonging at PayPal means creating a workplace with a sense of acceptance and security where all employees feel included and valued. We are proud to have a diverse workforce reflective of the merchants, consumers, and communities that we serve, and we continue to take tangible actions to cultivate inclusivity and belonging at PayPal.\n\nAny general requests for consideration of your skills, please Join our Talent Community .\n\nWe know the confidence gap and imposter syndrome can get in the way of meeting spectacular candidates. Please don’t hesitate to apply.",
+      "salary": null,
+      "niche": "finance",
+      "source": "workday"
+    },
+    {
+      "id": "spacex-91d17562a028c899",
+      "sourceId": "8954971002",
+      "hash": "91d17562a028c899",
+      "company": "SpaceX",
+      "companySlug": "spacex",
+      "title": "Sr. Security Analyst, Third Party Risk Management",
+      "department": "Security Engineering",
+      "location": "Washington, DC",
+      "state": "WA",
+      "remote": false,
+      "postedAt": "2026-11-30T13:52:07-05:00",
+      "applyUrl": "https://boards.greenhouse.io/spacex/jobs/8954971002?gh_jid=8954971002",
+      "description": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.\n\nSpaceXSI is building Super Intelligence to help humanity understand the universe. Our teams are building the full Super Intelligence stack: from our Colossus supercomputers, to Grok models, to our suite of applications, including Grok Bot, Grok Build, Grok Imagine, Grok Voice, and X. We're creating a powerful flywheel where more compute trains better models, better models power more useful products, and what we learn from people using those products shapes what we build next.\n\nSR. SECURITY ANALYST, THIRD PARTY RISK MANAGEMENT\n\nWe are seeking a mid-to-senior Governance, Risk, and Compliance (GRC) professional focused on third-party risk management (TPRM) to own and scale our vendor risk program as SpaceXSI grows. This role sits at the intersection of cybersecurity GRC, vendor management, and procurement: you will assess the full range of third parties the company depends on — software and SaaS providers, cloud and infrastructure partners, AI model and data providers, professional services firms, and other suppliers — from intake and due diligence through ongoing monitoring and offboarding. The ideal candidate brings a cybersecurity and GRC perspective — fluent in how cloud services, identity and access management, encryption, data flows, and AI/LLM systems actually work in production — and can translate assessment findings into clear, risk-based decisions on residual risk and compensating controls rather than simply documenting issues. You will collaborate across procurement, legal, security, privacy, engineering, and business owners to keep third-party risk clear, proportionate, and actionable across enterprise, commercial, and public-sector environments.\n\nRESPONSIBILITIES\n\n• Own the end-to-end third-party risk lifecycle — intake, inherent risk tiering, due diligence, risk decisioning, contracting support, ongoing monitoring, and offboarding — for vendors and partners across the company\n\n• Design and maintain the risk-tiering methodology and inherent risk questionnaire based on data sensitivity, system and network access, business criticality, and regulatory exposure, so that assessment depth matches actual risk and lower-risk vendors move quickly\n\n• Conduct security, privacy, and business due diligence: issue and review security questionnaires (e.g., SIG, CAIQ, custom assessments), evaluate architecture diagrams and data flows, run follow-up sessions with vendor security teams, and coordinate business checks such as corporate registration, reputational review, and insurance coverage with cross-functional partners\n\n• Critically review independent assurance reports and security documentation, including SOC 1/SOC 2 Type II reports, ISO 27001 and ISO 42001 certificates and Statements of Applicability, penetration test and vulnerability summaries, and bridge letters. Evaluate scope, carve-outs, exceptions, and complementary user entity controls (CUECs) that SpaceXSI must operate\n\n• Translate findings into clear risk decisions: weigh residual risk and compensating controls, recommend approval, conditional approval, or rejection, and document risk exceptions and risk acceptances with clear rationale, owners, and expiration dates\n\n• Partner with Legal and Procurement to define and negotiate contract security terms, including security and data protection exhibits, DPAs, breach notification, right-to-audit, sub-processor clauses, and data retention and deletion requirements, and ensure SpaceXSI's compliance obligations flow down to vendors and sub-processors\n\n• Assess the risk of AI vendors and AI-enabled services, including model and data handling, training-data use and boundaries, prompt and output controls, data residency, and alignment with AI governance frameworks (e.g., NIST AI RMF, ISO 42001, EU AI Act)\n\n• Oversee fourth parties and sub-processors: map critical downstream dependencies, track sub-processor changes, and assess concentration, business continuity, and supply-chain risk for critical vendors\n\n• Run continuous monitoring of the vendor population using security ratings, breach and threat intelligence, certification expirations, and tier-based reassessment cadences, and lead third-party response when a vendor has a security incident\n\n• Maintain the third-party risk register and track issues, findings, and remediation plans with vendors and internal owners through to closure, with defined SLAs and escalation paths\n\n• Operate and extend GRC platforms (e.g., Vanta) as the system of record for vendor inventory, assessments, and evidence; use automation, scripting, low-code, and AI-assisted workflows to streamline intake, tiering, questionnaire review, evidence collection, and reassessment\n\n• Develop and maintain TPRM policies, standards, procedures, and runbooks that align with SpaceXSI's control environment and frameworks such as SOC 2, ISO 27001, ISO 42001, and NIST CSF / SP 800-53, and support internal and external audits with third-party evidence\n\n• Create and present concise reporting on vendor risk posture, program health, open findings, high-risk vendors, and emerging third-party risk themes to GRC, Security, and business leadership, and guide business owners on TPRM requirements and expectations\n\nBASIC\n\nQUALIFICATIONS\n\n• Bachelor's degree in computer science, information security, cybersecurity, or in an engineering/STEM discipline\n\n• 5+ years of experience in third-party risk management, vendor security, cybersecurity GRC, IT audit, or a role in security, with hands-on responsibility for performing assessments rather than only administering a program\n\nPREFERRED SKILLS AND\n\nEXPERIENCE\n\n• 7+ years of third-party risk, vendor security, cybersecurity GRC, or technology audit experience (mid-to-senior scope)\n\n• Experience building, scaling, or maturing a TPRM program at a technology, cloud, AI, or fintech company, ideally in a high-growth environment\n\n• Demonstrated experience running vendor security assessments end to end across a diverse vendor population, including issuing questionnaires, evaluating evidence, assigning risk ratings, and driving remediation\n\n• Hands-on experience reviewing SOC 2 reports, ISO 27001 certifications, and penetration test summaries, including identifying scope limitations, carve-outs, exceptions, and CUECs\n\n• Solid understanding of common security and compliance frameworks (e.g., SOC 2, ISO 27001, NIST CSF, NIST SP 800-53) and how vendor controls map to them\n\n• Working technical fluency on-prem and in cloud environments (AWS, GCP, or Azure), SaaS architectures, identity and access management, encryption, data flows, incident response, and business continuity and disaster recovery — enough to evaluate vendor responses and speak credibly with engineers and vendors\n\n• Experience partnering with Legal and Procurement on vendor contract security and privacy terms (e.g., security addendums, DPAs)\n\n• Strong written and verbal communication skills, with the ability to explain risk and tradeoffs to procurement, legal, engineering, and business audiences\n\n• Familiarity with AI governance topics relevant to vendor diligence (e.g., model data handling, training-data boundaries, ISO 42001 / NIST AI RMF concepts, EU AI Act awareness)\n\n• Experience with GRC and TPRM platforms such as Vanta, Drata, OneTrust, ServiceNow VRM, Archer, or similar, and with security ratings tools (e.g., SecurityScorecard, BitSight, UpGuard)\n\n• Experience managing supply chain and vendor risk for data center hardware, including hardware compliance\n\n• Experience automating TPRM workflows with scripting, low-code, or AI-assisted tooling, such as intake forms, tiering logic, questionnaire analysis, evidence collection, and reassessment triggers\n\n• Working knowledge of data privacy frameworks (e.g., GDPR, CCPA, HIPAA) as they apply to vendors and sub-processors\n\n• Experience with supply-chain and fourth-party risk analysis, including concentration risk and business continuity for critical vendors\n\n• Experience supporting internal audits, external audits, or regulatory examinations with third-party risk evidence\n\n• Comfort operating with ambiguity — setting precedent and documenting new standards where none exist, while keeping assessments consistent and defensible\n\n• Certifications such as CTPRP, CISSP, CISA, CISM, CRISC, CIPP/US, CIPT, ISO 27001 Lead Auditor, or similar preferred\n\n• Experience supporting public sector, financial services, or other highly regulated vendor oversight requirements (e.g., FedRAMP, NIST 800-171, PCI DSS, DORA) is a plus\n\nADDITIONAL\n\nREQUIREMENTS\n\n• This role may require occasional travel\n\n• Ability to work effectively in a fast-paced, high-growth environment with evolving priorities\n\n• Must be able to handle sensitive vendor and security information with discretion\n\nCOMPENSATION AND BENEFITS\n\n$132,000 - $228,000 USD\n\nYour actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, and experience.\n\nBase salary is just one part of your total rewards package at SpaceX. You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential discretionary bonuses and the ability to purchase additional stock at a discount through an Employee Stock Purchase Plan. You will also receive access to comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short and long-term disability insurance, life insurance, paid parental leave, and various other discounts and perks. You may also accrue 3 weeks of paid vacation and will be eligible for 10 or more paid holidays per year. Employees accrue paid sick leave pursuant to Company policy which satisfies or exceeds the accrual, carryover, and use requirements of the law.\n\nITAR\n\nREQUIREMENTS\n\n• To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. § 1157, or (iv) Asylee under 8 U.S.C. § 1158, or be eligible to obtain the required authorizations from the U.S. Department of State. Learn more about the ITAR here .\n\nSpaceX is an Equal Opportunity Employer; employment with SpaceX is governed on the basis of merit, competence and qualifications and will not be influenced in any manner by race, color, religion, gender, national origin/ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability or any other legally protected status.\n\nApplicants wishing to view a copy of SpaceX’s Affirmative Action Plan for veterans and individuals with disabilities, or applicants requiring reasonable accommodation to the application/interview process should reach out to EEOCompliance@spacex.com .",
+      "salary": null,
+      "niche": "finance",
+      "source": "greenhouse"
+    },
+    {
+      "id": "spacex-cdbb7d5c8dbf69f6",
+      "sourceId": "8954967002",
+      "hash": "cdbb7d5c8dbf69f6",
+      "company": "SpaceX",
+      "companySlug": "spacex",
+      "title": "Sr. Security Analyst, Third Party Risk Management",
+      "department": "Security Engineering",
+      "location": "Palo Alto, CA",
+      "state": "CA",
+      "remote": false,
+      "postedAt": "2026-11-30T13:52:06-05:00",
+      "applyUrl": "https://boards.greenhouse.io/spacex/jobs/8954967002?gh_jid=8954967002",
+      "description": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.\n\nSpaceXSI is building Super Intelligence to help humanity understand the universe. Our teams are building the full Super Intelligence stack: from our Colossus supercomputers, to Grok models, to our suite of applications, including Grok Bot, Grok Build, Grok Imagine, Grok Voice, and X. We're creating a powerful flywheel where more compute trains better models, better models power more useful products, and what we learn from people using those products shapes what we build next.\n\nSR. SECURITY ANALYST, THIRD PARTY RISK MANAGEMENT\n\nWe are seeking a mid-to-senior Governance, Risk, and Compliance (GRC) professional focused on third-party risk management (TPRM) to own and scale our vendor risk program as SpaceXSI grows. This role sits at the intersection of cybersecurity GRC, vendor management, and procurement: you will assess the full range of third parties the company depends on — software and SaaS providers, cloud and infrastructure partners, AI model and data providers, professional services firms, and other suppliers — from intake and due diligence through ongoing monitoring and offboarding. The ideal candidate brings a cybersecurity and GRC perspective — fluent in how cloud services, identity and access management, encryption, data flows, and AI/LLM systems actually work in production — and can translate assessment findings into clear, risk-based decisions on residual risk and compensating controls rather than simply documenting issues. You will collaborate across procurement, legal, security, privacy, engineering, and business owners to keep third-party risk clear, proportionate, and actionable across enterprise, commercial, and public-sector environments.\n\nRESPONSIBILITIES\n\n• Own the end-to-end third-party risk lifecycle — intake, inherent risk tiering, due diligence, risk decisioning, contracting support, ongoing monitoring, and offboarding — for vendors and partners across the company\n\n• Design and maintain the risk-tiering methodology and inherent risk questionnaire based on data sensitivity, system and network access, business criticality, and regulatory exposure, so that assessment depth matches actual risk and lower-risk vendors move quickly\n\n• Conduct security, privacy, and business due diligence: issue and review security questionnaires (e.g., SIG, CAIQ, custom assessments), evaluate architecture diagrams and data flows, run follow-up sessions with vendor security teams, and coordinate business checks such as corporate registration, reputational review, and insurance coverage with cross-functional partners\n\n• Critically review independent assurance reports and security documentation, including SOC 1/SOC 2 Type II reports, ISO 27001 and ISO 42001 certificates and Statements of Applicability, penetration test and vulnerability summaries, and bridge letters. Evaluate scope, carve-outs, exceptions, and complementary user entity controls (CUECs) that SpaceXSI must operate\n\n• Translate findings into clear risk decisions: weigh residual risk and compensating controls, recommend approval, conditional approval, or rejection, and document risk exceptions and risk acceptances with clear rationale, owners, and expiration dates\n\n• Partner with Legal and Procurement to define and negotiate contract security terms, including security and data protection exhibits, DPAs, breach notification, right-to-audit, sub-processor clauses, and data retention and deletion requirements, and ensure SpaceXSI's compliance obligations flow down to vendors and sub-processors\n\n• Assess the risk of AI vendors and AI-enabled services, including model and data handling, training-data use and boundaries, prompt and output controls, data residency, and alignment with AI governance frameworks (e.g., NIST AI RMF, ISO 42001, EU AI Act)\n\n• Oversee fourth parties and sub-processors: map critical downstream dependencies, track sub-processor changes, and assess concentration, business continuity, and supply-chain risk for critical vendors\n\n• Run continuous monitoring of the vendor population using security ratings, breach and threat intelligence, certification expirations, and tier-based reassessment cadences, and lead third-party response when a vendor has a security incident\n\n• Maintain the third-party risk register and track issues, findings, and remediation plans with vendors and internal owners through to closure, with defined SLAs and escalation paths\n\n• Operate and extend GRC platforms (e.g., Vanta) as the system of record for vendor inventory, assessments, and evidence; use automation, scripting, low-code, and AI-assisted workflows to streamline intake, tiering, questionnaire review, evidence collection, and reassessment\n\n• Develop and maintain TPRM policies, standards, procedures, and runbooks that align with SpaceXSI's control environment and frameworks such as SOC 2, ISO 27001, ISO 42001, and NIST CSF / SP 800-53, and support internal and external audits with third-party evidence\n\n• Create and present concise reporting on vendor risk posture, program health, open findings, high-risk vendors, and emerging third-party risk themes to GRC, Security, and business leadership, and guide business owners on TPRM requirements and expectations\n\nBASIC\n\nQUALIFICATIONS\n\n• Bachelor's degree in computer science, information security, cybersecurity, or in an engineering/STEM discipline\n\n• 5+ years of experience in third-party risk management, vendor security, cybersecurity GRC, IT audit, or a role in security, with hands-on responsibility for performing assessments rather than only administering a program\n\nPREFERRED SKILLS AND\n\nEXPERIENCE\n\n• 7+ years of third-party risk, vendor security, cybersecurity GRC, or technology audit experience (mid-to-senior scope)\n\n• Experience building, scaling, or maturing a TPRM program at a technology, cloud, AI, or fintech company, ideally in a high-growth environment\n\n• Demonstrated experience running vendor security assessments end to end across a diverse vendor population, including issuing questionnaires, evaluating evidence, assigning risk ratings, and driving remediation\n\n• Hands-on experience reviewing SOC 2 reports, ISO 27001 certifications, and penetration test summaries, including identifying scope limitations, carve-outs, exceptions, and CUECs\n\n• Solid understanding of common security and compliance frameworks (e.g., SOC 2, ISO 27001, NIST CSF, NIST SP 800-53) and how vendor controls map to them\n\n• Working technical fluency on-prem and in cloud environments (AWS, GCP, or Azure), SaaS architectures, identity and access management, encryption, data flows, incident response, and business continuity and disaster recovery — enough to evaluate vendor responses and speak credibly with engineers and vendors\n\n• Experience partnering with Legal and Procurement on vendor contract security and privacy terms (e.g., security addendums, DPAs)\n\n• Strong written and verbal communication skills, with the ability to explain risk and tradeoffs to procurement, legal, engineering, and business audiences\n\n• Familiarity with AI governance topics relevant to vendor diligence (e.g., model data handling, training-data boundaries, ISO 42001 / NIST AI RMF concepts, EU AI Act awareness)\n\n• Experience with GRC and TPRM platforms such as Vanta, Drata, OneTrust, ServiceNow VRM, Archer, or similar, and with security ratings tools (e.g., SecurityScorecard, BitSight, UpGuard)\n\n• Experience managing supply chain and vendor risk for data center hardware, including hardware compliance\n\n• Experience automating TPRM workflows with scripting, low-code, or AI-assisted tooling, such as intake forms, tiering logic, questionnaire analysis, evidence collection, and reassessment triggers\n\n• Working knowledge of data privacy frameworks (e.g., GDPR, CCPA, HIPAA) as they apply to vendors and sub-processors\n\n• Experience with supply-chain and fourth-party risk analysis, including concentration risk and business continuity for critical vendors\n\n• Experience supporting internal audits, external audits, or regulatory examinations with third-party risk evidence\n\n• Comfort operating with ambiguity — setting precedent and documenting new standards where none exist, while keeping assessments consistent and defensible\n\n• Certifications such as CTPRP, CISSP, CISA, CISM, CRISC, CIPP/US, CIPT, ISO 27001 Lead Auditor, or similar preferred\n\n• Experience supporting public sector, financial services, or other highly regulated vendor oversight requirements (e.g., FedRAMP, NIST 800-171, PCI DSS, DORA) is a plus\n\nADDITIONAL\n\nREQUIREMENTS\n\n• This role may require occasional travel\n\n• Ability to work effectively in a fast-paced, high-growth environment with evolving priorities\n\n• Must be able to handle sensitive vendor and security information with discretion\n\nCOMPENSATION AND BENEFITS\n\n$132,000 - $228,000 USD\n\nYour actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, and experience.\n\nBase salary is just one part of your total rewards package at SpaceX. You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential discretionary bonuses and the ability to purchase additional stock at a discount through an Employee Stock Purchase Plan. You will also receive access to comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short and long-term disability insurance, life insurance, paid parental leave, and various other discounts and perks. You may also accrue 3 weeks of paid vacation and will be eligible for 10 or more paid holidays per year. Employees accrue paid sick leave pursuant to Company policy which satisfies or exceeds the accrual, carryover, and use requirements of the law.\n\nITAR\n\nREQUIREMENTS\n\n• To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. § 1157, or (iv) Asylee under 8 U.S.C. § 1158, or be eligible to obtain the required authorizations from the U.S. Department of State. Learn more about the ITAR here .\n\nSpaceX is an Equal Opportunity Employer; employment with SpaceX is governed on the basis of merit, competence and qualifications and will not be influenced in any manner by race, color, religion, gender, national origin/ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability or any other legally protected status.\n\nApplicants wishing to view a copy of SpaceX’s Affirmative Action Plan for veterans and individuals with disabilities, or applicants requiring reasonable accommodation to the application/interview process should reach out to EEOCompliance@spacex.com .",
+      "salary": null,
+      "niche": "finance",
+      "source": "greenhouse"
+    },
+    {
+      "id": "spacex-d71aaea581aedd6b",
+      "sourceId": "8954965002",
+      "hash": "d71aaea581aedd6b",
+      "company": "SpaceX",
+      "companySlug": "spacex",
+      "title": "Sr. Security Analyst, Third Party Risk Management",
+      "department": "Security Engineering",
+      "location": "New York City, NY",
+      "state": "NY",
+      "remote": false,
+      "postedAt": "2026-11-30T13:52:04-05:00",
+      "applyUrl": "https://boards.greenhouse.io/spacex/jobs/8954965002?gh_jid=8954965002",
+      "description": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.\n\nSpaceXSI is building Super Intelligence to help humanity understand the universe. Our teams are building the full Super Intelligence stack: from our Colossus supercomputers, to Grok models, to our suite of applications, including Grok Bot, Grok Build, Grok Imagine, Grok Voice, and X. We're creating a powerful flywheel where more compute trains better models, better models power more useful products, and what we learn from people using those products shapes what we build next.\n\nSR. SECURITY ANALYST, THIRD PARTY RISK MANAGEMENT\n\nWe are seeking a mid-to-senior Governance, Risk, and Compliance (GRC) professional focused on third-party risk management (TPRM) to own and scale our vendor risk program as SpaceXSI grows. This role sits at the intersection of cybersecurity GRC, vendor management, and procurement: you will assess the full range of third parties the company depends on — software and SaaS providers, cloud and infrastructure partners, AI model and data providers, professional services firms, and other suppliers — from intake and due diligence through ongoing monitoring and offboarding. The ideal candidate brings a cybersecurity and GRC perspective — fluent in how cloud services, identity and access management, encryption, data flows, and AI/LLM systems actually work in production — and can translate assessment findings into clear, risk-based decisions on residual risk and compensating controls rather than simply documenting issues. You will collaborate across procurement, legal, security, privacy, engineering, and business owners to keep third-party risk clear, proportionate, and actionable across enterprise, commercial, and public-sector environments.\n\nRESPONSIBILITIES\n\n• Own the end-to-end third-party risk lifecycle — intake, inherent risk tiering, due diligence, risk decisioning, contracting support, ongoing monitoring, and offboarding — for vendors and partners across the company\n\n• Design and maintain the risk-tiering methodology and inherent risk questionnaire based on data sensitivity, system and network access, business criticality, and regulatory exposure, so that assessment depth matches actual risk and lower-risk vendors move quickly\n\n• Conduct security, privacy, and business due diligence: issue and review security questionnaires (e.g., SIG, CAIQ, custom assessments), evaluate architecture diagrams and data flows, run follow-up sessions with vendor security teams, and coordinate business checks such as corporate registration, reputational review, and insurance coverage with cross-functional partners\n\n• Critically review independent assurance reports and security documentation, including SOC 1/SOC 2 Type II reports, ISO 27001 and ISO 42001 certificates and Statements of Applicability, penetration test and vulnerability summaries, and bridge letters. Evaluate scope, carve-outs, exceptions, and complementary user entity controls (CUECs) that SpaceXSI must operate\n\n• Translate findings into clear risk decisions: weigh residual risk and compensating controls, recommend approval, conditional approval, or rejection, and document risk exceptions and risk acceptances with clear rationale, owners, and expiration dates\n\n• Partner with Legal and Procurement to define and negotiate contract security terms, including security and data protection exhibits, DPAs, breach notification, right-to-audit, sub-processor clauses, and data retention and deletion requirements, and ensure SpaceXSI's compliance obligations flow down to vendors and sub-processors\n\n• Assess the risk of AI vendors and AI-enabled services, including model and data handling, training-data use and boundaries, prompt and output controls, data residency, and alignment with AI governance frameworks (e.g., NIST AI RMF, ISO 42001, EU AI Act)\n\n• Oversee fourth parties and sub-processors: map critical downstream dependencies, track sub-processor changes, and assess concentration, business continuity, and supply-chain risk for critical vendors\n\n• Run continuous monitoring of the vendor population using security ratings, breach and threat intelligence, certification expirations, and tier-based reassessment cadences, and lead third-party response when a vendor has a security incident\n\n• Maintain the third-party risk register and track issues, findings, and remediation plans with vendors and internal owners through to closure, with defined SLAs and escalation paths\n\n• Operate and extend GRC platforms (e.g., Vanta) as the system of record for vendor inventory, assessments, and evidence; use automation, scripting, low-code, and AI-assisted workflows to streamline intake, tiering, questionnaire review, evidence collection, and reassessment\n\n• Develop and maintain TPRM policies, standards, procedures, and runbooks that align with SpaceXSI's control environment and frameworks such as SOC 2, ISO 27001, ISO 42001, and NIST CSF / SP 800-53, and support internal and external audits with third-party evidence\n\n• Create and present concise reporting on vendor risk posture, program health, open findings, high-risk vendors, and emerging third-party risk themes to GRC, Security, and business leadership, and guide business owners on TPRM requirements and expectations\n\nBASIC\n\nQUALIFICATIONS\n\n• Bachelor's degree in computer science, information security, cybersecurity, or in an engineering/STEM discipline\n\n• 5+ years of experience in third-party risk management, vendor security, cybersecurity GRC, IT audit, or a role in security, with hands-on responsibility for performing assessments rather than only administering a program\n\nPREFERRED SKILLS AND\n\nEXPERIENCE\n\n• 7+ years of third-party risk, vendor security, cybersecurity GRC, or technology audit experience (mid-to-senior scope)\n\n• Experience building, scaling, or maturing a TPRM program at a technology, cloud, AI, or fintech company, ideally in a high-growth environment\n\n• Demonstrated experience running vendor security assessments end to end across a diverse vendor population, including issuing questionnaires, evaluating evidence, assigning risk ratings, and driving remediation\n\n• Hands-on experience reviewing SOC 2 reports, ISO 27001 certifications, and penetration test summaries, including identifying scope limitations, carve-outs, exceptions, and CUECs\n\n• Solid understanding of common security and compliance frameworks (e.g., SOC 2, ISO 27001, NIST CSF, NIST SP 800-53) and how vendor controls map to them\n\n• Working technical fluency on-prem and in cloud environments (AWS, GCP, or Azure), SaaS architectures, identity and access management, encryption, data flows, incident response, and business continuity and disaster recovery — enough to evaluate vendor responses and speak credibly with engineers and vendors\n\n• Experience partnering with Legal and Procurement on vendor contract security and privacy terms (e.g., security addendums, DPAs)\n\n• Strong written and verbal communication skills, with the ability to explain risk and tradeoffs to procurement, legal, engineering, and business audiences\n\n• Familiarity with AI governance topics relevant to vendor diligence (e.g., model data handling, training-data boundaries, ISO 42001 / NIST AI RMF concepts, EU AI Act awareness)\n\n• Experience with GRC and TPRM platforms such as Vanta, Drata, OneTrust, ServiceNow VRM, Archer, or similar, and with security ratings tools (e.g., SecurityScorecard, BitSight, UpGuard)\n\n• Experience managing supply chain and vendor risk for data center hardware, including hardware compliance\n\n• Experience automating TPRM workflows with scripting, low-code, or AI-assisted tooling, such as intake forms, tiering logic, questionnaire analysis, evidence collection, and reassessment triggers\n\n• Working knowledge of data privacy frameworks (e.g., GDPR, CCPA, HIPAA) as they apply to vendors and sub-processors\n\n• Experience with supply-chain and fourth-party risk analysis, including concentration risk and business continuity for critical vendors\n\n• Experience supporting internal audits, external audits, or regulatory examinations with third-party risk evidence\n\n• Comfort operating with ambiguity — setting precedent and documenting new standards where none exist, while keeping assessments consistent and defensible\n\n• Certifications such as CTPRP, CISSP, CISA, CISM, CRISC, CIPP/US, CIPT, ISO 27001 Lead Auditor, or similar preferred\n\n• Experience supporting public sector, financial services, or other highly regulated vendor oversight requirements (e.g., FedRAMP, NIST 800-171, PCI DSS, DORA) is a plus\n\nADDITIONAL\n\nREQUIREMENTS\n\n• This role may require occasional travel\n\n• Ability to work effectively in a fast-paced, high-growth environment with evolving priorities\n\n• Must be able to handle sensitive vendor and security information with discretion\n\nCOMPENSATION AND BENEFITS\n\n$132,000 - $228,000 USD\n\nYour actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, and experience.\n\nBase salary is just one part of your total rewards package at SpaceX. You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential discretionary bonuses and the ability to purchase additional stock at a discount through an Employee Stock Purchase Plan. You will also receive access to comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short and long-term disability insurance, life insurance, paid parental leave, and various other discounts and perks. You may also accrue 3 weeks of paid vacation and will be eligible for 10 or more paid holidays per year. Employees accrue paid sick leave pursuant to Company policy which satisfies or exceeds the accrual, carryover, and use requirements of the law.\n\nITAR\n\nREQUIREMENTS\n\n• To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. § 1157, or (iv) Asylee under 8 U.S.C. § 1158, or be eligible to obtain the required authorizations from the U.S. Department of State. Learn more about the ITAR here .\n\nSpaceX is an Equal Opportunity Employer; employment with SpaceX is governed on the basis of merit, competence and qualifications and will not be influenced in any manner by race, color, religion, gender, national origin/ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability or any other legally protected status.\n\nApplicants wishing to view a copy of SpaceX’s Affirmative Action Plan for veterans and individuals with disabilities, or applicants requiring reasonable accommodation to the application/interview process should reach out to EEOCompliance@spacex.com .",
+      "salary": null,
+      "niche": "finance",
+      "source": "greenhouse"
+    },
+    {
+      "id": "spacex-b7e795e2e9300187",
+      "sourceId": "8946214002",
+      "hash": "b7e795e2e9300187",
+      "company": "SpaceX",
+      "companySlug": "spacex",
+      "title": "Sr. Security Analyst, Third Party Risk Management",
+      "department": "Security Engineering",
+      "location": "Austin, TX",
+      "state": "TX",
+      "remote": false,
+      "postedAt": "2026-11-30T13:52:03-05:00",
+      "applyUrl": "https://boards.greenhouse.io/spacex/jobs/8946214002?gh_jid=8946214002",
+      "description": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.\n\nSpaceXSI is building Super Intelligence to help humanity understand the universe. Our teams are building the full Super Intelligence stack: from our Colossus supercomputers, to Grok models, to our suite of applications, including Grok Bot, Grok Build, Grok Imagine, Grok Voice, and X. We're creating a powerful flywheel where more compute trains better models, better models power more useful products, and what we learn from people using those products shapes what we build next.\n\nSR. SECURITY ANALYST, THIRD PARTY RISK MANAGEMENT\n\nWe are seeking a mid-to-senior Governance, Risk, and Compliance (GRC) professional focused on third-party risk management (TPRM) to own and scale our vendor risk program as SpaceXSI grows. This role sits at the intersection of cybersecurity GRC, vendor management, and procurement: you will assess the full range of third parties the company depends on — software and SaaS providers, cloud and infrastructure partners, AI model and data providers, professional services firms, and other suppliers — from intake and due diligence through ongoing monitoring and offboarding. The ideal candidate brings a cybersecurity and GRC perspective — fluent in how cloud services, identity and access management, encryption, data flows, and AI/LLM systems actually work in production — and can translate assessment findings into clear, risk-based decisions on residual risk and compensating controls rather than simply documenting issues. You will collaborate across procurement, legal, security, privacy, engineering, and business owners to keep third-party risk clear, proportionate, and actionable across enterprise, commercial, and public-sector environments.\n\nRESPONSIBILITIES\n\n• Own the end-to-end third-party risk lifecycle — intake, inherent risk tiering, due diligence, risk decisioning, contracting support, ongoing monitoring, and offboarding — for vendors and partners across the company\n\n• Design and maintain the risk-tiering methodology and inherent risk questionnaire based on data sensitivity, system and network access, business criticality, and regulatory exposure, so that assessment depth matches actual risk and lower-risk vendors move quickly\n\n• Conduct security, privacy, and business due diligence: issue and review security questionnaires (e.g., SIG, CAIQ, custom assessments), evaluate architecture diagrams and data flows, run follow-up sessions with vendor security teams, and coordinate business checks such as corporate registration, reputational review, and insurance coverage with cross-functional partners\n\n• Critically review independent assurance reports and security documentation, including SOC 1/SOC 2 Type II reports, ISO 27001 and ISO 42001 certificates and Statements of Applicability, penetration test and vulnerability summaries, and bridge letters. Evaluate scope, carve-outs, exceptions, and complementary user entity controls (CUECs) that SpaceXSI must operate\n\n• Translate findings into clear risk decisions: weigh residual risk and compensating controls, recommend approval, conditional approval, or rejection, and document risk exceptions and risk acceptances with clear rationale, owners, and expiration dates\n\n• Partner with Legal and Procurement to define and negotiate contract security terms, including security and data protection exhibits, DPAs, breach notification, right-to-audit, sub-processor clauses, and data retention and deletion requirements, and ensure SpaceXSI's compliance obligations flow down to vendors and sub-processors\n\n• Assess the risk of AI vendors and AI-enabled services, including model and data handling, training-data use and boundaries, prompt and output controls, data residency, and alignment with AI governance frameworks (e.g., NIST AI RMF, ISO 42001, EU AI Act)\n\n• Oversee fourth parties and sub-processors: map critical downstream dependencies, track sub-processor changes, and assess concentration, business continuity, and supply-chain risk for critical vendors\n\n• Run continuous monitoring of the vendor population using security ratings, breach and threat intelligence, certification expirations, and tier-based reassessment cadences, and lead third-party response when a vendor has a security incident\n\n• Maintain the third-party risk register and track issues, findings, and remediation plans with vendors and internal owners through to closure, with defined SLAs and escalation paths\n\n• Operate and extend GRC platforms (e.g., Vanta) as the system of record for vendor inventory, assessments, and evidence; use automation, scripting, low-code, and AI-assisted workflows to streamline intake, tiering, questionnaire review, evidence collection, and reassessment\n\n• Develop and maintain TPRM policies, standards, procedures, and runbooks that align with SpaceXSI's control environment and frameworks such as SOC 2, ISO 27001, ISO 42001, and NIST CSF / SP 800-53, and support internal and external audits with third-party evidence\n\n• Create and present concise reporting on vendor risk posture, program health, open findings, high-risk vendors, and emerging third-party risk themes to GRC, Security, and business leadership, and guide business owners on TPRM requirements and expectations\n\nBASIC\n\nQUALIFICATIONS\n\n• Bachelor's degree in computer science, information security, cybersecurity, or in an engineering/STEM discipline\n\n• 5+ years of experience in third-party risk management, vendor security, cybersecurity GRC, IT audit, or a role in security, with hands-on responsibility for performing assessments rather than only administering a program\n\nPREFERRED SKILLS AND\n\nEXPERIENCE\n\n• 7+ years of third-party risk, vendor security, cybersecurity GRC, or technology audit experience (mid-to-senior scope)\n\n• Experience building, scaling, or maturing a TPRM program at a technology, cloud, AI, or fintech company, ideally in a high-growth environment\n\n• Demonstrated experience running vendor security assessments end to end across a diverse vendor population, including issuing questionnaires, evaluating evidence, assigning risk ratings, and driving remediation\n\n• Hands-on experience reviewing SOC 2 reports, ISO 27001 certifications, and penetration test summaries, including identifying scope limitations, carve-outs, exceptions, and CUECs\n\n• Solid understanding of common security and compliance frameworks (e.g., SOC 2, ISO 27001, NIST CSF, NIST SP 800-53) and how vendor controls map to them\n\n• Working technical fluency on-prem and in cloud environments (AWS, GCP, or Azure), SaaS architectures, identity and access management, encryption, data flows, incident response, and business continuity and disaster recovery — enough to evaluate vendor responses and speak credibly with engineers and vendors\n\n• Experience partnering with Legal and Procurement on vendor contract security and privacy terms (e.g., security addendums, DPAs)\n\n• Strong written and verbal communication skills, with the ability to explain risk and tradeoffs to procurement, legal, engineering, and business audiences\n\n• Familiarity with AI governance topics relevant to vendor diligence (e.g., model data handling, training-data boundaries, ISO 42001 / NIST AI RMF concepts, EU AI Act awareness)\n\n• Experience with GRC and TPRM platforms such as Vanta, Drata, OneTrust, ServiceNow VRM, Archer, or similar, and with security ratings tools (e.g., SecurityScorecard, BitSight, UpGuard)\n\n• Experience managing supply chain and vendor risk for data center hardware, including hardware compliance\n\n• Experience automating TPRM workflows with scripting, low-code, or AI-assisted tooling, such as intake forms, tiering logic, questionnaire analysis, evidence collection, and reassessment triggers\n\n• Working knowledge of data privacy frameworks (e.g., GDPR, CCPA, HIPAA) as they apply to vendors and sub-processors\n\n• Experience with supply-chain and fourth-party risk analysis, including concentration risk and business continuity for critical vendors\n\n• Experience supporting internal audits, external audits, or regulatory examinations with third-party risk evidence\n\n• Comfort operating with ambiguity — setting precedent and documenting new standards where none exist, while keeping assessments consistent and defensible\n\n• Certifications such as CTPRP, CISSP, CISA, CISM, CRISC, CIPP/US, CIPT, ISO 27001 Lead Auditor, or similar preferred\n\n• Experience supporting public sector, financial services, or other highly regulated vendor oversight requirements (e.g., FedRAMP, NIST 800-171, PCI DSS, DORA) is a plus\n\nADDITIONAL\n\nREQUIREMENTS\n\n• This role may require occasional travel\n\n• Ability to work effectively in a fast-paced, high-growth environment with evolving priorities\n\n• Must be able to handle sensitive vendor and security information with discretion\n\nITAR\n\nREQUIREMENTS\n\n• To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. § 1157, or (iv) Asylee under 8 U.S.C. § 1158, or be eligible to obtain the required authorizations from the U.S. Department of State. Learn more about the ITAR here .\n\nSpaceX is an Equal Opportunity Employer; employment with SpaceX is governed on the basis of merit, competence and qualifications and will not be influenced in any manner by race, color, religion, gender, national origin/ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability or any other legally protected status.\n\nApplicants wishing to view a copy of SpaceX’s Affirmative Action Plan for veterans and individuals with disabilities, or applicants requiring reasonable accommodation to the application/interview process should reach out to EEOCompliance@spacex.com .",
+      "salary": null,
+      "niche": "finance",
+      "source": "greenhouse"
+    },
     {
       "id": "jpmorgan-chase-54ebd193eb49c1ff",
       "sourceId": "210811913",
@@ -28,24 +136,6 @@
       "postedAt": "2026-11-27",
       "applyUrl": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811913",
       "description": "J.P. Morgan Corporate & Investment Bank (CIB) is a global leader across banking, wholesale payments, markets and securities services. The world’s most important corporations, governments and institutions entrust us with their business in more than 100 countries. With $21.4 trillion in assets and 49,000 employees globally, the CIB provides strategic advice, raise capital, manage risk and extend liquidity in markets around the world. J.P. Morgan Securities Services, a division of the Corporate & Investment Bank, is a unique combination of related, complementary businesses, working together to provide our clients with seamless end-to-end solutions across the spectrum of custody and fund services, trading services and data solutions, all with the objective of helping our clients succeed.\n\nAs a Securities Services Operations resiliency Manager within the Operational Resiliency team, you will be responsible for the end-to-end delivery of resiliency for the Securities Services business. Operational Resiliency is of strategic importance to the firm, with a heightened focus on preparation for real world threats driven by cyber and geopolitical risks, as well as elevated regulatory scrutiny across Essential Services. Your team covers the following core disciplines: incident management, regulation, governance, planning and testing, as well as client and industry engagement. You will focus on the incident management discipline and will report into the Global Head of Resiliency for Securities Services.\n\nIn this role, you will be an execution focused professional with proven experience of delivery within Securities Services environment to join the global incident management function. You will collaborate and build partnerships across Operations, Product, Technology, Controls, and the CIB Operational Resiliency Team to lead the business response to major disruptions across systems, third parties, as well as site & staff. Your role requires a sound knowledge of the Securities Services business and understanding of client behaviors to lead the business response for major incidents and crisis events across Securities Services in the Americas.\n\nJob Responsibilities\n\n• Lead the regional coordination of the Business Incident Management response across Securities Services Operations, Product and Technology.\n• Responsible for invoking and facilitating the Incident Management Team (IMT), drafting and distributing the IMT meeting communications and tracking response actions through to completion.\n• Cross Line of Business engagement – represent Securities Services operations during major incidents within other Lines of Business which may have cross impacts to Securities Services.\n• Monitor impacts of site & staff incidents in region and be prepared to assist in the Securities Services response and communicate the Essential Service impacts.\n• Exercise judgement for escalation to business heads, CIB Resiliency, and regional Crisis Management Team heads where appropriate.\n• Ensure communication and handover to equivalent EMEA and APAC regional leads for incidents which extend beyond US Close of Day.\n• Partner with Technology and Operations to ensure relevant Post Incident Reports and Crisis After Action Reviews are completed, with remediation actions tracked to conclusion.\n• Assist with control activities to maintain the capability, including IMT plan review, membership reviews, training, and exercises.\n• Drive process and management for monthly MIS to monitor volume, impacts and threes of disruptions and completion of regional IMT control activities.\n• Lead regional and global Securities Services Incident and Crisis Management projects and initiatives.\nRequired Qualifications, Capabilities, and Skills\n\n• Must have a proven knowledge and understanding of Securities Services, with a sound understanding of one or more areas within Custody, Fund Services or Transfer Agency.\n• Ability to build strong working relationships with numerous business and technology partners.\n• Excellent verbal and written communication skills with the ability to summarize complex issues into succinct and accurate messages to senior stakeholders.\n• A proactive self-starter who takes ownership of deadlines and deliver results, with accountability and responsibility for independent workload.\n• Ability to handle pressured situations and to collate, analyze and communicate information, and prioritize tasks.\n• Flexibility to support the business during disruptive events that span regions.\n• Ability to work independently and multitask in a fast-paced environment.\n\nPreferred Qualifications\n\n, Capabilities, and Skills\n\n• Experience in incident and crisis management, although training and coaching can be provided.\n• Working knowledge of key technology platforms supporting Securities Services.\n• Understanding of client segments and behaviors.\n• Understanding of Custody market infrastructure, including agent banks and FMIs.\n• Understanding of regulatory obligations within Securities Services.\n\nManage end-to-end delivery of resiliency for the Securities Services business.\n\nManage end-to-end delivery of resiliency for the Securities Services business.\n\nSecurities Services Operations Resiliency Manager, Vice President",
-      "salary": null,
-      "niche": "finance",
-      "source": "oracle"
-    },
-    {
-      "id": "jpmorgan-chase-2199cefc353814b6",
-      "sourceId": "210810508",
-      "hash": "2199cefc353814b6",
-      "company": "JPMorgan Chase",
-      "companySlug": "jpmorgan-chase",
-      "title": "Product Manager – Firmwide Resiliency Product - Vice President",
-      "department": null,
-      "location": "Jersey City, NJ, United States",
-      "state": "NJ",
-      "remote": false,
-      "postedAt": "2026-11-25",
-      "applyUrl": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810508",
-      "description": "Help shape a product that enables teams to respond to business disruptions as they unfold. You’ll work across the firm to improve the tools and experiences that support business and technology resiliency.\n\nJob summary\nAs a Product Director on the Firmwide Resiliency Product Management team, you will lead the evolution of a product that helps resiliency managers plan for and respond to business disruptions. You will partner with teams across the firm to deliver an integrated experience and turn user needs into a clear, outcome-focused roadmap. You will use iterative delivery and approved artificial intelligence tools to test ideas, learn from users, and scale effective capabilities.\n\nJob responsibilities\n\n• Lead cross-functional teams through the product development lifecycle, improve the resiliency manager experience, and deliver against product roadmaps.\n• Track roadmap progress, identify delivery risks, and escalate concerns.\n• Partner with technology teams to integrate intelligent assistance and automation into the product experience.\n• Deliver iteratively through rapid prototyping, user feedback, and small, empowered teams.\n• Build and maintain long-term roadmaps with business, function, and other firmwide stakeholders.\n• Partner with technology leads and product owners to modernize the product and deliver roadmap-aligned solutions.\n• Translate stakeholder strategy and requirements into actionable work for product owners and development teams, including user stories and acceptance criteria.\n• Provide subject matter expertise and impact analysis for control-related initiatives, supporting implementation across relevant teams.\n• Manage concurrent workstreams to improve outcomes, identify solutions, and mitigate issues.\n• Partner with program management colleagues to provide accurate progress updates and present roadmaps, solutions, and status to senior stakeholders.\nRequired qualifications, capabilities, and skills\n\n• At least 5 years of product management experience, including ownership of products across discovery, delivery, adoption, and optimization.\n• Experience translating complex user needs into clear technical requirements using agile methods and work-management tools.\n• Experience delivering iteratively with design and engineering teams, using prototyping and user feedback to improve products.\n• Experience leading customer discovery, including research, workflow analysis, and pain-point identification, and using findings to inform a prioritized roadmap.\n• Experience incorporating artificial intelligence capabilities into products, such as workflow orchestration or decision support, with attention to controls, transparency, and auditability.\n• Experience managing product backlogs, including defining epics, user stories, and testable acceptance criteria.\n• Experience establishing success metrics and using data to guide prioritization and investment decisions.\n• Experience supporting product launches and change management, including readiness, training, documentation, or post-launch support.\n• Strong written and verbal communication skills, including the ability to communicate with varied stakeholder groups.\n• Experience managing multiple workstreams and adapting to changing priorities while meeting deadlines.\n\nPreferred qualifications\n\n, capabilities, and skills\n\n• Familiarity with data analytics or artificial intelligence tools such as GitHub Copilot, Claude Code, Tableau, Alteryx, or Python.\n• Experience in financial services, auditing, compliance, or consulting, with an understanding of risk and controls management.\n• Familiarity with compliance or regulatory requirements relevant to consumer banking.\n\nLead the evolution of a resiliency product that helps teams prepare for, manage, and respond to business disruptions.\n\nLead the evolution of a resiliency product that helps teams prepare for, manage, and respond to business disruptions.\n\nProduct Manager – Firmwide Resiliency Product - Vice President",
       "salary": null,
       "niche": "finance",
       "source": "oracle"
@@ -445,24 +535,6 @@
       "salary": null,
       "niche": null,
       "source": "greenhouse"
-    },
-    {
-      "id": "waymo-632ed8cc2a8253c5",
-      "sourceId": "8143391",
-      "hash": "632ed8cc2a8253c5",
-      "company": "Waymo",
-      "companySlug": "waymo",
-      "title": "Lead, Resilience Governance",
-      "department": "Safety (7GB)",
-      "location": "Mountain View, CA, USA; San Francisco, CA, USA; Tempe, AZ, USA",
-      "state": "CA",
-      "remote": true,
-      "postedAt": "2026-08-20T17:18:57-04:00",
-      "applyUrl": "https://careers.withwaymo.com/jobs?gh_jid=8143391",
-      "description": "Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while saving thousands of lives now lost to traffic crashes. The Waymo Driver powers Waymo’s fully autonomous ride-hail service and can also be applied to a range of vehicle platforms and product use cases. The Waymo Driver has provided over ten million rider-only trips, enabled by its experience autonomously driving over 100 million miles on public roads and tens of billions in simulation across 15+ U.S. states.\n\nThe Waymo Safety team works to promote and help to continuously improve the safety of Waymo’s fully autonomous driving technology. Our experts develop safety goals and strategies, and conduct safety engineering analyses to ensure safety is being considered throughout the design and development of our vehicles. The team develops and promotes safety strategies and policies for autonomous vehicles for its work with regulatory authorities, lawmakers, law enforcement and public and non-profit organizations. Our Safety Team also helps advise on compliance with applicable environmental, health, and safety regulations.\n\nIn this hybrid role you will report into our Program Manager, Resilience Policy & Process.\n\nYou will:\n\n• Build, own, and continuously improve resilience policies, standards, and plans (including incident and crisis response), ensuring direct alignment with Waymo's Safety Management System (SMS).\n\n• Cultivate and manage robust cross-functional partnerships (e.g., with Product, Engineering, Operations, Facilities, Legal, and Policy) to design complex process flows, escalation pathways, and robust operational tooling for event-response protocols globally.\n\n• Lead value stream and process mapping initiatives (from monitoring/triggers to severity categorization) and project manage sub-working groups to standardize resilient workflows across new and existing markets.\n\n• Drive continuous improvement and SMS assurance by incorporating post-incident reviews and retrospectives to determine root causes, identify corrective actions, and prevent future occurrences.\n\n• Ensure vendor and partner continuity plans are robustly aligned to support scalability; support the organization's preparation for external audits, inspections, or regulatory assessments across new global geos.\n\nYou have:\n\n• 5+ years of experience building and writing policy, standards, and processes, especially in resilience, incident management, operations, and/or business continuity.\n\n• Track record of strong cross-functional partnership with diverse stakeholders, especially to design complex process and escalation flows with a Product and Engineering focus.\n\n• Extreme curiosity to understand the status quo, always asks “why?”, and considers alternatives.\n\n• Exceptional attention to detail with the ability to synthesize complex information into clear and concise documentation.\n\n• Experience reviewing and participating in after action reviews and retrospectives to identify action items for continuous improvement initiatives. Ability to productively solicit feedback and input from stakeholders to build a comprehensive narrative.\n\nWe prefer:\n\n• Experience with technical writing, especially in a Safety, Product, or Operations focused environment.\n\n• Background in the autonomous, transportation, and/or weather forecast and response fields.\n\n• Experience contributing to the implementation or revision of Safety Management Systems (SMS) or equivalent compliance programs.\n\n• Experience in highly regulated industries such as Automotive, Maritime, Aviation, or similar sectors, providing familiarity with safety-critical systems, compliance frameworks, and complex operational procedures.\n\n• Certifications or other relevant experience with incident management and business continuity best practices and frameworks (e.g., NIMS/ICS, ITIL Incident Management, or similar), indicating a structured approach to incident handling and continuous improvement.\n\nTravel:\n\n• As required, < 20%\n\nThe expected base salary range for this full-time position across US locations is listed below. Actual starting pay will be based on job-related factors, including exact work location, experience, relevant training and education, and skill level. Your recruiter can share more about the specific salary range for the role location or, if the role can be performed remote, the specific salary range for your preferred location, during the hiring process.\n\nWaymo employees are also eligible to participate in Waymo’s discretionary annual bonus program, equity incentive plan, and generous Company benefits program, subject to eligibility requirements.\n\nSalary Range\n\n$168,000 — $207,000 USD",
-      "salary": null,
-      "niche": null,
-      "source": "greenhouse"
     }
   ],
   "reports": [
@@ -569,52 +641,55 @@
     {
       "company": "TD Bank",
       "ats": "workday",
-      "scanned": 178,
+      "scanned": 170,
       "classifierPass": 3,
-      "kept": 0,
+      "kept": 1,
       "fetched": 3,
       "classifierDrops": {
-        "not a BCM/DR role": 153,
-        "generic IT title": 19,
+        "not a BCM/DR role": 146,
+        "generic IT title": 18,
         "off-target function": 3
       }
     },
     {
       "company": "BMO",
       "ats": "workday",
-      "scanned": 78,
+      "scanned": 72,
       "classifierPass": 1,
       "kept": 0,
       "fetched": 1,
       "classifierDrops": {
-        "not a BCM/DR role": 67,
+        "not a BCM/DR role": 60,
         "generic IT title": 2,
-        "off-target function": 6,
+        "off-target function": 7,
         "product/SRE resilience noise": 2
       }
     },
     {
       "company": "PayPal",
       "ats": "workday",
-      "scanned": 0,
-      "classifierPass": 0,
-      "kept": 0,
-      "fetched": 0,
-      "classifierDrops": {},
-      "error": "Workday PayPal 429 https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs"
+      "scanned": 83,
+      "classifierPass": 2,
+      "kept": 1,
+      "fetched": 2,
+      "classifierDrops": {
+        "not a BCM/DR role": 54,
+        "off-target function": 14,
+        "generic IT title": 13
+      }
     },
     {
       "company": "JPMorgan Chase",
       "ats": "oracle",
-      "scanned": 320,
+      "scanned": 330,
       "classifierPass": 28,
-      "kept": 21,
+      "kept": 20,
       "fetched": 28,
       "classifierDrops": {
-        "not a BCM/DR role": 210,
-        "off-target function": 16,
-        "generic IT title": 49,
-        "product/SRE resilience noise": 17
+        "not a BCM/DR role": 219,
+        "product/SRE resilience noise": 18,
+        "off-target function": 9,
+        "generic IT title": 56
       }
     },
     {
@@ -625,11 +700,10 @@
       "kept": 1,
       "fetched": 1,
       "classifierDrops": {
-        "not a BCM/DR role": 132,
-        "generic IT title": 7,
+        "not a BCM/DR role": 134,
         "off-target function": 9,
         "product/SRE resilience noise": 4,
-        "manufacturing capacity resiliency": 1
+        "generic IT title": 6
       }
     },
     {
@@ -645,12 +719,16 @@
     {
       "company": "Truist",
       "ats": "workday",
-      "scanned": 0,
+      "scanned": 66,
       "classifierPass": 0,
       "kept": 0,
       "fetched": 0,
-      "classifierDrops": {},
-      "error": "Workday Truist 429 https://truist.wd1.myworkdayjobs.com/wday/cxs/truist/Careers/jobs"
+      "classifierDrops": {
+        "not a BCM/DR role": 51,
+        "generic IT title": 12,
+        "product/SRE resilience noise": 1,
+        "off-target function": 2
+      }
     },
     {
       "company": "Regions Bank",
@@ -666,13 +744,13 @@
       "company": "UnitedHealth Group",
       "ats": "talentbrew",
       "scanned": 86,
-      "classifierPass": 1,
+      "classifierPass": 3,
       "kept": 1,
-      "fetched": 1,
+      "fetched": 3,
       "classifierDrops": {
-        "not a BCM/DR role": 67,
-        "off-target function": 10,
-        "generic IT title": 5,
+        "not a BCM/DR role": 68,
+        "off-target function": 6,
+        "generic IT title": 6,
         "manufacturing capacity resiliency": 1,
         "product/SRE resilience noise": 2
       }
@@ -735,35 +813,35 @@
       "kept": 0,
       "fetched": 0,
       "classifierDrops": {
-        "not a BCM/DR role": 85,
+        "not a BCM/DR role": 86,
         "off-target function": 19,
-        "generic IT title": 10
+        "generic IT title": 9
       }
     },
     {
       "company": "Waymo",
       "ats": "greenhouse",
-      "scanned": 353,
-      "classifierPass": 2,
-      "kept": 2,
-      "fetched": 2,
+      "scanned": 352,
+      "classifierPass": 1,
+      "kept": 1,
+      "fetched": 1,
       "classifierDrops": {
-        "generic IT title": 55,
-        "not a BCM/DR role": 280,
-        "off-target function": 9,
+        "generic IT title": 54,
+        "not a BCM/DR role": 282,
         "product/SRE resilience noise": 5,
+        "off-target function": 8,
         "manufacturing capacity resiliency": 2
       }
     },
     {
       "company": "Cockroach Labs",
       "ats": "greenhouse",
-      "scanned": 11,
+      "scanned": 9,
       "classifierPass": 0,
       "kept": 0,
       "fetched": 0,
       "classifierDrops": {
-        "not a BCM/DR role": 9,
+        "not a BCM/DR role": 7,
         "off-target function": 2
       }
     },
@@ -810,12 +888,12 @@
     {
       "company": "Roche",
       "ats": "workday",
-      "scanned": 51,
+      "scanned": 52,
       "classifierPass": 0,
       "kept": 0,
       "fetched": 0,
       "classifierDrops": {
-        "not a BCM/DR role": 45,
+        "not a BCM/DR role": 46,
         "generic IT title": 4,
         "product/SRE resilience noise": 1,
         "off-target function": 1
@@ -824,13 +902,13 @@
     {
       "company": "AbbVie",
       "ats": "smartrecruiters",
-      "scanned": 371,
+      "scanned": 380,
       "classifierPass": 0,
       "kept": 0,
       "fetched": 0,
       "classifierDrops": {
-        "not a BCM/DR role": 348,
-        "off-target function": 20,
+        "off-target function": 24,
+        "not a BCM/DR role": 353,
         "product/SRE resilience noise": 2,
         "generic IT title": 1
       }
@@ -838,29 +916,29 @@
     {
       "company": "Jamf",
       "ats": "greenhouse",
-      "scanned": 32,
+      "scanned": 30,
       "classifierPass": 0,
       "kept": 0,
       "fetched": 0,
       "classifierDrops": {
-        "not a BCM/DR role": 23,
-        "off-target function": 5,
+        "not a BCM/DR role": 22,
+        "off-target function": 4,
         "generic IT title": 4
       }
     },
     {
       "company": "SpaceX",
       "ats": "greenhouse",
-      "scanned": 2891,
-      "classifierPass": 0,
-      "kept": 0,
-      "fetched": 0,
+      "scanned": 3153,
+      "classifierPass": 4,
+      "kept": 4,
+      "fetched": 4,
       "classifierDrops": {
-        "not a BCM/DR role": 2299,
-        "generic IT title": 356,
-        "off-target function": 132,
-        "manufacturing capacity resiliency": 63,
-        "product/SRE resilience noise": 41
+        "not a BCM/DR role": 2497,
+        "generic IT title": 388,
+        "off-target function": 148,
+        "manufacturing capacity resiliency": 65,
+        "product/SRE resilience noise": 51
       }
     },
     {
@@ -926,12 +1004,12 @@
     {
       "company": "MSU Federal Credit Union",
       "ats": "ultipro",
-      "scanned": 17,
+      "scanned": 13,
       "classifierPass": 0,
       "kept": 0,
       "fetched": 0,
       "classifierDrops": {
-        "not a BCM/DR role": 14,
+        "not a BCM/DR role": 10,
         "off-target function": 1,
         "generic IT title": 2
       }
@@ -971,12 +1049,13 @@
     {
       "company": "Navy Federal Credit Union",
       "ats": "oracle",
-      "scanned": 54,
+      "scanned": 57,
       "classifierPass": 0,
       "kept": 0,
       "fetched": 0,
       "classifierDrops": {
-        "not a BCM/DR role": 53,
+        "not a BCM/DR role": 55,
+        "product/SRE resilience noise": 1,
         "off-target function": 1
       }
     },
