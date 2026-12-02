@@ -36,6 +36,7 @@ export const companies: Company[] = [
     site: "GMI_External_Careers",
     searchText: PACKAGING_QUERY,
     searchTexts: [...ENGINEER_QUERIES],
+    country: "USA",
     niche: "food-beverage",
   },
   {
@@ -48,6 +49,7 @@ export const companies: Company[] = [
     site: "CorporateCareers",
     searchText: PACKAGING_QUERY,
     searchTexts: [...ENGINEER_QUERIES],
+    country: "USA",
     niche: "industrial",
   },
   {
@@ -165,6 +167,7 @@ export const companies: Company[] = [
     site: "silgan",
     searchText: PACKAGING_QUERY,
     searchTexts: [...ENGINEER_QUERIES],
+    country: "USA",
     niche: "industrial",
   },
   {
@@ -177,6 +180,7 @@ export const companies: Company[] = [
     site: "silgan",
     searchText: PACKAGING_QUERY,
     searchTexts: [...ENGINEER_QUERIES],
+    country: "USA",
     niche: "industrial",
   },
   {
@@ -185,6 +189,8 @@ export const companies: Company[] = [
     ats: "successfactors",
     careerUrl: "https://jobs.aptar.com",
     searchText: PACKAGING_QUERY,
+    searchTexts: [...ENGINEER_ONLY],
+    country: "USA",
     niche: "industrial",
   },
   {
@@ -344,6 +350,8 @@ export const companies: Company[] = [
     ats: "successfactors",
     careerUrl: "https://jobs.ball.com",
     searchText: PACKAGING_QUERY,
+    searchTexts: [...ENGINEER_ONLY],
+    country: "USA",
     niche: "cpg",
   },
   {
@@ -352,6 +360,8 @@ export const companies: Company[] = [
     ats: "successfactors",
     careerUrl: "https://jobs.sealedair.com",
     searchText: PACKAGING_QUERY,
+    searchTexts: [...ENGINEER_ONLY],
+    country: "USA",
     niche: "industrial",
   },
   {
@@ -360,6 +370,8 @@ export const companies: Company[] = [
     ats: "successfactors",
     careerUrl: "https://jobs-sf.amcor.com",
     searchText: PACKAGING_QUERY,
+    searchTexts: [...ENGINEER_ONLY],
+    country: "USA",
     niche: "industrial",
   },
   {
@@ -368,6 +380,8 @@ export const companies: Company[] = [
     ats: "successfactors",
     careerUrl: "https://www.nestlejobs.com",
     searchText: PACKAGING_QUERY,
+    searchTexts: [...ENGINEER_ONLY],
+    country: "USA",
     niche: "food-beverage",
   },
   {
@@ -376,6 +390,7 @@ export const companies: Company[] = [
     ats: "greenhouse",
     careerUrl: "https://job-boards.greenhouse.io/berlinpackaging",
     boardToken: "berlinpackaging",
+    country: "USA",
     niche: "industrial",
   },
   {
@@ -384,6 +399,7 @@ export const companies: Company[] = [
     ats: "greenhouse",
     careerUrl: "https://job-boards.greenhouse.io/ernestpackagingsolutions",
     boardToken: "ernestpackagingsolutions",
+    country: "USA",
     niche: "industrial",
   },
   {
@@ -666,6 +682,16 @@ export const companies: Company[] = [
     searchTexts: ["packaging engineer", "device and packaging", "packaging technologist"],
     country: "USA",
     niche: "pharma",
+  },
+  {
+    name: "Amway",
+    slug: "amway",
+    ats: "successfactors",
+    careerUrl: "https://jobs.amway.com",
+    searchText: PACKAGING_QUERY,
+    searchTexts: [...ENGINEER_ONLY],
+    country: "USA",
+    niche: "cpg",
   },
 
 ];

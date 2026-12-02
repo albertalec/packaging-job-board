@@ -114,12 +114,19 @@ export async function runIngest(verticalId = parseVerticalArg(process.argv)) {
   setIngestClassifier(vertical.ingest.classifier);
 
   const companies = await loadCompanies(vertical.id);
+  // Non-Workday first so a Workday 429 storm still yields inventory from Phenom/SF/etc.
+  const ordered = [...companies].sort((a, b) => {
+    const aw = a.ats === "workday" ? 1 : 0;
+    const bw = b.ats === "workday" ? 1 : 0;
+    return aw - bw;
+  });
   const reports: SourceReport[] = [];
   const employerSummaries: EmployerIngestStats[] = [];
   const seen = new Set<string>();
   const jobs: NormalizedJob[] = [];
 
-  for (const company of companies) {
+  for (let index = 0; index < ordered.length; index++) {
+    const company = ordered[index]!;
     process.stdout.write(`Ingest ${company.name} (${company.ats})… `);
     try {
       const { jobs: raw, stats: employerStats } = await ingestCompany(company);
@@ -139,6 +146,17 @@ export async function runIngest(verticalId = parseVerticalArg(process.argv)) {
       employerSummaries.push(emptyEmployerStats());
       reports.push(toSourceReport(company, emptyEmployerStats(), 0, message));
       console.log(`skip (${message})`);
+      // After a Workday rate-limit, pause before the next tenant.
+      if (company.ats === "workday" && /\b429\b/.test(message)) {
+        await new Promise((resolve) => setTimeout(resolve, 8_000));
+      }
+    }
+    // Space requests so Workday/shared CDNs are less likely to 429 mid-run.
+    if (index < ordered.length - 1) {
+      const next = ordered[index + 1]!;
+      const pauseMs =
+        company.ats === "workday" || next.ats === "workday" ? 2_000 : 400;
+      await new Promise((resolve) => setTimeout(resolve, pauseMs));
     }
   }
 
