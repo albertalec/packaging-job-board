@@ -1,16 +1,16 @@
 {
-  "ingestedAt": "2026-12-01T01:25:41.137Z",
-  "total": 29,
+  "ingestedAt": "2026-12-02T10:22:50.340Z",
+  "total": 28,
   "stats": {
-    "scanned": 5145,
-    "classifierPass": 43,
-    "kept": 29,
+    "scanned": 5098,
+    "classifierPass": 40,
+    "kept": 28,
     "classifierDrops": {
-      "not a BCM/DR role": 4107,
-      "generic IT title": 575,
-      "off-target function": 265,
-      "product/SRE resilience noise": 87,
-      "manufacturing capacity resiliency": 68
+      "not a BCM/DR role": 4075,
+      "generic IT title": 577,
+      "off-target function": 250,
+      "product/SRE resilience noise": 83,
+      "manufacturing capacity resiliency": 73
     }
   },
   "jobs": [
@@ -25,7 +25,7 @@
       "location": "Mount Laurel, New Jersey",
       "state": "NJ",
       "remote": false,
-      "postedAt": "Posted Today",
+      "postedAt": "Posted 2 Days Ago",
       "applyUrl": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Mount-Laurel-New-Jersey/Information-Security-Specialist---Cyber-Resiliency_R_1517740",
       "description": "Information Security Specialist - Cyber Resiliency",
       "salary": null,
@@ -33,19 +33,19 @@
       "source": "workday"
     },
     {
-      "id": "paypal-28fd894e406b9621",
-      "sourceId": "/job/Scottsdale-Arizona-United-States-of-America/Sr-Director--Sourcing-and-Third-Party-Risk-Management_R0139219",
-      "hash": "28fd894e406b9621",
-      "company": "PayPal",
-      "companySlug": "paypal",
-      "title": "Sr. Director, Sourcing and Third-Party Risk Management",
+      "id": "td-bank-b5ffcdbbfdeff4ac",
+      "sourceId": "/job/Greenville-South-Carolina/Group-Risk-Specialist--US--Strategic-Resilience-Risk-Oversight_R_1518719-1",
+      "hash": "b5ffcdbbfdeff4ac",
+      "company": "TD Bank",
+      "companySlug": "td-bank",
+      "title": "Group Risk Specialist (US) Strategic Resilience Risk Oversight",
       "department": null,
-      "location": "Scottsdale, Arizona, United States of America, United States of America",
-      "state": "AZ",
-      "remote": true,
-      "postedAt": "Posted Today",
-      "applyUrl": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Scottsdale-Arizona-United-States-of-America/Sr-Director--Sourcing-and-Third-Party-Risk-Management_R0139219",
-      "description": "The Company\n\nPayPal has been revolutionizing commerce globally for more than 25 years. Creating innovative experiences that make moving money, selling, and shopping simple, personalized, and secure, PayPal empowers consumers and businesses in approximately 200 markets to join and thrive in the global economy.\n\nWe operate a global, two-sided network at scale that connects hundreds of millions of merchants and consumers. We help merchants and consumers connect, transact, and complete payments, whether they are online or in person. PayPal is more than a connection to third-party payment networks. We provide proprietary payment solutions accepted by merchants that enable the completion of payments on our platform on behalf of our customers.\n\nWe offer our customers the flexibility to use their accounts to purchase and receive payments for goods and services, as well as the ability to transfer and withdraw funds. We enable consumers to exchange funds more safely with merchants using a variety of funding sources, which may include a bank account, a PayPal or Venmo account balance, PayPal and Venmo branded credit products, a credit card, a debit card, certain cryptocurrencies, or other stored value products such as gift cards, and eligible credit card rewards. Our PayPal, Venmo, and Xoom products also make it safer and simpler for friends and family to transfer funds to each other. We offer merchants an end-to-end payments solution that provides authorization and settlement capabilities, as well as instant access to funds and payouts. We also help merchants connect with their customers, process exchanges and returns, and manage risk. We enable consumers to engage in cross-border shopping and merchants to extend their global reach while reducing the complexity and friction involved in enabling cross-border trade.\n\nOur beliefs are the foundation for how we conduct business every day. We live each day guided by our core values of Inclusion, Innovation, Collaboration, and Wellness. Together, our values ensure that we work together as one global team with our customers at the center of everything we do – and they push us to ensure we take care of ourselves, each other, and our communities.\n\nJob Summary:\n\nPayPal is seeking a Sr. Director, Sourcing and 3rd Party Risk Management to lead a team of approximately 30 professionals who source the goods and services PayPal runs on and who protect the company from the risks that third parties introduce. The role owns two connected mandates: delivering value, speed and supplier performance across the company's global spend, and overseeing the Third Party Risk Management (TPRM) organization that governs vendor onboarding and risk assessment.\nAs a global fintech company serving hundreds of millions of consumers and merchants in more than 200 markets, PayPal operates in a heavily regulated environment where suppliers are often embedded in payments, data and technology operations. This leader ensures that every significant supplier relationship is commercially sound, resilient and compliant with regulatory expectations across jurisdictions, without slowing the business down.\n\nJob Description\n\nEssential Responsibilities:\n\n• Define and implement the organization's overall sourcing strategy, ensuring alignment with business objectives and goals.\n• Lead and mentor a team of sourcing professionals, providing guidance, training, and performance evaluations.\n• Build and maintain strategic relationships with key suppliers to ensure high-quality and timely delivery of goods and services.\n• Identify and implement cost-saving opportunities through strategic sourcing initiatives and negotiations with suppliers.\n• Develop and implement risk management strategies to mitigate supply chain disruptions and ensure business continuity.\n• Conduct market analysis to identify trends, opportunities, and potential risks in the supply chain.\n\nMinimum Qualifications\n\n• 12+ years relevant experience and a Bachelor’s degree OR Any equivalent combination of education and experience.\n\nAdditional Responsibilities &\n\nPreferred Qualifications\n\nThe Sr. Director leads roughly 30 team members across four areas: three category-based sourcing groups and the Third Party Risk Management organization.\n\nArea\n\nScope\n\nTechnology Sourcing - Cloud and infrastructure, software and SaaS, network and telecom, hardware, professional services and engineering contractors\n\nPayments, Credit and Data Sourcing - Card networks, processors and acquirers, bank and payment partners, credit and lending infrastructure, data providers, fraud and identity data, and analytics vendors\n\nCorporate Services Sourcing - Labor and contingent workforce, marketing and advertising, real estate and facilities, travel, and other indirect spend\n\nThird Party Risk Management - Vendor onboarding, risk assessment and tiering, due diligence, ongoing monitoring, issue management and regulatory readiness\n\nKey Responsibilities\n\nSourcing strategy and execution\n\n• Define and execute a global sourcing strategy across Technology, Payments/Credit/Data and Corporate Services that balances cost, quality, speed, innovation and risk.\n• Lead category strategies, negotiations and supplier consolidation for the company's largest and most strategic agreements, including multi-year and multi-region contracts.\n• Build strategic partnerships with key suppliers, with clear performance management, business reviews and value-realization tracking.\n• Partner with Finance to deliver measurable savings, cost avoidance and spend visibility, and with Legal on contract structure, terms and risk allocation.\n• Streamline the intake-to-contract process so business partners get fast, predictable support.\nThird party risk oversight\n\n• Oversee the TPRM organization and its role in vendor onboarding, inherent risk tiering, due diligence and risk assessment across security, privacy, financial, operational, resilience, compliance and geographic dimensions.\n• Ensure the TPRM program meets regulatory and supervisory expectations across PayPal's operating jurisdictions, and keep it audit-ready.\n• Establish clear risk acceptance, escalation and exception processes, and partner with Information Security, Compliance, Legal, Privacy and Business Continuity on high-risk and critical suppliers.\n• Integrate sourcing and TPRM workflows so risk is assessed early and onboarding is efficient, without trading off control rigor.\n• Report on third party risk posture, key issues and program health to senior leadership, risk committees and, as required, the Board.\nLeadership and operations\n\n• Lead, develop and retain a team of approximately 30 across sourcing and TPRM, building a high-performance, inclusive and globally distributed culture.\n• Set operating cadence, KPIs and governance, including policy, standards, controls and spend-approval frameworks.\n• Drive adoption of technology and automation, including procurement platforms, risk-assessment tooling and data analytics, to improve speed, transparency and decision quality.\n• Manage the organization's budget and resourcing, and use AI-enabled tools where appropriate to modernize sourcing and risk processes.\nQualifications\n\nRequired\n\n• 15+ years of progressive experience in strategic sourcing, procurement, vendor management or third party risk, including 8+ years leading large teams.\n• Proven track record sourcing across technology and complex services categories at a global company, ideally in financial services, payments or fintech.\n• Deep understanding of third party risk management frameworks and regulatory expectations for financial institutions and regulated entities (for example OCC, FFIEC, EBA outsourcing guidelines, DORA and comparable global requirements).\n• Experience negotiating and closing complex, high-value, multi-year commercial agreements with strategic suppliers.\n• Demonstrated ability to partner with and influence senior executives, Legal, Security, Compliance and Finance.\n• Experience with procurement and TPRM platforms, and with using data and analytics to manage spend and risk.\n• Bachelor's degree in business, finance, supply chain or a related field.\nPreferred\n\n• MBA or other advanced degree.\n• Experience building or transforming a TPRM program, including operating model, tiering methodology and tooling.\n• Exposure to payments, credit, data and real estate or facilities categories.\n• Professional certifications such as CPSM, CIPS, CTPRP or CISA.\n• Experience leading globally distributed teams across multiple regions and time zones.\nLeadership Competencies and Success Measures\n\nCompetencies\n\n• Strategic and commercial judgment: weighs cost, speed, innovation and risk, and makes sound decisions with incomplete information.\n• Risk-aware business partnership: enables the business to move quickly while holding a firm line on control standards.\n• Executive presence: communicates clearly and credibly with the C-suite, regulators, auditors and suppliers.\n• Talent leadership: attracts, develops and retains strong leaders and builds a collaborative, accountable team culture.\n• Global mindset: understands regional differences in regulation, supplier markets and ways of working.\nHow success is measured\n\n• Savings, cost avoidance and spend under management delivered against plan.\n• Time to onboard and contract new suppliers, and business partner satisfaction.\n• Percentage of critical and high-risk suppliers assessed and monitored on schedule.\n• Audit and regulatory findings related to third party oversight, and time to remediate.\n• Supplier performance, resilience and concentration-risk outcomes.\n• Team engagement, development and retention.\n\nSubsidiary:\n\nPayPal\n\nTravel Percent:\n\n0\n\n-\n\nThe base pay for this role will depend on where you work and the relevant experience and expertise you bring. The expected range of pay for this role by location is:&#xa;\n\nPrimary Location\n\n| Pay Range:\n\nScottsdale, Arizona: ($169,500.00 - $251,900.00 Annually)&#xa;\nAdditional Location(s) | Pay Range:\n\nChicago, Illinois: ($178,500.00 - $265,100.00 Annually)&#xa;San Jose, California: ($196,500.00 - $291,500.00 Annually)&#xa;&#xa;Additional compensation for this role may include an annual performance bonus, equity, or other incentive compensation, as applicable.\n\nPayPal does not charge candidates any fees for courses, applications, resume reviews, interviews, background checks, or onboarding. When making an application directly, we will never ask you to share passwords, one-time passcodes (OTP), or verification codes. Any such request is a red flag and likely part of a scam. All communication regarding your application will come from official PayPal email domains. If you suspect fraudulent activity, please report it immediately. To learn more about how to identify and avoid recruitment fraud please visit https://careers.pypl.com/contact-us .\n\nFor the majority of employees, PayPal's balanced hybrid work model offers 3 days in the office for effective in-person collaboration and 2 days at your choice of either the PayPal office or your home workspace, ensuring that you equally have the benefits and conveniences of both locations.\n\nOur Benefits:\n\nAt PayPal, we’re committed to building an equitable and inclusive global economy. And we can’t do this without our most important asset-you. That’s why we offer comprehensive, choice-based programs, to support all aspects of personal wellbeing—physical, emotional, and financial—delivering meaningful value where it matters most. We strive to create a flexible, balanced work culture with a holistic approach to benefits, including generous paid time off, healthcare coverage for you and your family, and resources to create financial security and support your mental health.\n\nWho We Are\n\nClick Here to learn more about our culture and community.\n\nCommitment to Diversity and Inclusion\n\nPayPal provides equal employment opportunity (EEO) to all persons regardless of age, color, national origin, citizenship status, physical or mental disability, race, religion, creed, gender, sex, pregnancy, sexual orientation, gender identity and/or expression, genetic information, marital status, status with regard to public assistance, veteran status, or any other characteristic protected by federal, state, or local law. In addition, PayPal will provide reasonable accommodations for qualified individuals with disabilities. If you are unable to submit an application because of incompatible assistive technology or a disability, please contact us at paypalglobaltalentacquisition@paypal.com .\n\nBelonging at PayPal:\n\nOur employees are central to advancing our mission, and we strive to create an environment where everyone can do their best work with a sense of purpose and belonging. Belonging at PayPal means creating a workplace with a sense of acceptance and security where all employees feel included and valued. We are proud to have a diverse workforce reflective of the merchants, consumers, and communities that we serve, and we continue to take tangible actions to cultivate inclusivity and belonging at PayPal.\n\nAny general requests for consideration of your skills, please Join our Talent Community .\n\nWe know the confidence gap and imposter syndrome can get in the way of meeting spectacular candidates. Please don’t hesitate to apply.",
+      "location": "2 Locations",
+      "state": null,
+      "remote": false,
+      "postedAt": "Posted Yesterday",
+      "applyUrl": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Greenville-South-Carolina/Group-Risk-Specialist--US--Strategic-Resilience-Risk-Oversight_R_1518719-1",
+      "description": "Group Risk Specialist (US) Strategic Resilience Risk Oversight",
       "salary": null,
       "niche": "finance",
       "source": "workday"
@@ -447,24 +447,6 @@
       "source": "oracle"
     },
     {
-      "id": "unitedhealth-group-c78061c5ed035f88",
-      "sourceId": "101892495872",
-      "hash": "c78061c5ed035f88",
-      "company": "UnitedHealth Group",
-      "companySlug": "unitedhealth-group",
-      "title": "Director, Corporate Security and Business Continuity - Boston, MA",
-      "department": null,
-      "location": "Boston, Massachusetts, United States",
-      "state": "MA",
-      "remote": false,
-      "postedAt": "2026-10-13",
-      "applyUrl": "https://careers.unitedhealthgroup.com/job/boston/director-corporate-security-and-business-continuity-boston-ma/34088/101892495872",
-      "description": "For those who want to invent the future of health care, here's your opportunity. We're going beyond basic care to health programs integrated across the entire continuum of care. Join us in making healthcare work better for everyone through people-led, responsible AI while Caring. Connecting. Growing together.\n\nThe Director, Corporate Security & Business Continuity leverages a strategic approach to threat management, physical plant security technology, providing consistent, scalable solutions that meet Corporate Security standards and the needs of the business for Optum Massachusetts. The position will be responsible for developing, implementing and managing comprehensive programs to ensure the safety and security of the workplace and the continuity of the business operations. The Director, Corporate Security & Business Continuity must be able to demonstrate their ability to leverage relationships, data, technology, and automation to deliver success. This position will be the Business Continuity Lead for Optum Massachusetts. Functions of this role include updating the Business Continuity Plan (BCP), Execution of the BCP during an emergency event and possess the authority to leverage resources within the organization during an event.\n\nPrimary Responsibilities:\n\nCorporate Security:\n\n• Working with the East Regional Security team, plans, develops and executes the Optum Massachusetts security strategy\n• Acts as the primary point of contact for all security and safety matters across Optum MA\n• Supports the delivery of security solutions that meet the needs of the business through engagement with leaders and subject matter experts\n• Provide direct support to Optum MA leaders to include: • Maintaining a centralized security database for all employees\n• Managing intrusion alarm schedules, emergency contacts and user codes using several cloud-based platforms\n• Troubleshooting activated intrusion alarms at all practice sites\n• Coordinating service and maintenance of electronic access control and intrusion alarm systems\n• Coordinating installation, additions, upgrades and decommissioning of systems\n• Coordinating security preventative maintenance for electronic access control systems, and intrusion alarm systems\n• Contacting service vendors as necessary and follows work to completion/\n• Maintaining inventory of systems and equipment by location\n• Following all Security and Emergency response policies and procedures and contributes to policy/procedure updates of such policies when requested\n\n• Responsible for planning, implementing, and overseeing workplace and safety initiatives to be compliant with Optum/UHG security policies and standards\n• Advises and educates Optum Massachusetts employees on various safety related topics\n• Collaborates with other departments to conduct regular risk assessments and audits to identify potential hazards and vulnerabilities and responsible for planning and implementing improvements\n• Leverages relationship with HR to achieve optimal outcomes in employee relations matters\n• Collaborates with team members on budgeting and allocating funds for workplace and safety initiatives\n• Effectively plans for and implements physical security enhancements and other workplace security projects and initiatives\n• Delivers effective security solutions that meet the needs of the business not limited to: • Security awareness and training\n• Security system details or changes\n• Badge creation and access\n• Security incident reporting, root cause analysis and performance metric analysis\n\n• Partners with business leadership to understand business operations and objectives, socializes Workplace Security Programs, and ensures business leaders are informed of Corporate Security resources, expertise, and guidance\n• Provides business leadership with security incident reporting metrics and actionable data and develops an understanding of business leadership perspective related to security opportunities\n• Facilitates the delivery of security solutions that meet the needs of the business through alignment with business leadership, engagement with Corporate Security program leads and subject matter experts\n• Provides business leadership with interpretation of capital and operating expense impact related to onsite physical security enhancements, security awareness, and proactive security training\n• Provides quality assurance of security programs through maintaining solid business leadership relationships, continuing to seek business perspectives, providing routine reporting of security incidents, identifying material trends, and introducing new and updated workplace security solutions\n• Champions physical security, security awareness, and proactive security training initiatives by ensuring execution of strategy in collaboration with Corporate Security program leads and other internal stakeholders\n• Partners with Corporate Security program leads to ensure site-level application of enterprise policies, standards, and specifications\nBusiness Continuity Planning/Enterprise Resilience:\n\n• Working with the UHG Global Security Operations Center (GSOC) and Crisis Management Team, plans and executes the Optum Massachusetts Site Emergency Response plan, Business Continuity Plan, Disaster Recovery, and plan response to Public Health Emergencies. Is the liaison between the corporate GSOC/Crisis Management teams and the local response teams during an emergency\n• This position will be the Business Continuity Lead for Optum Massachusetts. Functions of this role include updating the Business Continuity Plan (BCP), Execution of the BCP during an event and possesses the authority to leverage resources within the organization during an event\n• Creates and Manages the Business Recovery Team (Incident Command Team (ICT during incidents\n• Is responsible to conduct the annual BCP exercises and maintain related certification\n• Works with the various Optum Massachusetts Process Owners and Alternates to ensure business continuity planning for each location or service area are kept up to date\nCrisis Management:\n\n• Lead the response to workplace emergencies, including natural disasters, accidents, and security incidents\n• Serve as the primary point of contact for emergency response and crisis communication\n• Develop and implement crisis communication plans to ensure timely and accurate information dissemination\n• Conduct post-incident reviews to identify lessons learned and improve future responses\nPayment Card Industry (PCI) Compliance:\n\n• Is the key contact between Optum Massachusetts and Optum to Manage the PCI process and work with key Optum Massachusetts stakeholders to achieve and maintain compliance with PCI Data Security Standards\n• Works with Optum to maintain the Optum Massachusetts Payment Card Processing Data Flow Document and ensures it stays up to date\n• Performs other duties as assigned\n\nYou'll be rewarded and recognized for your performance in an environment that will challenge you and give you clear direction on what it takes to succeed in your role as well as provide development for other roles you may be interested in.\n\nRequired Qualifications:\n\n• Bachelor's degree in occupational health and safety, Security Management, Business Administration, or a related field or relevant experience\n• 10+ years of experience in customer service with at least two (2) years in facility or security operations and maintenance\n• Experience in a multi-site healthcare facility setting\n• Competence in MS Office Suite (Word, Excel, PowerPoint, Outlook, etc.)\n• Self-starter that demonstrates accountability and ownership of their work, capable of precisely communicating by providing relevant information to different levels of leadership and cross functional groups through appropriate communication channels, and a team player willing to freely share knowledge, resources, and information\n• Demonstrated ability to prioritize and organize various work priorities\n• Demonstrated ability to solve problems and collaborate with cross-functional teams\n• Demonstrated ability to effectively deal with moderate levels of ambiguity - can effectively cope with change, can shift gears comfortably, can decide and act without having the total picture, comfortably handles risk and uncertainty\nUnless certification, licensure or registration is required, an equivalent combination of education and experience, which provides proficiency in the areas of responsibility listed in this description, may be substituted for the above requirements.\n\nPreferred Qualifications\n\n• Professional certifications such as Certified Safety Professional (CSP), Certified Professional (CPP), or Certified Business Continuity Professional (CBCP)\n• 1+ yearS of experience with service coordination for intrusion alarm, electronic access control, or physical lock systems\n\nPay is based on several factors including but not limited to local labor markets, education, work experience, certifications, etc. In addition to your salary, we offer benefits such as, a comprehensive benefits package, incentive and recognition programs, equity stock purchase and 401k contribution (all benefits are subject to eligibility requirements). No matter where or when you begin a career with us, you'll find a far-reaching choice of benefits and incentives. The salary for this role will range from $112,700 - $193,200 annually based on full-time employment. We comply with all minimum wage laws as applicable.\n\nAt UnitedHealth Group, our mission is to help people live healthier lives and help make the health system work better for everyone. Together, we are shaping the future of healthcare by harnessing technology and innovation to make care simpler to navigate, more affordable and more connected for the people we serve. We are committed to creating an inclusive workplace where everyone feels welcomed, valued, heard and respected, empowering people to bring their authentic selves to work and strengthening our collective impact through diverse talents, backgrounds, experiences and perspectives.\n\nUnitedHealth Group and its affiliated brands are an Equal Employment Opportunity employer under applicable law and qualified applicants will receive consideration for employment without regard to race, national origin, religion, age, color, sex, sexual orientation, gender identity, disability, or protected veteran status, or any other characteristic protected by local, state, or federal laws, rules, or regulations.\n\nUnitedHealth Group and its affiliated brands are a drug-free workplace. Candidates are required to pass a drug test before beginning employment.",
-      "salary": null,
-      "niche": "insurance",
-      "source": "talentbrew"
-    },
-    {
       "id": "jpmorgan-chase-f612637d2ee19323",
       "sourceId": "210782475",
       "hash": "f612637d2ee19323",
@@ -641,69 +623,66 @@
     {
       "company": "TD Bank",
       "ats": "workday",
-      "scanned": 170,
-      "classifierPass": 3,
-      "kept": 1,
-      "fetched": 3,
+      "scanned": 175,
+      "classifierPass": 4,
+      "kept": 2,
+      "fetched": 4,
       "classifierDrops": {
-        "not a BCM/DR role": 146,
-        "generic IT title": 18,
-        "off-target function": 3
+        "not a BCM/DR role": 153,
+        "generic IT title": 16,
+        "off-target function": 2
       }
     },
     {
       "company": "BMO",
       "ats": "workday",
-      "scanned": 72,
-      "classifierPass": 1,
+      "scanned": 73,
+      "classifierPass": 0,
       "kept": 0,
-      "fetched": 1,
+      "fetched": 0,
       "classifierDrops": {
-        "not a BCM/DR role": 60,
-        "generic IT title": 2,
-        "off-target function": 7,
+        "not a BCM/DR role": 62,
+        "generic IT title": 1,
+        "off-target function": 8,
         "product/SRE resilience noise": 2
       }
     },
     {
       "company": "PayPal",
       "ats": "workday",
-      "scanned": 83,
-      "classifierPass": 2,
-      "kept": 1,
-      "fetched": 2,
-      "classifierDrops": {
-        "not a BCM/DR role": 54,
-        "off-target function": 14,
-        "generic IT title": 13
-      }
+      "scanned": 0,
+      "classifierPass": 0,
+      "kept": 0,
+      "fetched": 0,
+      "classifierDrops": {},
+      "error": "Workday PayPal 429 https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs"
     },
     {
       "company": "JPMorgan Chase",
       "ats": "oracle",
-      "scanned": 330,
+      "scanned": 319,
       "classifierPass": 28,
       "kept": 20,
       "fetched": 28,
       "classifierDrops": {
-        "not a BCM/DR role": 219,
-        "product/SRE resilience noise": 18,
-        "off-target function": 9,
-        "generic IT title": 56
+        "not a BCM/DR role": 195,
+        "generic IT title": 65,
+        "off-target function": 15,
+        "product/SRE resilience noise": 16
       }
     },
     {
       "company": "Goldman Sachs",
       "ats": "oracle",
-      "scanned": 154,
+      "scanned": 157,
       "classifierPass": 1,
       "kept": 1,
       "fetched": 1,
       "classifierDrops": {
-        "not a BCM/DR role": 134,
-        "off-target function": 9,
-        "product/SRE resilience noise": 4,
-        "generic IT title": 6
+        "not a BCM/DR role": 135,
+        "off-target function": 10,
+        "generic IT title": 7,
+        "product/SRE resilience noise": 4
       }
     },
     {
@@ -719,16 +698,12 @@
     {
       "company": "Truist",
       "ats": "workday",
-      "scanned": 66,
+      "scanned": 0,
       "classifierPass": 0,
       "kept": 0,
       "fetched": 0,
-      "classifierDrops": {
-        "not a BCM/DR role": 51,
-        "generic IT title": 12,
-        "product/SRE resilience noise": 1,
-        "off-target function": 2
-      }
+      "classifierDrops": {},
+      "error": "Workday Truist 429 https://truist.wd1.myworkdayjobs.com/wday/cxs/truist/Careers/jobs"
     },
     {
       "company": "Regions Bank",
@@ -743,14 +718,14 @@
     {
       "company": "UnitedHealth Group",
       "ats": "talentbrew",
-      "scanned": 86,
-      "classifierPass": 3,
-      "kept": 1,
-      "fetched": 3,
+      "scanned": 87,
+      "classifierPass": 2,
+      "kept": 0,
+      "fetched": 2,
       "classifierDrops": {
-        "not a BCM/DR role": 68,
-        "off-target function": 6,
-        "generic IT title": 6,
+        "not a BCM/DR role": 73,
+        "off-target function": 4,
+        "generic IT title": 5,
         "manufacturing capacity resiliency": 1,
         "product/SRE resilience noise": 2
       }
@@ -808,12 +783,12 @@
     {
       "company": "Twilio",
       "ats": "greenhouse",
-      "scanned": 114,
+      "scanned": 115,
       "classifierPass": 0,
       "kept": 0,
       "fetched": 0,
       "classifierDrops": {
-        "not a BCM/DR role": 86,
+        "not a BCM/DR role": 87,
         "off-target function": 19,
         "generic IT title": 9
       }
@@ -821,13 +796,13 @@
     {
       "company": "Waymo",
       "ats": "greenhouse",
-      "scanned": 352,
+      "scanned": 354,
       "classifierPass": 1,
       "kept": 1,
       "fetched": 1,
       "classifierDrops": {
         "generic IT title": 54,
-        "not a BCM/DR role": 282,
+        "not a BCM/DR role": 284,
         "product/SRE resilience noise": 5,
         "off-target function": 8,
         "manufacturing capacity resiliency": 2
@@ -836,12 +811,12 @@
     {
       "company": "Cockroach Labs",
       "ats": "greenhouse",
-      "scanned": 9,
+      "scanned": 8,
       "classifierPass": 0,
       "kept": 0,
       "fetched": 0,
       "classifierDrops": {
-        "not a BCM/DR role": 7,
+        "not a BCM/DR role": 6,
         "off-target function": 2
       }
     },
@@ -888,12 +863,12 @@
     {
       "company": "Roche",
       "ats": "workday",
-      "scanned": 52,
+      "scanned": 56,
       "classifierPass": 0,
       "kept": 0,
       "fetched": 0,
       "classifierDrops": {
-        "not a BCM/DR role": 46,
+        "not a BCM/DR role": 50,
         "generic IT title": 4,
         "product/SRE resilience noise": 1,
         "off-target function": 1
@@ -902,13 +877,13 @@
     {
       "company": "AbbVie",
       "ats": "smartrecruiters",
-      "scanned": 380,
+      "scanned": 352,
       "classifierPass": 0,
       "kept": 0,
       "fetched": 0,
       "classifierDrops": {
-        "off-target function": 24,
-        "not a BCM/DR role": 353,
+        "not a BCM/DR role": 331,
+        "off-target function": 18,
         "product/SRE resilience noise": 2,
         "generic IT title": 1
       }
@@ -921,24 +896,24 @@
       "kept": 0,
       "fetched": 0,
       "classifierDrops": {
-        "not a BCM/DR role": 22,
-        "off-target function": 4,
+        "not a BCM/DR role": 21,
+        "off-target function": 5,
         "generic IT title": 4
       }
     },
     {
       "company": "SpaceX",
       "ats": "greenhouse",
-      "scanned": 3153,
+      "scanned": 3282,
       "classifierPass": 4,
       "kept": 4,
       "fetched": 4,
       "classifierDrops": {
-        "not a BCM/DR role": 2497,
-        "generic IT title": 388,
+        "not a BCM/DR role": 2602,
+        "generic IT title": 408,
         "off-target function": 148,
-        "manufacturing capacity resiliency": 65,
-        "product/SRE resilience noise": 51
+        "manufacturing capacity resiliency": 70,
+        "product/SRE resilience noise": 50
       }
     },
     {
@@ -1004,12 +979,12 @@
     {
       "company": "MSU Federal Credit Union",
       "ats": "ultipro",
-      "scanned": 13,
+      "scanned": 11,
       "classifierPass": 0,
       "kept": 0,
       "fetched": 0,
       "classifierDrops": {
-        "not a BCM/DR role": 10,
+        "not a BCM/DR role": 8,
         "off-target function": 1,
         "generic IT title": 2
       }
@@ -1017,13 +992,13 @@
     {
       "company": "Visions Federal Credit Union",
       "ats": "ultipro",
-      "scanned": 24,
+      "scanned": 25,
       "classifierPass": 0,
       "kept": 0,
       "fetched": 0,
       "classifierDrops": {
-        "not a BCM/DR role": 17,
-        "off-target function": 7
+        "off-target function": 8,
+        "not a BCM/DR role": 17
       }
     },
     {
@@ -1049,14 +1024,15 @@
     {
       "company": "Navy Federal Credit Union",
       "ats": "oracle",
-      "scanned": 57,
+      "scanned": 54,
       "classifierPass": 0,
       "kept": 0,
       "fetched": 0,
       "classifierDrops": {
-        "not a BCM/DR role": 55,
+        "not a BCM/DR role": 51,
         "product/SRE resilience noise": 1,
-        "off-target function": 1
+        "off-target function": 1,
+        "generic IT title": 1
       }
     },
     {
