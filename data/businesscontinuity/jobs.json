@@ -1,15 +1,15 @@
 {
-  "ingestedAt": "2026-12-02T10:22:50.340Z",
+  "ingestedAt": "2026-12-03T14:44:47.635Z",
   "total": 28,
   "stats": {
-    "scanned": 5098,
-    "classifierPass": 40,
+    "scanned": 5143,
+    "classifierPass": 39,
     "kept": 28,
     "classifierDrops": {
-      "not a BCM/DR role": 4075,
-      "generic IT title": 577,
-      "off-target function": 250,
-      "product/SRE resilience noise": 83,
+      "not a BCM/DR role": 4101,
+      "generic IT title": 583,
+      "off-target function": 263,
+      "product/SRE resilience noise": 84,
       "manufacturing capacity resiliency": 73
     }
   },
@@ -25,7 +25,7 @@
       "location": "Mount Laurel, New Jersey",
       "state": "NJ",
       "remote": false,
-      "postedAt": "Posted 2 Days Ago",
+      "postedAt": "Posted 3 Days Ago",
       "applyUrl": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Mount-Laurel-New-Jersey/Information-Security-Specialist---Cyber-Resiliency_R_1517740",
       "description": "Information Security Specialist - Cyber Resiliency",
       "salary": null,
@@ -43,12 +43,30 @@
       "location": "2 Locations",
       "state": null,
       "remote": false,
-      "postedAt": "Posted Yesterday",
+      "postedAt": "Posted 2 Days Ago",
       "applyUrl": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Greenville-South-Carolina/Group-Risk-Specialist--US--Strategic-Resilience-Risk-Oversight_R_1518719-1",
       "description": "Group Risk Specialist (US) Strategic Resilience Risk Oversight",
       "salary": null,
       "niche": "finance",
       "source": "workday"
+    },
+    {
+      "id": "jpmorgan-chase-dee60ecedb01aeb5",
+      "sourceId": "210772820",
+      "hash": "dee60ecedb01aeb5",
+      "company": "JPMorgan Chase",
+      "companySlug": "jpmorgan-chase",
+      "title": "Senior Lead Infrastructure Engineer - Enterprise Technology Data Protection & Recovery",
+      "department": null,
+      "location": "OH, United States",
+      "state": null,
+      "remote": false,
+      "postedAt": "2026-12-02",
+      "applyUrl": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210772820",
+      "description": "Push the limits of what’s possible with us as an experienced senior member of our product team.\n\nAs a Senior Lead Infrastructure Engineer at JPMorgan Chase within the Enterprise Technology Data Protection & Recovery product line, you will operate at the intersection of infrastructure engineering, product ownership, and risk. You will own the product vision, roadmap, and backlog for the Resiliency Evidence Service (RES), the platform of record for capturing, validating, and reporting resiliency evidence across the firm, while providing hands-on technical leadership to the platform, application, and infrastructure teams that produce and consume that evidence. You will translate control objectives, regulatory expectations, and recovery targets (RTO/RPO) into concrete engineering guidance, evidence contracts, and delivery plans, then partner with global development and infrastructure teams to make those outcomes real.\n\nRequired qualifications, capabilities, and skills\n\n• Own the product vision, roadmap, and quarterly plan for the Resiliency Evidence Service; translate firmwide resiliency, risk, and audit objectives into a prioritized backlog with clear outcomes, success metrics, and release milestones.\n\n• Act as the single-threaded product owner: groom and prioritize the backlog, run sprint planning and reviews, manage cross-team dependencies, and communicate status, risks, and trade-offs to engineering, product, risk, and executive stakeholders.\n\n• Provide hands-on infrastructure engineering leadership: define reference architectures, evidence contracts (schemas, APIs, event formats), and integration patterns that partner teams use to emit resiliency evidence into RES.\n\n• Guide development and infrastructure teams on controls and control objectives from a risk perspective; interpret firmwide standards, recovery objectives, and audit findings into concrete engineering requirements, acceptance criteria, and evidence artifacts.\n\n• Partner with platform, application, and infrastructure teams to help them design, instrument, and produce the telemetry, attestations, restore proofs, and control evidence consumed by RES; run working sessions, review designs, and unblock adoption.\n\n• Steward the end-to-end architecture of RES ingestion, storage, validation, and reporting surfaces; define domain boundaries, service contracts, and cross-service standards, and maintain architectural decision records.\n\n• Drive resilient service design for RES itself: manage availability SLOs, latency budgets, and error budgets; lead DR tests, restore validation exercises, and chaos/resilience drills for the platform and its dependencies.\n\n• Champion the secure SDLC across the ecosystem: threat modeling, SAST/DAST integration, dependency and SBOM management, secrets hygiene, encryption in transit and at rest, and robust authentication/authorization patterns for evidence pipelines.\n\n• Advance observability and SRE practices: instrument metrics, logs, and traces across ingestion and reporting paths; design actionable alerts; author runbooks; lead incident response and blameless postmortems for both RES and the evidence supply chain.\n\n• Support CI/CD and test quality across the product line: maintain an end-to-end understanding of how RES services, evidence pipelines, and partner integrations fit together and are tested (unit, integration, contract, performance); set expectations for coverage, quality gates, and progressive delivery (canary/blue-green) with rollback plans; review results, triage failures, and guide engineers to the likely root cause when tests or pipelines break.\n\n• Represent RES with Risk, Controls, Audit, and Compliance partners; produce data-backed status updates, escalation requests, and evidence packages that demonstrate control effectiveness and recovery posture.\n\n• Support critical environments (Development, QA, Simulation, Production) and lead management of on-call obligations for owned services, ensuring operational stability and timely resolution of incidents.\n\n• Contribute to the engineering community as an advocate of firmwide frameworks, tools, and best practices; add to team culture by fostering diversity, inclusion, and respect.\n\nRequired qualifications, capabilities, and skills\n\n• 5+ years’ experience in infrastructure, platform, or software engineering, with a proven track record leading cross-team delivery of production platforms in a large, regulated environment.\n\n• Demonstrated product ownership experience: authoring and maintaining a roadmap, running a prioritized backlog, leading sprint ceremonies, and managing stakeholder expectations across engineering, product, and risk audiences.\n\n• Deep knowledge of resiliency engineering and disaster recovery objectives with hands-on practice running DR tests, restore validation, and chaos/resilience exercises.\n\n• Strong understanding of technology risk and control frameworks: ability to interpret control objectives, regulatory expectations, and audit findings and translate them into concrete engineering requirements, evidence artifacts, and acceptance criteria.\n\n• Hands-on infrastructure engineering experience: Linux, containers and orchestration (Kubernetes), infrastructure as code (Terraform or equivalent), multi-AZ/region architectures, and cost-efficient scalability; hands-on experience with AWS and awareness of other cloud providers.\n\n• Working proficiency in at least one general-purpose programming language (e.g., Python, Java) sufficient to understand and design APIs, define integration tooling, prototype evidence pipelines, and review partner-team code.\n\n• Data and integration fluency: API design (REST/gRPC), event-driven patterns, schema evolution and compatibility, and practical experience with streaming or messaging platforms (Kafka or equivalent).\n\n• Observability discipline: instrumentation of metrics/logs/traces, alerting design, runbooks, incident management, and blameless postmortems.\n\n• Secure SDLC expertise: threat modeling, SAST/DAST integration, dependency risk/SBOM management, secrets handling, encryption standards, and robust authentication/authorization.\n\n• DevOps/SDLC: familiarity with build tools, CI/CD systems, and version control (Git) with automated pipeline governance.\n\n• Excellent written and verbal communication; able to move fluidly between deep technical review with engineers and outcome-oriented conversations with senior stakeholders.\n\n• Ability to independently tackle complex design, delivery, and prioritization problems with minimal oversight.\n\nPreferred qualifications\n\n, capabilities, and skills\n\n• Prior ownership of a firmwide platform, control tool, or shared service consumed by many partner teams.\n\n• Experience defining evidence, control, or telemetry contracts (schemas, attestations, control mappings) and driving adoption across independent engineering teams.\n\n• Familiarity with data protection and recovery domains: backup and restore tooling, immutable storage, chain-of-custody controls, and auditability.\n\n• Experience with service mesh, API gateways, and contract governance at scale.\n\n• Knowledge of Windows/UNIX/Linux and shell scripting for operational tooling and automation.\n\n• Familiarity with modern frontend technologies for internal tooling or dashboards.\n\n• Experience establishing engineering standards across multiple teams and leading technical working groups.\n\n• Exposure to regulatory and audit regimes applicable to financial services resiliency (e.g., operational resilience, recovery and resolution planning).\n\nLeadership and collaboration expectations\n\n• Act as a trusted technical and product leader across regions, influencing peers and decisionmakers to adopt leading-edge practices in resilience, risk, and platform engineering.\n\n• Set direction for partner teams by publishing clear evidence contracts, adoption guides, and roadmaps; then partner shoulder-to-shoulder with those teams to help them deliver.\n\n• Represent the product to senior stakeholders in Risk, Controls, Audit, and executive forums with data-backed narratives on progress, coverage, and residual risk.\n\n• Mentor engineers at multiple levels, elevate code quality and design rigor, and contribute to internal forums and tech talks to disseminate best practices.\n\n• Build strong working relationships with platform partners across Product Development, Infrastructure, Operations, Risk/Controls, and other firmwide functions to deliver competitive, scalable, and defensible solutions.\n\nLead Infrastructure Engineer and product owner driving the Resiliency Evidence Service and firmwide recovery outcomes.\n\nLead Infrastructure Engineer and product owner driving the Resiliency Evidence Service and firmwide recovery outcomes.\n\nSenior Lead Infrastructure Engineer - Enterprise Technology Data Protection & Recovery",
+      "salary": null,
+      "niche": "finance",
+      "source": "oracle"
     },
     {
       "id": "spacex-91d17562a028c899",
@@ -483,24 +501,6 @@
       "source": "oracle"
     },
     {
-      "id": "jpmorgan-chase-dee60ecedb01aeb5",
-      "sourceId": "210772820",
-      "hash": "dee60ecedb01aeb5",
-      "company": "JPMorgan Chase",
-      "companySlug": "jpmorgan-chase",
-      "title": "Senior Lead Infrastructure Engineer - Enterprise Technology Data Protection & Recovery",
-      "department": null,
-      "location": "OH, United States",
-      "state": null,
-      "remote": false,
-      "postedAt": "2026-10-02",
-      "applyUrl": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210772820",
-      "description": "Push the limits of what’s possible with us as an experienced senior member of our product team.\n\nAs a Senior Lead Infrastructure Engineer at JPMorgan Chase within the Enterprise Technology Data Protection & Recovery product line, you will operate at the intersection of infrastructure engineering, product ownership, and risk. You will own the product vision, roadmap, and backlog for the Resiliency Evidence Service (RES), the platform of record for capturing, validating, and reporting resiliency evidence across the firm, while providing hands-on technical leadership to the platform, application, and infrastructure teams that produce and consume that evidence. You will translate control objectives, regulatory expectations, and recovery targets (RTO/RPO) into concrete engineering guidance, evidence contracts, and delivery plans, then partner with global development and infrastructure teams to make those outcomes real.\n\nRequired qualifications, capabilities, and skills\n\n• Own the product vision, roadmap, and quarterly plan for the Resiliency Evidence Service; translate firmwide resiliency, risk, and audit objectives into a prioritized backlog with clear outcomes, success metrics, and release milestones.\n\n• Act as the single-threaded product owner: groom and prioritize the backlog, run sprint planning and reviews, manage cross-team dependencies, and communicate status, risks, and trade-offs to engineering, product, risk, and executive stakeholders.\n\n• Provide hands-on infrastructure engineering leadership: define reference architectures, evidence contracts (schemas, APIs, event formats), and integration patterns that partner teams use to emit resiliency evidence into RES.\n\n• Guide development and infrastructure teams on controls and control objectives from a risk perspective; interpret firmwide standards, recovery objectives, and audit findings into concrete engineering requirements, acceptance criteria, and evidence artifacts.\n\n• Partner with platform, application, and infrastructure teams to help them design, instrument, and produce the telemetry, attestations, restore proofs, and control evidence consumed by RES; run working sessions, review designs, and unblock adoption.\n\n• Steward the end-to-end architecture of RES ingestion, storage, validation, and reporting surfaces; define domain boundaries, service contracts, and cross-service standards, and maintain architectural decision records.\n\n• Drive resilient service design for RES itself: manage availability SLOs, latency budgets, and error budgets; lead DR tests, restore validation exercises, and chaos/resilience drills for the platform and its dependencies.\n\n• Champion the secure SDLC across the ecosystem: threat modeling, SAST/DAST integration, dependency and SBOM management, secrets hygiene, encryption in transit and at rest, and robust authentication/authorization patterns for evidence pipelines.\n\n• Advance observability and SRE practices: instrument metrics, logs, and traces across ingestion and reporting paths; design actionable alerts; author runbooks; lead incident response and blameless postmortems for both RES and the evidence supply chain.\n\n• Support CI/CD and test quality across the product line: maintain an end-to-end understanding of how RES services, evidence pipelines, and partner integrations fit together and are tested (unit, integration, contract, performance); set expectations for coverage, quality gates, and progressive delivery (canary/blue-green) with rollback plans; review results, triage failures, and guide engineers to the likely root cause when tests or pipelines break.\n\n• Represent RES with Risk, Controls, Audit, and Compliance partners; produce data-backed status updates, escalation requests, and evidence packages that demonstrate control effectiveness and recovery posture.\n\n• Support critical environments (Development, QA, Simulation, Production) and lead management of on-call obligations for owned services, ensuring operational stability and timely resolution of incidents.\n\n• Contribute to the engineering community as an advocate of firmwide frameworks, tools, and best practices; add to team culture by fostering diversity, inclusion, and respect.\n\nRequired qualifications, capabilities, and skills\n\n• 5+ years’ experience in infrastructure, platform, or software engineering, with a proven track record leading cross-team delivery of production platforms in a large, regulated environment.\n\n• Demonstrated product ownership experience: authoring and maintaining a roadmap, running a prioritized backlog, leading sprint ceremonies, and managing stakeholder expectations across engineering, product, and risk audiences.\n\n• Deep knowledge of resiliency engineering and disaster recovery objectives with hands-on practice running DR tests, restore validation, and chaos/resilience exercises.\n\n• Strong understanding of technology risk and control frameworks: ability to interpret control objectives, regulatory expectations, and audit findings and translate them into concrete engineering requirements, evidence artifacts, and acceptance criteria.\n\n• Hands-on infrastructure engineering experience: Linux, containers and orchestration (Kubernetes), infrastructure as code (Terraform or equivalent), multi-AZ/region architectures, and cost-efficient scalability; hands-on experience with AWS and awareness of other cloud providers.\n\n• Working proficiency in at least one general-purpose programming language (e.g., Python, Java) sufficient to understand and design APIs, define integration tooling, prototype evidence pipelines, and review partner-team code.\n\n• Data and integration fluency: API design (REST/gRPC), event-driven patterns, schema evolution and compatibility, and practical experience with streaming or messaging platforms (Kafka or equivalent).\n\n• Observability discipline: instrumentation of metrics/logs/traces, alerting design, runbooks, incident management, and blameless postmortems.\n\n• Secure SDLC expertise: threat modeling, SAST/DAST integration, dependency risk/SBOM management, secrets handling, encryption standards, and robust authentication/authorization.\n\n• DevOps/SDLC: familiarity with build tools, CI/CD systems, and version control (Git) with automated pipeline governance.\n\n• Excellent written and verbal communication; able to move fluidly between deep technical review with engineers and outcome-oriented conversations with senior stakeholders.\n\n• Ability to independently tackle complex design, delivery, and prioritization problems with minimal oversight.\n\nPreferred qualifications\n\n, capabilities, and skills\n\n• Prior ownership of a firmwide platform, control tool, or shared service consumed by many partner teams.\n\n• Experience defining evidence, control, or telemetry contracts (schemas, attestations, control mappings) and driving adoption across independent engineering teams.\n\n• Familiarity with data protection and recovery domains: backup and restore tooling, immutable storage, chain-of-custody controls, and auditability.\n\n• Experience with service mesh, API gateways, and contract governance at scale.\n\n• Knowledge of Windows/UNIX/Linux and shell scripting for operational tooling and automation.\n\n• Familiarity with modern frontend technologies for internal tooling or dashboards.\n\n• Experience establishing engineering standards across multiple teams and leading technical working groups.\n\n• Exposure to regulatory and audit regimes applicable to financial services resiliency (e.g., operational resilience, recovery and resolution planning).\n\nLeadership and collaboration expectations\n\n• Act as a trusted technical and product leader across regions, influencing peers and decisionmakers to adopt leading-edge practices in resilience, risk, and platform engineering.\n\n• Set direction for partner teams by publishing clear evidence contracts, adoption guides, and roadmaps; then partner shoulder-to-shoulder with those teams to help them deliver.\n\n• Represent the product to senior stakeholders in Risk, Controls, Audit, and executive forums with data-backed narratives on progress, coverage, and residual risk.\n\n• Mentor engineers at multiple levels, elevate code quality and design rigor, and contribute to internal forums and tech talks to disseminate best practices.\n\n• Build strong working relationships with platform partners across Product Development, Infrastructure, Operations, Risk/Controls, and other firmwide functions to deliver competitive, scalable, and defensible solutions.\n\nLead Infrastructure Engineer and product owner driving the Resiliency Evidence Service and firmwide recovery outcomes.\n\nLead Infrastructure Engineer and product owner driving the Resiliency Evidence Service and firmwide recovery outcomes.\n\nSenior Lead Infrastructure Engineer - Enterprise Technology Data Protection & Recovery",
-      "salary": null,
-      "niche": "finance",
-      "source": "oracle"
-    },
-    {
       "id": "waymo-8938ecb8ed92fa0e",
       "sourceId": "8143380",
       "hash": "8938ecb8ed92fa0e",
@@ -623,28 +623,28 @@
     {
       "company": "TD Bank",
       "ats": "workday",
-      "scanned": 175,
+      "scanned": 177,
       "classifierPass": 4,
       "kept": 2,
       "fetched": 4,
       "classifierDrops": {
-        "not a BCM/DR role": 153,
+        "not a BCM/DR role": 154,
         "generic IT title": 16,
-        "off-target function": 2
+        "off-target function": 3
       }
     },
     {
       "company": "BMO",
       "ats": "workday",
-      "scanned": 73,
+      "scanned": 78,
       "classifierPass": 0,
       "kept": 0,
       "fetched": 0,
       "classifierDrops": {
-        "not a BCM/DR role": 62,
+        "not a BCM/DR role": 68,
         "generic IT title": 1,
-        "off-target function": 8,
-        "product/SRE resilience noise": 2
+        "product/SRE resilience noise": 2,
+        "off-target function": 7
       }
     },
     {
@@ -660,26 +660,26 @@
     {
       "company": "JPMorgan Chase",
       "ats": "oracle",
-      "scanned": 319,
-      "classifierPass": 28,
+      "scanned": 332,
+      "classifierPass": 26,
       "kept": 20,
-      "fetched": 28,
+      "fetched": 26,
       "classifierDrops": {
-        "not a BCM/DR role": 195,
-        "generic IT title": 65,
-        "off-target function": 15,
-        "product/SRE resilience noise": 16
+        "not a BCM/DR role": 202,
+        "product/SRE resilience noise": 17,
+        "generic IT title": 70,
+        "off-target function": 17
       }
     },
     {
       "company": "Goldman Sachs",
       "ats": "oracle",
-      "scanned": 157,
+      "scanned": 155,
       "classifierPass": 1,
       "kept": 1,
       "fetched": 1,
       "classifierDrops": {
-        "not a BCM/DR role": 135,
+        "not a BCM/DR role": 133,
         "off-target function": 10,
         "generic IT title": 7,
         "product/SRE resilience noise": 4
@@ -703,7 +703,7 @@
       "kept": 0,
       "fetched": 0,
       "classifierDrops": {},
-      "error": "Workday Truist 429 https://truist.wd1.myworkdayjobs.com/wday/cxs/truist/Careers/jobs"
+      "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
     },
     {
       "company": "Regions Bank",
@@ -718,14 +718,14 @@
     {
       "company": "UnitedHealth Group",
       "ats": "talentbrew",
-      "scanned": 87,
+      "scanned": 88,
       "classifierPass": 2,
       "kept": 0,
       "fetched": 2,
       "classifierDrops": {
-        "not a BCM/DR role": 73,
-        "off-target function": 4,
-        "generic IT title": 5,
+        "not a BCM/DR role": 76,
+        "off-target function": 3,
+        "generic IT title": 4,
         "manufacturing capacity resiliency": 1,
         "product/SRE resilience noise": 2
       }
@@ -783,26 +783,26 @@
     {
       "company": "Twilio",
       "ats": "greenhouse",
-      "scanned": 115,
+      "scanned": 107,
       "classifierPass": 0,
       "kept": 0,
       "fetched": 0,
       "classifierDrops": {
-        "not a BCM/DR role": 87,
-        "off-target function": 19,
-        "generic IT title": 9
+        "not a BCM/DR role": 83,
+        "off-target function": 17,
+        "generic IT title": 7
       }
     },
     {
       "company": "Waymo",
       "ats": "greenhouse",
-      "scanned": 354,
+      "scanned": 347,
       "classifierPass": 1,
       "kept": 1,
       "fetched": 1,
       "classifierDrops": {
-        "generic IT title": 54,
-        "not a BCM/DR role": 284,
+        "generic IT title": 53,
+        "not a BCM/DR role": 278,
         "product/SRE resilience noise": 5,
         "off-target function": 8,
         "manufacturing capacity resiliency": 2
@@ -863,12 +863,12 @@
     {
       "company": "Roche",
       "ats": "workday",
-      "scanned": 56,
-      "classifierPass": 0,
+      "scanned": 59,
+      "classifierPass": 1,
       "kept": 0,
-      "fetched": 0,
+      "fetched": 1,
       "classifierDrops": {
-        "not a BCM/DR role": 50,
+        "not a BCM/DR role": 52,
         "generic IT title": 4,
         "product/SRE resilience noise": 1,
         "off-target function": 1
@@ -877,13 +877,13 @@
     {
       "company": "AbbVie",
       "ats": "smartrecruiters",
-      "scanned": 352,
+      "scanned": 363,
       "classifierPass": 0,
       "kept": 0,
       "fetched": 0,
       "classifierDrops": {
-        "not a BCM/DR role": 331,
-        "off-target function": 18,
+        "not a BCM/DR role": 339,
+        "off-target function": 21,
         "product/SRE resilience noise": 2,
         "generic IT title": 1
       }
@@ -896,22 +896,22 @@
       "kept": 0,
       "fetched": 0,
       "classifierDrops": {
-        "not a BCM/DR role": 21,
-        "off-target function": 5,
-        "generic IT title": 4
+        "not a BCM/DR role": 20,
+        "off-target function": 7,
+        "generic IT title": 3
       }
     },
     {
       "company": "SpaceX",
       "ats": "greenhouse",
-      "scanned": 3282,
+      "scanned": 3277,
       "classifierPass": 4,
       "kept": 4,
       "fetched": 4,
       "classifierDrops": {
-        "not a BCM/DR role": 2602,
-        "generic IT title": 408,
-        "off-target function": 148,
+        "not a BCM/DR role": 2595,
+        "generic IT title": 411,
+        "off-target function": 147,
         "manufacturing capacity resiliency": 70,
         "product/SRE resilience noise": 50
       }
@@ -969,22 +969,25 @@
     {
       "company": "Pax8",
       "ats": "workday",
-      "scanned": 0,
-      "classifierPass": 0,
-      "kept": 0,
-      "fetched": 0,
-      "classifierDrops": {},
-      "error": "Workday Pax8 429 https://pax8inc.wd12.myworkdayjobs.com/wday/cxs/pax8inc/pax8careers/jobs"
-    },
-    {
-      "company": "MSU Federal Credit Union",
-      "ats": "ultipro",
-      "scanned": 11,
+      "scanned": 23,
       "classifierPass": 0,
       "kept": 0,
       "fetched": 0,
       "classifierDrops": {
-        "not a BCM/DR role": 8,
+        "not a BCM/DR role": 10,
+        "off-target function": 10,
+        "generic IT title": 3
+      }
+    },
+    {
+      "company": "MSU Federal Credit Union",
+      "ats": "ultipro",
+      "scanned": 14,
+      "classifierPass": 0,
+      "kept": 0,
+      "fetched": 0,
+      "classifierDrops": {
+        "not a BCM/DR role": 11,
         "off-target function": 1,
         "generic IT title": 2
       }
@@ -997,8 +1000,8 @@
       "kept": 0,
       "fetched": 0,
       "classifierDrops": {
-        "off-target function": 8,
-        "not a BCM/DR role": 17
+        "not a BCM/DR role": 17,
+        "off-target function": 8
       }
     },
     {
@@ -1024,12 +1027,12 @@
     {
       "company": "Navy Federal Credit Union",
       "ats": "oracle",
-      "scanned": 54,
+      "scanned": 60,
       "classifierPass": 0,
       "kept": 0,
       "fetched": 0,
       "classifierDrops": {
-        "not a BCM/DR role": 51,
+        "not a BCM/DR role": 57,
         "product/SRE resilience noise": 1,
         "off-target function": 1,
         "generic IT title": 1
