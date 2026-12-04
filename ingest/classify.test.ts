@@ -44,6 +44,7 @@ const KEEP = [
   "Staff Packaging Engineer: Surgical Robotics – OTTAVA",
   "Converting Engineer",
   "Returnable Packaging Engineer",
+  "MP&L Packaging Engineer  (LAP)",
   "Manager Packaging Innovation & Development",
   "Packaging Sciences Apprentice",
   "Packaging Compliance Manager/Packaging Engineer in Regulatory Affairs",
@@ -88,6 +89,7 @@ const DROP = [
   "Inspection Assembly & Packaging Operations Manager",
   "Commodity Risk Manager, Energy & Packaging",
   "Senior Manager, Oral Care & Packaging",
+  "Manufacturing Engineer-Package Attach/ Reflow Soldering",
 ];
 
 describe("classifyJob", () => {
