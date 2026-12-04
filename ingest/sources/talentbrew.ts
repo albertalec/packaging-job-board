@@ -46,16 +46,35 @@ function parseTotalPages(html: string): number {
   return match ? Number.parseInt(match[1], 10) : 1;
 }
 
-function parseSearchHits(html: string): SearchHit[] {
+function decodeBasicEntities(value: string): string {
+  return value
+    .replace(/&amp;/g, "&")
+    .replace(/&lt;/g, "<")
+    .replace(/&gt;/g, ">")
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;/g, "'")
+    .trim();
+}
+
+/** TalentBrew boards vary: some wrap title in <h2>, others put title in the <a>. */
+export function parseSearchHits(html: string): SearchHit[] {
   const hits: SearchHit[] = [];
-  const blockRe =
-    /<a href="(\/job\/[^"]+)"[^>]*data-job-id="(\d+)"[\s\S]*?<h2>([^<]+)<\/h2>/g;
-  for (const match of html.matchAll(blockRe)) {
-    hits.push({
-      path: match[1],
-      jobId: match[2],
-      title: match[3].trim(),
-    });
+  const seen = new Set<string>();
+  const patterns = [
+    /<a[^>]*href="((?:\/[a-z]{2})?\/job\/[^"]+)"[^>]*data-job-id="(\d+)"[^>]*>([^<]+)<\/a>/gi,
+    /<a href="((?:\/[a-z]{2})?\/job\/[^"]+)"[^>]*data-job-id="(\d+)"[\s\S]*?<h2>([^<]+)<\/h2>/gi,
+  ];
+  for (const blockRe of patterns) {
+    for (const match of html.matchAll(blockRe)) {
+      const jobId = match[2];
+      if (!jobId || seen.has(jobId)) continue;
+      seen.add(jobId);
+      hits.push({
+        path: match[1],
+        jobId,
+        title: decodeBasicEntities(match[3]),
+      });
+    }
   }
   return hits;
 }

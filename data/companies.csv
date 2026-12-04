@@ -35,9 +35,9 @@ Menasha,workday,workday_post,high,https://menasha.wd12.myworkdayjobs.com/Menasha
 International Paper,oracle,oracle_ce,medium,https://iazbqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1,,CX_1,,industrial,Oracle Cloud HCM; jobs.internationalpaper.com redirects here
 Avery Dennison,unknown,none,low,https://www.averydennison.com/en/home/careers/search-jobs.html,,,,industrial,Springboard JS widget; no public JSON / not Workday
 Amway,successfactors,successfactors,medium,https://jobs.amway.com,,,,cpg,MSU gap; Ada MI; SF RMK wired in packaging companies.ts
-Perrigo,unknown,none,low,https://www.perrigo.com/careers,,,,pharma,MSU gap; Allegan MI OTC/pharma packaging
-Ford,unknown,none,low,https://corporate.ford.com/careers.html,,,,automotive,MSU auto dunnage expansion; electronics-packaging leak risk
-Adient,unknown,none,low,https://www.adient.com/careers,,,,automotive,MSU auto returnable/dunnage expansion
+Perrigo,successfactors,successfactors,medium,https://careers.perrigo.com,,,,pharma,MSU gap; Allegan MI; SF RMK; engineer-only (plant packaging specialist noise)
+Ford,talentbrew,talentbrew_html,high,https://www.careers.ford.com/en,,,48560,automotive,MSU auto; TalentBrew org 48560; ENGINEER_ONLY
+Adient,workday,workday_post,high,https://adient.wd3.myworkdayjobs.com/External,adient,External,,automotive,MSU auto returnable/dunnage; Workday External
 CHEP,unknown,none,low,https://www.chep.com/careers,,,,industrial,VT unit-load/pallet gap
 Eastman,unknown,none,low,https://www.eastman.com/careers,,,,industrial,VT radius materials; packaging R&D if titled
 Altria,unknown,none,low,https://www.altria.com/careers,,,,cpg,VT/Richmond packaging R&D
@@ -51,7 +51,7 @@ E&J Gallo,unknown,none,low,https://careers.gallo.com,,,,food-beverage,Cal Poly g
 The Wonderful Company,unknown,none,low,https://www.wonderful.com/careers,,,,food-beverage,Cal Poly Central Valley food CPG
 Driscoll's,unknown,none,low,https://www.driscolls.com/careers,,,,food-beverage,Cal Poly produce packaging
 ISOFlex,unknown,none,low,https://www.isoflexpackaging.com/careers,,,,industrial,Clemson flexibles; classifier on
-Smithers,unknown,none,low,https://www.smithers.com/careers,,,,industrial,ISTA/distribution lab; Akron OH + Lansing MI; MSU-adjacent
+Smithers,ultipro,ultipro_jobboard,high,https://recruiting.ultipro.com/SMI1007SMGR/JobBoard/dde2327c-90a5-4557-a8b1-951901232c23,,,,industrial,ISTA/distribution lab; Fairlawn OH HQ + Lansing MI; UltiPro JobBoard wired
 TEN-E Packaging Services,unknown,none,low,https://www.ten-e.com/careers,,,,industrial,ISTA/DG/medical lab; Newport MN + NC; Stout/Twin Cities
 Westpak,unknown,none,low,https://westpak.com/careers,,,,industrial,ISTA/medical/APASS lab; San Jose + San Diego; Cal Poly
 Packaging Compliance Labs,unknown,none,low,https://pkgcompliance.com/careers-internships/,,,,pharma,Medical ISO 11607 lab; Grand Rapids; MSU intern pipeline
