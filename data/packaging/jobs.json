@@ -1,38 +1,20 @@
 {
   "ingestedAt": "2026-12-05T20:28:12.565Z",
-  "total": 40,
+  "total": 39,
   "stats": {
     "scanned": 4184,
     "classifierPass": 65,
-    "kept": 40,
+    "kept": 39,
     "classifierDrops": {
       "off-target function": 620,
       "not a packaging role": 3236,
-      "warehouse/ops title": 207,
+      "warehouse/ops title": 208,
       "plant process engineering": 41,
       "semiconductor/electronics packaging": 14,
       "electronics/mechanical packaging": 1
     }
   },
   "jobs": [
-    {
-      "id": "mars-325f6d01d75b525f",
-      "sourceId": "MARSGLOBALR174612EXTERNALENGLOBAL",
-      "hash": "325f6d01d75b525f",
-      "company": "Mars",
-      "companySlug": "mars",
-      "title": "Packaging Lead - (12- Hour Nights)",
-      "department": "Supply Chain & Engineering",
-      "location": "Mattoon, Illinois, United States",
-      "state": "IL",
-      "remote": false,
-      "postedAt": "2026-12-04T00:00:00.000+0000",
-      "applyUrl": "https://mars.wd3.myworkdayjobs.com/en-US/External/job/USA-Illinois-Mattoon/Packaging-Lead---12--Hour-Nights----1-500-Sign-on-Bonus-_R174612/apply",
-      "description": "Job Description\n\n. The Packaging Lead is responsible for providing leadership and coordination for full shift activities including: safety, training, sanitation, quality, finished product testing, fi...",
-      "salary": null,
-      "niche": "food-beverage",
-      "source": "phenom"
-    },
     {
       "id": "amazon-2fa0af544f9d6b37",
       "sourceId": "10608439",
