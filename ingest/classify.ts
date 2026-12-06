@@ -30,7 +30,14 @@ const SEMICONDUCTOR =
   /\b(semiconductor|wafer|osat|flip[ -]?chip|wirebond|chiplet|\bsip\b|\bsoc\b|advanced packaging|ic packaging|soc packaging|electronics packaging|avionics (mechanical|packaging)|package[- ]level|package attach|reflow soldering|integrated circuit|silicon up)\b/i;
 
 const WAREHOUSE =
-  /\b(forklift|warehouse associate|warehouse lead|package handler|order picker|packer|material handler|production associate|packaging associate|packaging operator|packaging inspector|packaging technician|packaging tech|packaging mechanic|packaging apprentice|packaging machinist|process operator|machine operator|general entry|production supervisor|manufacturing supervisor|technical support representative)\b/i;
+  /\b(forklift|warehouse associate|warehouse lead|package handler|order picker|packer|material handler|production associate|packaging associate|packaging operator|packaging inspector|packaging technician|packaging tech|packaging mechanic|packaging apprentice|packaging machinist|process operator|machine operator|general entry|production supervisor|manufacturing supervisor|technical support representative|packaging line lead|packaging team lead)\b/i;
+
+/**
+ * Plant-floor "Packaging Lead" / shift lead titles — not Packaging Lead Engineer
+ * or "R&D Packaging Lead".
+ */
+const PLANT_PACKAGING_LEAD =
+  /^(?:packaging lead\b(?![\s,]+(?:engineer|engineering|designer|design|developer|development|scientist|manager|management))|packaging lead\b.*\b(?:nights?|days?|shift|\d+\s*-?\s*hour|sign-?on|bonus)\b)/i;
 
 /** Buying, selling, plant ops, or running a converting line — not package design / R&D. */
 const OFF_TARGET =
@@ -40,7 +47,7 @@ const OFF_TARGET =
 const PACKAGING_AS_SCOPE = /&\s*packaging\s*$/i;
 
 const ROLE =
-  /\b(packag(?:e|ing) (?:engineer|engineering|manager|management|scientist|science|sciences|designer|design|developer|development|technologist|lead|director|r&d|innovation|compliance|systems)|package development|r&d packaging|research(?: and | ?& ?)development packaging|structural packaging|returnable packaging|dunnage|converting engineer|package engineering|custom packaging design|packaging innovation|engineer(?:\s*ii|\s*iii|\s*2|\s*3)?, packaging)\b/i;
+  /\b(packag(?:e|ing) (?:engineer|engineering|manager|management|scientist|science|sciences|designer|design|developer|development|technologist|lead engineer|lead engineering|director|r&d|innovation|compliance|systems)|package development|r&d packaging|research(?: and | ?& ?)development packaging|structural packaging|returnable packaging|dunnage|converting engineer|package engineering|custom packaging design|packaging innovation|engineer(?:\s*ii|\s*iii|\s*2|\s*3)?, packaging)\b/i;
 
 const CORE_FUNCTION =
   /\b(engineer|\beng\b|scientist|technologist|designer|design|developer|development|r&d|research|manager|management|director|intern|co-?op)\b/i;
@@ -71,7 +78,7 @@ export function classifyJob(input: {
   ) {
     return { keep: false, reason: "electronics/mechanical packaging" };
   }
-  if (WAREHOUSE.test(input.title)) {
+  if (WAREHOUSE.test(input.title) || PLANT_PACKAGING_LEAD.test(input.title)) {
     return { keep: false, reason: "warehouse/ops title" };
   }
   // Title-level off-target (procurement, sales, …) before wedge keeps.

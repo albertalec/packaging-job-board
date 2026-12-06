@@ -90,6 +90,12 @@ const DROP = [
   "Commodity Risk Manager, Energy & Packaging",
   "Senior Manager, Oral Care & Packaging",
   "Manufacturing Engineer-Package Attach/ Reflow Soldering",
+  "Packaging Lead - (12- Hour Nights)",
+  "Packaging Lead - 12- Hour Nights) ($1,500 Sign-on Bonus)",
+  "Packaging Lead",
+  "Packaging Lead - Days",
+  "Packaging Line Lead",
+  "Packaging Team Lead",
 ];
 
 describe("classifyJob", () => {
