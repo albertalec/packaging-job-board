@@ -78,6 +78,22 @@ export function classifyJob(input: {
   ) {
     return { keep: false, reason: "electronics/mechanical packaging" };
   }
+  // Amazon RDPI / robotics "Packaging Innovation" orgs hire SysDE controls/firmware
+  // roles — team name matches ROLE's "packaging innovation", but not package design.
+  if (
+    /\bsystem development engineer\b/i.test(input.title) &&
+    /\bpackag/i.test(input.title)
+  ) {
+    return { keep: false, reason: "robotics/controls packaging automation" };
+  }
+  if (
+    /\b(robotics delivery\s*&\s*packaging innovation|\brdpi\b)\b/i.test(
+      input.title,
+    ) &&
+    !/\bpackag(?:e|ing) (?:engineer|engineering)\b/i.test(input.title)
+  ) {
+    return { keep: false, reason: "robotics/controls packaging automation" };
+  }
   if (WAREHOUSE.test(input.title) || PLANT_PACKAGING_LEAD.test(input.title)) {
     return { keep: false, reason: "warehouse/ops title" };
   }
