@@ -6,6 +6,7 @@ const PACKAGING_DROP_LABELS = {
   "warehouse/ops title": "Plant & warehouse ops",
   "semiconductor/electronics packaging": "Semiconductor packaging",
   "electronics/mechanical packaging": "Electronics packaging",
+  "robotics/controls packaging automation": "Robotics / controls automation",
   "software/electronics packaging": "Software packaging",
   "off-target function": "Procurement & sales",
   "plant process engineering": "Plant process engineering",
