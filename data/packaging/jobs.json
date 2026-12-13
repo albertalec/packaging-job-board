@@ -1,13 +1,13 @@
 {
   "ingestedAt": "2026-12-13T04:49:27.563Z",
-  "total": 40,
+  "total": 39,
   "stats": {
     "scanned": 4184,
     "classifierPass": 68,
-    "kept": 40,
+    "kept": 39,
     "classifierDrops": {
       "not a packaging role": 3211,
-      "off-target function": 642,
+      "off-target function": 643,
       "warehouse/ops title": 203,
       "plant process engineering": 41,
       "semiconductor/electronics packaging": 14,
@@ -592,24 +592,6 @@
       "description": "Program Manager, Packaging Product Stewardship - Nutrition - Columbus, OH",
       "salary": null,
       "niche": "pharma",
-      "source": "workday"
-    },
-    {
-      "id": "thermo-fisher-58657a269ed8317b",
-      "sourceId": "/job/Allentown-Pennsylvania-USA/IT-Director---Clinical-Packaging-and-Logistics_R-01378686",
-      "hash": "58657a269ed8317b",
-      "company": "Thermo Fisher Scientific",
-      "companySlug": "thermo-fisher",
-      "title": "IT Director - Clinical Packaging and Logistics",
-      "department": null,
-      "location": "Allentown, Pennsylvania, USA, United States of America",
-      "state": "PA",
-      "remote": false,
-      "postedAt": "Posted Yesterday",
-      "applyUrl": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Allentown-Pennsylvania-USA/IT-Director---Clinical-Packaging-and-Logistics_R-01378686",
-      "description": "Work Schedule\n\nStandard (Mon-Fri)\n\nEnvironmental Conditions\n\nOffice\n\nJob Description\n\nAs part of the Thermo Fisher Scientific team, you’ll discover meaningful work that makes a positive impact on a global scale. Join our colleagues in bringing our Mission to life every single day to enable our customers to make the world healthier, cleaner and safer. We provide our global teams with the resources needed to achieve individual career goals while helping to take science a step beyond by developing solutions for some of the world’s toughest challenges, like protecting the environment, making sure our food is safe or helping find cures for cancer.\n\nHow will you make an impact:\nThe IT Director, Clinical Packaging and Logistics sets the technology direction and leads the systems, teams, and investments that support the organization’s supply chain. The role partners with supply chain and enterprise IT leaders to improve planning, procurement, manufacturing, inventory, warehousing, logistics, and fulfillment.\n\nThe successful candidate brings substantial experience with Oracle ERP and a strong record delivering custom applications on Microsoft platforms. The role also supports clinical trial supply operations, where product availability, traceability, regulatory requirements, and coordination across clinical, manufacturing, quality, and logistics teams are critical. The director ensures that technology supports the planning, packaging, labeling, distribution, and tracking of investigational products throughout the trial lifecycle.\n\nWhat will you do:\n\n• Develop and execute the supply chain technology roadmap in coordination with vendor and internal IT teams.\n• Lead the strategy, delivery, integration, and support of Oracle ERP capabilities used across supply chain processes.\n• Oversee development and support of custom applications on Microsoft platforms, including technologies such as Azure, .NET, SQL Server, and Power Platform as appropriate to the organization’s environment.\n• Lead technology capabilities and integrations supporting clinical trial supply, including demand and supply planning, inventory visibility, packaging and labeling, distribution, automated warehousing, and returns or reconciliation.\n• Partner with clinical operations, quality, regulatory, manufacturing, and supply chain teams to translate trial requirements into reliable systems and processes.\n• Oversee integrations between Oracle ERP, custom Microsoft applications, and relevant clinical supply systems, such as IRT and sponsor platforms.\n• Ensure systems supporting clinical supply meet applicable requirements for data integrity, traceability, access control, auditability, and validation.\n• Support technology needs for temperature-controlled logistics and country-specific trial supply requirements, where relevant.\n• Lead implementations, enhancements, upgrades, integrations, and continuous improvement initiatives across the application portfolio.\n• Enforce standards for architecture, development, documentation, testing, data quality, and application lifecycle management.\n• Maintain appropriate security, change management, disaster recovery, and business continuity practices.\n• Manage budgets, vendors, contracts, staffing, and delivery partners; monitor service levels and portfolio performance.\n• Lead and develop a team of IT professionals, building strong collaboration among IT, supply chain, clinical, and other business functions.\n• Communicate priorities, decisions, risks, and progress to business and technology leaders.\nHow will you get here:\n\nEducation\n\n• Bachelor’s degree in information technology, computer science, engineering, business, supply chain, or a related field, or equivalent experience.\nExperienc e\n\n• Significant experience in IT or enterprise technology leadership, including responsibility for business applications and teams.\n• Strong experience with Oracle ERP, including implementation, configuration, integration, support, or modernization.\n• Demonstrated success delivering and supporting custom business applications built with Microsoft technologies.\n• Experience integrating enterprise applications and managing data flows across ERP and related systems.\n• Working knowledge of supply chain operations, such as procurement, planning, inventory, manufacturing, warehousing, logistics, or order fulfillment.\n• Experience managing technology budgets, vendors, project portfolios, production support, and competing business priorities.\n• Strong communication, stakeholder management, decision-making, and problem-solving skills.\n• Experience supporting clinical trial supply chain operations or the technology used to plan, package, label, distribute, and track investigational products preferred.\n• Familiarity with IRT/RTSM systems, GxP-regulated environments, and validated computerized systems preferred.\n• Experience with Oracle Cloud ERP or complex Oracle ERP environments preferred.\n• Experience with Microsoft Azure, .NET, SQL Server, or Power Platform preferred.\n• Experience with Cargowise or QAD\n• Leadership experience with a supply chain transformation or ERP modernization program preferred.",
-      "salary": null,
-      "niche": "food-beverage",
       "source": "workday"
     },
     {

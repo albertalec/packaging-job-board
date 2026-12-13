@@ -52,6 +52,9 @@ const KEEP = [
   "Device and Packaging Technologist",
   "Associate Packaging Engineer- Essentials, Beauty, Pets, and Baby",
   "Scientist: Steriles Packaging Development",
+  "Director of Packaging",
+  "Packaging Director",
+  "Director, Packaging Development",
 ];
 
 const DROP = [
@@ -99,6 +102,9 @@ const DROP = [
   "Packaging Lead - Days",
   "Packaging Line Lead",
   "Packaging Team Lead",
+  "IT Director - Clinical Packaging and Logistics",
+  "IT Manager, Packaging Systems",
+  "Director of IT, Clinical Packaging",
 ];
 
 describe("classifyJob", () => {

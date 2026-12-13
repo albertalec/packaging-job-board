@@ -97,6 +97,15 @@ export function classifyJob(input: {
   if (WAREHOUSE.test(input.title) || PLANT_PACKAGING_LEAD.test(input.title)) {
     return { keep: false, reason: "warehouse/ops title" };
   }
+  // IT / ERP directors whose org happens to include packaging or clinical
+  // supply — not packaging engineer / package-dev roles.
+  if (
+    /\b(it director|it manager|director of it|information technology director|erp director|cio)\b/i.test(
+      input.title,
+    )
+  ) {
+    return { keep: false, reason: "off-target function" };
+  }
   // Title-level off-target (procurement, sales, …) before wedge keeps.
   if (OFF_TARGET.test(input.title)) {
     return { keep: false, reason: "off-target function" };
