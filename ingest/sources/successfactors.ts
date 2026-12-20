@@ -42,43 +42,95 @@ function splitTitle(raw: string): { title: string; location: string } {
   return { title: match[1].trim(), location: match[2].trim() };
 }
 
+const SF_RSS_QUERY =
+  "feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS";
+
+/** Sitemap job links omit the RSS tracking query that existing board IDs hash. */
+export function canonicalSfJobUrl(url: string): string {
+  try {
+    const parsed = new URL(url.replace(/&amp;/g, "&"));
+    if (!parsed.search && /\/job\//i.test(parsed.pathname)) {
+      parsed.search = SF_RSS_QUERY;
+    }
+    return parsed.toString();
+  } catch {
+    return url;
+  }
+}
+
+export function sfJobDedupeKey(urlOrId: string): string {
+  try {
+    const parsed = new URL(urlOrId.replace(/&amp;/g, "&"));
+    return `${parsed.origin}${parsed.pathname}`;
+  } catch {
+    return urlOrId;
+  }
+}
+
+const SF_FEED_HEADERS = {
+  "User-Agent":
+    "Mozilla/5.0 (compatible; PackagingJobBoard/0.1; +https://github.com/albertalec/packaging-job-board)",
+  Accept: "application/rss+xml, application/xml, text/xml, */*",
+};
+
+/** Parse SuccessFactors RSS / sitemap `<item>` blocks into jobs. */
+export function parseSfFeedItems(xml: string): SfJob[] {
+  const jobs: SfJob[] = [];
+  const seen = new Set<string>();
+  for (const item of xml.matchAll(/<item>([\s\S]*?)<\/item>/gi)) {
+    const block = item[1];
+    const rawTitle = tag(block, "title");
+    const rawLink = tag(block, "link") || tag(block, "guid");
+    const link = rawLink ? canonicalSfJobUrl(rawLink) : "";
+    const key = link ? sfJobDedupeKey(link) : rawTitle;
+    if (!rawTitle || seen.has(key)) continue;
+    seen.add(key);
+    const { title, location } = splitTitle(rawTitle);
+    jobs.push({
+      id: link || title,
+      title,
+      location,
+      url: link || undefined,
+      description: tag(block, "description"),
+      postedDate: tag(block, "pubDate") || undefined,
+    });
+  }
+  return jobs;
+}
+
 async function fromRss(origin: string, query: string): Promise<SfJob[]> {
   const jobs: SfJob[] = [];
   const seen = new Set<string>();
   for (const start of [0, 20, 40, 60, 80]) {
     const url = `${origin}/services/rss/job/?locale=en_US&keywords=(${encodeURIComponent(query)})&startrow=${start}`;
-    const res = await fetch(url, {
-      headers: {
-        "User-Agent":
-          "Mozilla/5.0 (compatible; PackagingJobBoard/0.1; +https://github.com/albertalec/packaging-job-board)",
-        Accept: "application/rss+xml, application/xml, text/xml, */*",
-      },
-    });
+    const res = await fetch(url, { headers: SF_FEED_HEADERS });
     if (!res.ok) break;
-    const xml = await res.text();
-    const items = [...xml.matchAll(/<item>([\s\S]*?)<\/item>/gi)];
-    if (!items.length) break;
+    const pageJobs = parseSfFeedItems(await res.text());
+    if (!pageJobs.length) break;
     let added = 0;
-    for (const item of items) {
-      const block = item[1];
-      const rawTitle = tag(block, "title");
-      const link = tag(block, "link") || tag(block, "guid");
-      if (!rawTitle || seen.has(link || rawTitle)) continue;
-      seen.add(link || rawTitle);
-      const { title, location } = splitTitle(rawTitle);
-      jobs.push({
-        id: link || title,
-        title,
-        location,
-        url: link,
-        description: tag(block, "description"),
-        postedDate: tag(block, "pubDate") || undefined,
-      });
+    for (const job of pageJobs) {
+      const key = sfJobDedupeKey(job.id || job.url || job.title || "");
+      if (!key || seen.has(key)) continue;
+      seen.add(key);
+      jobs.push(job);
       added += 1;
     }
-    if (added === 0 || items.length < 20) break;
+    // Colgate and some RMK tenants ignore startrow and repeat the first page.
+    if (added === 0 || pageJobs.length < 20) break;
   }
   return jobs;
+}
+
+/**
+ * Keyword RSS on RMK boards often returns a capped, poorly ranked first page
+ * and ignores startrow. The public sitemap lists the full board.
+ */
+async function fromSitemap(origin: string): Promise<SfJob[]> {
+  const res = await fetch(`${origin}/sitemap.xml`, { headers: SF_FEED_HEADERS });
+  if (!res.ok) return [];
+  const xml = await res.text();
+  if (!/<item[\s>]/i.test(xml)) return [];
+  return parseSfFeedItems(xml);
 }
 
 export async function ingestSuccessFactors(
@@ -105,11 +157,18 @@ export async function ingestSuccessFactors(
     }
     if (!pageJobs.length) pageJobs = await fromRss(origin, query);
     for (const job of pageJobs) {
-      const key = job.id || job.url || job.title || "";
+      const key = sfJobDedupeKey(job.id || job.url || job.title || "");
       if (!key || seenRaw.has(key)) continue;
       seenRaw.add(key);
       raw.push(job);
     }
+  }
+
+  for (const job of await fromSitemap(origin)) {
+    const key = sfJobDedupeKey(job.id || job.url || job.title || "");
+    if (!key || seenRaw.has(key)) continue;
+    seenRaw.add(key);
+    raw.push(job);
   }
 
   if (!raw.length) {
