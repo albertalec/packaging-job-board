@@ -50,7 +50,11 @@ const ROLE =
   /\b(packag(?:e|ing) (?:engineer|engineering|manager|management|scientist|science|sciences|designer|design|developer|development|technologist|lead engineer|lead engineering|director|r&d|innovation|compliance|systems)|package development|r&d packaging|research(?: and | ?& ?)development packaging|structural packaging|returnable packaging|dunnage|converting engineer|package engineering|custom packaging design|packaging innovation|engineer(?:\s*ii|\s*iii|\s*2|\s*3)?, packaging)\b/i;
 
 const CORE_FUNCTION =
-  /\b(engineer|\beng\b|scientist|technologist|designer|design|developer|development|r&d|research|manager|management|director|intern|co-?op)\b/i;
+  /\b(engineer|\beng\b|scientist|technologist|designer|design|developer|development|r&d|research|manager|management|intern|co-?op)\b/i;
+
+/** Director / VP / Head-of packaging org roles sit above the engineer–manager wedge. */
+const HIGH_LEVEL =
+  /\b(director|vice president|\bvp\b|head of|chief)\b/i;
 
 const AMBIGUOUS_PACKAGING = /\bpackag/i;
 
@@ -111,6 +115,9 @@ export function classifyJob(input: {
     !/\bpackag(?:e|ing) (?:engineer|engineering)\b/i.test(input.title)
   ) {
     return { keep: false, reason: "plant process engineering" };
+  }
+  if (HIGH_LEVEL.test(input.title)) {
+    return { keep: false, reason: "high-level leadership" };
   }
   if (ROLE.test(input.title)) {
     return { keep: true, reason: "packaging role match" };
