@@ -99,6 +99,8 @@ const DROP = [
   "Packaging Lead - Days",
   "Packaging Line Lead",
   "Packaging Team Lead",
+  "Supplier Quality Assurance Manager - Packaging",
+  "Manager, SQA - Packaging",
 ];
 
 describe("classifyJob", () => {
