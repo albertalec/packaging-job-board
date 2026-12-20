@@ -52,6 +52,8 @@ const KEEP = [
   "Device and Packaging Technologist",
   "Associate Packaging Engineer- Essentials, Beauty, Pets, and Baby",
   "Scientist: Steriles Packaging Development",
+  "Sr. Manager, North America Packaging",
+  "Senior Engineer/Manager- Packaging Innovation",
 ];
 
 const DROP = [
@@ -101,6 +103,13 @@ const DROP = [
   "Packaging Team Lead",
   "Supplier Quality Assurance Manager - Packaging",
   "Manager, SQA - Packaging",
+  "Director, Global Packaging",
+  "Packaging Director",
+  "Director of Packaging",
+  "Director, Packaging Development",
+  "Director, Division Engineering – Materials & Packaging Engineering",
+  "IT Director - Clinical Packaging and Logistics",
+  "VP, Packaging Development",
 ];
 
 describe("classifyJob", () => {
