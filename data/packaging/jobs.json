@@ -1,22 +1,41 @@
 {
-  "ingestedAt": "2026-12-19T17:16:42.993Z",
-  "total": 40,
+  "ingestedAt": "2026-12-21T21:49:22.392Z",
+  "total": 41,
   "stats": {
-    "scanned": 4169,
+    "scanned": 5110,
     "classifierPass": 67,
-    "kept": 40,
+    "kept": 41,
     "classifierDrops": {
-      "warehouse/ops title": 187,
-      "not a packaging role": 3197,
-      "off-target function": 657,
-      "plant process engineering": 40,
-      "semiconductor/electronics packaging": 14,
+      "not a packaging role": 3877,
+      "warehouse/ops title": 197,
+      "off-target function": 745,
+      "high-level leadership": 160,
+      "plant process engineering": 41,
+      "semiconductor/electronics packaging": 16,
       "robotics/controls packaging automation": 4,
       "electronics/mechanical packaging": 1,
-      "packaging as commodity/category scope": 3
+      "packaging as commodity/category scope": 2
     }
   },
   "jobs": [
+    {
+      "id": "hershey-221440fedbd74bcf",
+      "sourceId": "https://careers.thehersheycompany.com/job/Hershey-Staff-Packaging-Systems-CI-Engineer-PA-17033/1443025100/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+      "hash": "221440fedbd74bcf",
+      "company": "The Hershey Company",
+      "companySlug": "hershey",
+      "title": "Staff Packaging Systems CI Engineer",
+      "department": null,
+      "location": "Hershey, PA, US",
+      "state": "PA",
+      "remote": true,
+      "postedAt": "Sun, 20 Dec 2026 8:00:00 GMT",
+      "applyUrl": "https://careers.thehersheycompany.com/job/Hershey-Staff-Packaging-Systems-CI-Engineer-PA-17033/1443025100/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+      "description": "Location: Hershey, PA preferred, open to remote\n\nUp to 70% Travel\n\nWhy Hershey\n\nAt The Hershey Company, we make more moments of goodness through some of the world's most iconic brands, including Hershey's, Reese's, Kit Kat®, Jolly Rancher, Twizzlers, Dot's Pretzels, Lesser Evil and more. Our team supports a global portfolio of over 90 brands, creating opportunities to shape strategies and drive impact across a breadth of businesses that few companies can offer. While many organizations focus on a handful of brands, Hershey provides exposure to a diverse portfolio of category-leading brands enjoyed by consumers around the world. What truly sets us apart is our legacy. Inspired by Milton Hershey's belief that business should create opportunity for others, we have been making a positive impact for more than a century through our commitment to communities, philanthropy, and our longstanding partnership with Milton Hershey School. When you join Hershey, you become part of a company where purpose, growth, and making a difference are woven into how we do business every day.\n\nHow will you fit in the big picture?\n\nThe Staff Packaging Systems CI Engineer advances Hershey's multi-year Enterprise Continuous Improvement plan by identifying, developing, and implementing packaging-system improvements across the manufacturing network. Working independently and through cross-functional teams, you will lead complex initiatives from concept through sustainable plant handoff to improve cost, capacity, quality, safety, and supply continuity across Hershey's Global Confectionery and Salty businesses.\n\nWhat will you do?\n\n• Lead packaging-system continuous-improvement projects from opportunity identification and loss analysis through design, testing, installation, startup, commissioning, training, and performance stabilization.\n\n• Develop project scopes, specifications, schedules, cost estimates, technical recommendations, and engineering deliverables for equipment selection, modifications, and layouts.\n\n• Plan and execute proof-of-principle tests, designed experiments, scale-up activities, manufacturing trials, and feasibility assessments; translate results into practical technical and financial recommendations.\n\n• Apply Lean, Six Sigma, TPM, packaging engineering, food science, and structured problem-solving methods to identify root causes and deliver sustainable solutions.\n\n• Manage project cost, schedule, resources, risk, suppliers, and communication while partnering with Manufacturing, R&D, Engineering, Finance, Quality and Regulatory Compliance, Marketing, contractors, and equipment suppliers.\n\n• Mentor engineers and technicians, provide clear technical documentation and training, and transfer improvements successfully to plant operations and maintenance teams.\n\nMinimum Requirements\n\nEducation\n\nBachelor's degree in Mechanical Engineering or a related engineering discipline. A master's degree is welcome.\n\nExperience\n\nMinimum 5 years of relevant packaging-systems engineering, process design, project management, troubleshooting, or continuous-improvement experience in a manufacturing environment.\n\n• Demonstrated ability to lead complex packaging or manufacturing improvement projects involving multiple unit operations and cross-functional stakeholders.\n\n• Working knowledge of food-manufacturing systems, sanitary design, Good Manufacturing Practices, manufacturing validation, equipment suppliers, and plant implementation.\n\n• Six Sigma Green Belt required; Six Sigma Black Belt preferred. Working knowledge of Lean manufacturing and TPM.\n\n• Strong project planning, technical analysis, written and verbal communication, and Microsoft Office skills.\n\n• Ability to travel up to 70%, support project work outside standard hours when needed, and work in manufacturing environments with regulated food allergens while following all site safety, food-safety, and allergen-control requirements.\n\nBenefits and Perks\n\nAt Hershey, we offer competitive pay and a comprehensive total rewards package designed to support your wellbeing, financial security, and life outside of work.\n\n• Health & Wellbeing: Medical, dental, and vision coverage, plus wellness programs that support your physical and mental health begin on Day 1.\n\n• Financial Security: Competitive pay, annual incentive opportunities, and a 401(k) with company match\n\n• Time Off & Flexibility: Paid time off, company holidays, and flexible ways of working where applicable\n\n• Growth & Development: Career development programs, learning opportunities, and internal mobility\n\nBenefits may vary based on role, location, and eligibility.\n\nThe anticipated base salary range for this role is $118,880 to $148,600 per year. The actual base salary offered will depend on a variety of job‑related factors, including, but not limited to, experience, skill set, education, and training. In addition to a market-competitive base salary, our Total Rewards package includes performance‑based incentives and a comprehensive, competitive benefits package designed to support overall physical, mental, and financial well‑being (as applicable). Learn more about Hershey’s benefits and all the resources Hershey provides to support our employees’ physical, emotional, and financial well‑being by visiting the Hershey Digital Employee Experience at www.askHRbenefits.hersheys.com\n\nThe Hershey Company is an Equal Opportunity Employer. The policy of The Hershey Company is to extend opportunities to qualified applicants and employees on an equal basis regardless of an individual's race, color, gender, age, national origin, religion, citizenship status, marital status, sexual orientation, gender identity, transgender status, physical or mental disability, protected veteran status, genetic information, pregnancy, or any other categories protected by applicable federal, state or local laws.\n\nThe Hershey Company is an Equal Opportunity Employer - Minority/Female/Disabled/Protected Veterans. You may request a reasonable accommodation if you are unable or limited in your ability to use or access our online application process as a result of a disability.\nYou can request an accommodation via phone or email.To request an accommodation via phone, please call +1 877-804-1794 and leave a voicemail with your contact information. You may also email a request for accommodation to ApplicationHelp@hersheys.com. Please be sure to include “Accommodation Needed” in the subject line. This will ensure that your email is routed to the appropriate contact who will handle your request.\n\n#IND\n\n#LI-MH2\n#LI-Remote",
+      "salary": null,
+      "niche": "food-beverage",
+      "source": "successfactors"
+    },
     {
       "id": "hershey-98a1ef41ea2b12c9",
       "sourceId": "https://careers.thehersheycompany.com/job/Hershey-Sr-Engineer-Packaging-PA-17033/1452755800/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
@@ -33,6 +52,24 @@
       "description": "Location: Hershey, PA\nTravel: 10-20%\n\nWhy Hershey:\n\nAt The Hershey Company, our culture is rooted in purpose and inspired by Milton Hershey’s enduring vision that business should create opportunity for others. Through our commitment to corporate philanthropy, we create positive impact by supporting communities, helping children thrive, and operating as a business for good. This includes our deep and long standing partnership with Milton Hershey School, where we invest in education, workforce readiness, and hands on engagement to help students succeed beyond the classroom. Supported by strategic grantmaking, product donations, cross brand collaboration, and strong employee volunteerism, Hershey offers a place to work where making a difference—locally and globally—is part of how we do business every day.\n\nHow will you fit in the big picture?\n\nWorking independently this role focuses on the design, development, and optimization of packaging solutions that ensure product protection, functionality, and sustainability. The position involves managing tactical plans aligned with short-term business objectives and addressing moderate to complex challenges that impact multiple teams within the division. The role requires advanced expertise in executing processes and projects related to packaging, including material selection, structural design, and compliance with industry standards and within strategic guidelines. This role requires significant cross-functional collaboration, and has increased ownership and scope acting as primary packaging support for single plant, brand or category. This role collaborates with peers to improve ways of working and share BDP's.\n\nWhat will you do?\n\n• Design Packaging Solutions - The role designs, develops, and optimizes packaging solutions\nensuring product protection, performance, and sustainability. It applies engineering knowledge to\nmeet requirements. This delivers quality packaging.\n\n• Select and Qualify Materials - The role selects and qualifies packaging materials and components\nbased on product requirements and cost. It evaluates environmental impact and manufacturing\ncapabilities. This ensures optimal selections.\n\n• Apply Manufacturing Knowledge - The role applies strong manufacturing and equipment\nknowledge to ensure packaging meets production requirements. It validates designs for\nmanufacturability. This enables efficient production.\n\n• Support Product Development - The role supports product development through packaging\nengineering expertise. It contributes to specifications and testing. This advances development\nprogress.\n\n• Document Technical Work - The role documents technical work and maintains packaging specifications. It ensures records are accurate and accessible. This supports knowledge management.\n\nMinimum Requirements\n\n• 3+ Years of Packaging Engineering experience\n\n• Product Packaging - The technology of enclosing or protecting products for distribution, storage, sale, and use. Packaging also refers to the process of design, evaluation, and production of packages.\n\n• Problem Solving - Problem Solving is a step-by-step process of defining a problem, searching for information, and testing a series of solutions until the problem is solved. In involves critical thinking, analysis and persistence.\n\n• Data Integrity - Data Integrity refers to maintaining and assuring the accuracy and consistency of data over its entire life-cycle, and is a critical aspect to the design, implementation and usage of any system which stores, processes, or retrieves data.\n\n• Collaboration - Collaboration is working together in a cooperative effort to achieve a common goal. It is the promotion of teamwork and the linkage of intra and interdepartmental cooperation.\n\n• Planning - Ability to anticipate resource needs and then arrange, prioritize and shape activities to meet\nobjectives.\n\nBenefits and Perks\n\nAt Hershey, we offer competitive pay and a comprehensive total rewards package designed to support your wellbeing, financial security, and life outside of work.\n\n• Health & Wellbeing: Medical, dental, and vision coverage, plus wellness programs that support your physical and mental health\n\n• Financial Security: Competitive pay, annual incentive opportunities, and a 401(k) with company match\n\n• Time Off & Flexibility: Paid time off, company holidays, and flexible ways of working where applicable\n\n• Growth & Development: Career development programs, learning opportunities, and internal mobility\n\nBenefits may vary based on role, location, and eligibility.\n\nRequired. The anticipated base salary range for this role is $92,160 to $115,200 per year. The actual base salary offered will depend on a variety of job‑related factors, including, but not limited to, experience, skill set, education, and training. In addition to a market-competitive base salary, our Total Rewards package includes performance‑based incentives and a comprehensive, competitive benefits package designed to support overall physical, mental, and financial well‑being (as applicable). Learn more about Hershey’s benefits and all the resources Hershey provides to support our employees’ physical, emotional, and financial well‑being by visiting the Hershey Digital Employee Experience at https://www.askhrbenefits.hersheys.com/ \" href=\" https://www.askHRbenefits.hersheys.com \" target=\"_blank\" rel=\"noreferrer noopener\" aria-label=\"Link www.askHRbenefits.hersheys.com \"> www.askHRbenefits.hersheys.com The Hershey Company is an Equal Opportunity Employer. The policy of The Hershey Company is to extend opportunities to qualified applicants and employees on an equal basis regardless of an individual's race, color, gender, age, national origin, religion, citizenship status, marital status, sexual orientation, gender identity, transgender status, physical or mental disability, protected veteran status, genetic information, pregnancy, or any other categories protected by applicable federal, state or local laws. The Hershey Company is an Equal Opportunity Employer - Minority/Female/Disabled/Protected Veterans. You may request a reasonable accommodation if you are unable or limited in your ability to use or access our online application process as a result of a disability. You can request an accommodation via phone or email.To request an accommodation via phone, please call +1 877-804-1794 and leave a voicemail with your contact information. You may also email a request for accommodation to ApplicationHelp@hersheys.com. Please be sure to include “Accommodation Needed” in the subject line. This will ensure that your email is routed to the appropriate contact who will handle your request.\n\nThe anticipated base salary range for this role is $92,160 to $115,200 per year. The actual base salary offered will depend on a variety of job‑related factors, including, but not limited to, experience, skill set, education, and training. In addition to a market-competitive base salary, our Total Rewards package includes performance‑based incentives and a comprehensive, competitive benefits package designed to support overall physical, mental, and financial well‑being (as applicable). Learn more about Hershey’s benefits and all the resources Hershey provides to support our employees’ physical, emotional, and financial well‑being by visiting the Hershey Digital Employee Experience at www.askHRbenefits.hersheys.com\nThe Hershey Company is an Equal Opportunity Employer. The policy of The Hershey Company is to extend opportunities to qualified applicants and employees on an equal basis regardless of an individual's race, color, gender, age, national origin, religion, citizenship status, marital status, sexual orientation, gender identity, transgender status, physical or mental disability, protected veteran status, genetic information, pregnancy, or any other categories protected by applicable federal, state or local laws. The Hershey Company is an Equal Opportunity Employer - Minority/Female/Disabled/Protected Veterans. You may request a reasonable accommodation if you are unable or limited in your ability to use or access our online application process as a result of a disability. You can request an accommodation via phone or email.To request an accommodation via phone, please call +1 877-804-1794 and leave a voicemail with your contact information. You may also email a request for accommodation to ApplicationHelp@hersheys.com. Please be sure to include “Accommodation Needed” in the subject line. This will ensure that your email is routed to the appropriate contact who will handle your request.",
       "salary": null,
       "niche": "food-beverage",
+      "source": "successfactors"
+    },
+    {
+      "id": "colgate-b557c88542f276b6",
+      "sourceId": "https://jobs.colgate.com/job/Piscataway-Sr_-Manager%2C-North-America-Packaging-NJ/1433178000/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+      "hash": "b557c88542f276b6",
+      "company": "Colgate-Palmolive",
+      "companySlug": "colgate",
+      "title": "Sr. Manager, North America Packaging",
+      "department": null,
+      "location": "Piscataway, NJ, US",
+      "state": "NJ",
+      "remote": true,
+      "postedAt": "Sat, 19 Dec 2026 8:00:00 GMT",
+      "applyUrl": "https://jobs.colgate.com/job/Piscataway-Sr_-Manager%2C-North-America-Packaging-NJ/1433178000/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+      "description": "No Relocation Assistance Offered\nJob Number #174487 - Piscataway, New Jersey, United States\n\nWho We Are\n\nColgate-Palmolive Company is a global consumer products company operating in over 200 countries specializing in Oral Care, Personal Care, Home Care, Skin Care, and Pet Nutrition. Our products are trusted in more households than any other brand in the world, making us a household name!\n\nJoin Colgate-Palmolive, a caring, innovative growth company reimagining a healthier future for people, their pets, and our planet. Guided by our core values—Caring, Inclusive, and Courageous—we foster a culture that inspires our people to achieve common goals. Together, let's build a brighter, healthier future for all.\n\nCore Responsibilities\n\n• Lead North America Oral Care Packaging organization, including a team of both central and plant based Packaging Engineers as well as Design/Artwork Execution Managers. Providing both technical as well as organizational oversight\n\n• Supervise the development of packaging materials, which includes approving packaging designs, packaging specifications, master test plans, bills of materials, etc.\n\n• Engage with various NA Division Management teams. This includes Supply Chain and Commercial functions to align on and deliver expectations for packaging projects and KPIs\n\n• Assess and organize the team’s roles, assignments, project work, and capabilities to maximize efficiency to deliver the North America Oral Care commercial project grids\n\n• Accountable for ensuring that the NA OC Packaging team adheres to all global Oral Care standards\n\nRequired Qualifications\n\n• Bachelor's Degree in Packaging, Engineering, or Related Field\n\n• 10+ years experience in Packaging development and delivering projects to the market\n\n• Understanding of Packaging Development Processes and Systems\n\n• Ability to inspire, influence, and motivate cross-functional partners and stakeholders (internal and external) to develop and implement programs, enrolling teams in a clear vision\n\n• Strong business and strategic acumen, with the ability to manage ambiguity and balance the needs of multiple stakeholders across various functions and geographies.\n\n• Strong presentation skills, speaking ability and interpersonal skills\n\n• Data Savvy: Ability to use data, analytics and AI to support perspectives\n\nPreferred Qualifications\n\n• Experience in FMCG industry\n\n• Minimum of 3 years of team management experience\n\nCompensation and Benefits\n\nSalary Range\n\n$124,000.00 - $174,000.00 USD\n\nPay is determined based on experience, qualifications, and location. Salaried employees may also be eligible for discretionary bonuses, profit-sharing, and long-term incentives for Executive-level roles.\n\nBenefits\n\nSalaried employees enjoy a comprehensive benefits package, including medical, dental, vision, basic life insurance, paid parental leave, disability coverage, and participation in the 401(k) retirement plan with company matching contributions subject to eligibility requirements. Additional benefits include a minimum of 15 vacation/PTO days (hourly employees receive a minimum of 120 hours) and 13 paid holidays (vacation days are prorated based on the employee's hire date within the calendar year). Paid sick leave is adjusted based on role and location in accordance with local laws. Detailed information regarding paid sick leave entitlements will be provided to employees upon hiring and may be subject to adjustments based on changes in legislation or company policies.\n\nOur Commitment to Inclusion\nOur journey begins with our people—developing strong talent with diverse backgrounds and perspectives to best serve our consumers around the world and fostering an inclusive environment where everyone feels a true sense of belonging. We are dedicated to ensuring that each individual can be their authentic self, is treated with respect, and is empowered by leadership to contribute meaningfully to our business.\n\nEqual Opportunity Employer\n\nColgate is an equal opportunity employer and all qualified applicants will receive consideration for employment without regard to race, color, religion, gender, gender identity, sexual orientation, national origin, ethnicity, age, disability, marital status, veteran status (United States positions), or any other characteristic protected by law.\n\nReasonable accommodation during the application process is available for persons with disabilities. Please complete this request form should you require accommodation.\n\nFor additional Colgate terms and conditions, please click here .\n\n#LI-Hybrid",
+      "salary": null,
+      "niche": "cpg",
       "source": "successfactors"
     },
     {
@@ -234,6 +271,60 @@
       "source": "teamtailor"
     },
     {
+      "id": "colgate-24f0a25b576f208b",
+      "sourceId": "https://jobs.colgate.com/job/Piscataway-Sr-Packaging-Engineer-NJ/1460087600/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+      "hash": "24f0a25b576f208b",
+      "company": "Colgate-Palmolive",
+      "companySlug": "colgate",
+      "title": "Sr Packaging Engineer",
+      "department": null,
+      "location": "Piscataway, NJ, US",
+      "state": "NJ",
+      "remote": true,
+      "postedAt": null,
+      "applyUrl": "https://jobs.colgate.com/job/Piscataway-Sr-Packaging-Engineer-NJ/1460087600/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+      "description": "No Relocation Assistance Offered\nJob Number #178002 - Piscataway, New Jersey, United States\n\nWho We Are\n\nColgate-Palmolive Company is a global consumer products company operating in over 200 countries specializing in Oral Care, Personal Care, Home Care, Skin Care, and Pet Nutrition. Our products are trusted in more households than any other brand in the world, making us a household name!\n\nJoin Colgate-Palmolive, a caring, innovative growth company reimagining a healthier future for people, their pets, and our planet. Guided by our core values—Caring, Inclusive, and Courageous—we foster a culture that inspires our people to achieve common goals. Together, let's build a brighter, healthier future for all.\n\nStep into the heart of innovation with our Divisional Packaging Organization, where your role as a Packaging Engineer will be pivotal in shaping the future of packaging for North America's Home Care, Oral Care, and Personal Care Categories. Your mission is to drive the engineering and execution of innovative packaging solutions that captivate consumers and elevate our brand's prominence. With a focus on collaboration, you will work alongside Global and Division Marketing, R&D, Supply Chain, and Manufacturing to enhance operational efficiency and achieve cost savings. In this role, you will be the catalyst for change, blending creativity with technical expertise to deliver packaging solutions that meet, and ideally exceed customer and consumer expectations. Strategic thinking, project management skills, and ability to drive collaboration with cross-functional teams will be instrumental in moving our brands forward. Join us and be part of a team that is helping to redefine the future of packaging.\n\nKey Responsibilities:\n\n• Champion our core strategies of driving growth by crafting and executing consumer-centric packaging innovations, Leading sustainability, and Funding the Growth initiatives through regional project leadership and standardization initiatives . Navigate cross-functional landscapes, forging robust partnerships with Marketing, Network Operations, Manufacturing, and Supply Chain teams, as well as external packaging vendors, to deliver exceptional results.\n\n• Orchestrate the development of packaging materials for new product launches, ensuring they align with brand identity, consumer acceptance, manufacturing capabilities, quality standards, and cost objectives from inception to commercialization\n\n• Independently and proactively manage multiple packaging development projects to ensure fastest possible project timing. Feel sole accountability to deliver against initiatives.\n\n• Lead the charge in conceptualizing, initiating, and rolling out new and enhanced packaging solutions, encompassing design innovation, prototype creation, engineering specifications, mold qualification, rigorous testing, and seamless technology transfer.\n\n• Establish and refine packaging test protocols to underpin effective design, qualification, validation, and implementation of packaging technologies.\n\n• Ensure flawless Technology Transfer, guaranteeing new packaging systems perform to design specifications and achieve operational goals.\n\n• Revise packaging designs and components to maintain alignment with evolving brand and consumer requirements, manufacturing capabilities, quality benchmarks, and cost considerations.\n\n• Decode and enhance packaging test procedures and standards, delivering insightful analysis and actionable recommendations to Divisional stakeholders.\n\n• Articulate technical findings and business impacts to a diverse audience, ranging from functional leaders to non-technical personnel.\n\n• Develop comprehensive cost and savings projections, tooling/package qualification plans, technology transfer documentation, and finalize package component specifications, Bills of Materials, and manufacturing specifications.\n\n• Coordinate and oversee line trials to validate package performance, attending component and manufacturing startups to ensure proper execution of design and functionality.\n\n• Excel in project management, encompassing project planning, capital expenditure forecasting, and technology transfer, ensuring projects are delivered on schedule and within budget while managing information flow and communicating packaging related timelines, costs, and potential risks.\n\n• Understand and interpret package testing procedures and results to support the effective design, qualification, validation, and implementation of new package systems.\n\n• Analyze packaging related risks and build mitigation plans to ensure the expected level of quality is achieved.\n\n• Collaborate with plant engineering to align packaging equipment and material system specifications with design and functionality requirements.\n\n• Work collaboratively with Marketing, Global Design & Packaging, Supply Chain, and external suppliers to identify packaging technologies that fulfill key attributes such as cost-effectiveness, consumer usability, manufacturability, and material compatibility.\n\n• Identify and pursue cost-saving opportunities within your purview, driving implementation through cross-functional collaboration with commercial and operational team members.\n\nBasic Qualifications\n\n• BS/BA degree in Package Engineering/Technology/Science or related engineering field (e.g. Industrial Engineering, Industrial Design or Chemical engineer)\n\n• At least 7 years of experience, preferably in the consumer products industry\n\n• Minimum 6 years of experience in package development/engineering.\n\nPreferred Qualifications\n\n• Material science knowledge of plastics, labels, printing and decoration techniques\n\n• Knowledge of laminated and extruded tubes, PET bottles manufacturing processes and troubleshooting.\n\n• Knowledge of bottle filling line processes/specifications and troubleshooting\n\n• Knowledge of injection molding (eg: PET preforms, flip top caps), packaging operations, processes, and equipment , paperboard packaging and corrugate\n\n• Project Management skills with experience leading cross functional teams\n\n• Demonstrated written and verbal communication skills and strong interpersonal skills to work with diverse cultures and global partners\n\n• Experience with statistical and predictive engineering tools (eg.: Design of Experiments (DOE), Failure Mode Effect Analysis (FMEA), Finite Element Analysis (FEA))\n\n• Experience initiating and leading continuous improvement teams and plans\n\n• Demonstrate strong documentation skills (eg: Test reports, specifications, etc.) and using SAP or other ERP software and/or plant-related computer systems and experience with CAPE/TOPS, MS Project, AutoCAD\n\nCompensation and Benefits\n\nSalary Range\n\n$109,600.00 - $150,000.00 USD\n\nPay is determined based on experience, qualifications, and location. Salaried employees may also be eligible for discretionary bonuses, profit-sharing, and long-term incentives for Executive-level roles.\n\nBenefits\n\nSalaried employees enjoy a comprehensive benefits package, including medical, dental, vision, basic life insurance, paid parental leave, disability coverage, and participation in the 401(k) retirement plan with company matching contributions subject to eligibility requirements. Additional benefits include a minimum of 15 vacation/PTO days (hourly employees receive a minimum of 120 hours) and 13 paid holidays (vacation days are prorated based on the employee's hire date within the calendar year). Paid sick leave is adjusted based on role and location in accordance with local laws. Detailed information regarding paid sick leave entitlements will be provided to employees upon hiring and may be subject to adjustments based on changes in legislation or company policies.\n\nOur Commitment to Inclusion\nOur journey begins with our people—developing strong talent with diverse backgrounds and perspectives to best serve our consumers around the world and fostering an inclusive environment where everyone feels a true sense of belonging. We are dedicated to ensuring that each individual can be their authentic self, is treated with respect, and is empowered by leadership to contribute meaningfully to our business.\n\nEqual Opportunity Employer\n\nColgate is an equal opportunity employer and all qualified applicants will receive consideration for employment without regard to race, color, religion, gender, gender identity, sexual orientation, national origin, ethnicity, age, disability, marital status, veteran status (United States positions), or any other characteristic protected by law.\n\nReasonable accommodation during the application process is available for persons with disabilities. Please complete this request form should you require accommodation.\n\nFor additional Colgate terms and conditions, please click here .\n\n#LI-Hybrid",
+      "salary": null,
+      "niche": "cpg",
+      "source": "successfactors"
+    },
+    {
+      "id": "colgate-8d4eecd8b2a7621a",
+      "sourceId": "https://jobs.colgate.com/job/Topeka-Packaging-Engineer-InternCo-Op-KS-66601/1432000100/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+      "hash": "8d4eecd8b2a7621a",
+      "company": "Colgate-Palmolive",
+      "companySlug": "colgate",
+      "title": "Packaging Engineer Intern/Co-Op",
+      "department": null,
+      "location": "Topeka, KS, US",
+      "state": "KS",
+      "remote": true,
+      "postedAt": null,
+      "applyUrl": "https://jobs.colgate.com/job/Topeka-Packaging-Engineer-InternCo-Op-KS-66601/1432000100/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+      "description": "No Relocation Assistance Offered\nJob Number #176250 - Topeka, Kansas, United States\n\nWho We Are\n\nColgate-Palmolive Company is a global consumer products company operating in over 200 countries specializing in Oral Care, Personal Care, Home Care, Skin Care, and Pet Nutrition. Our products are trusted in more households than any other brand in the world, making us a household name!\n\nJoin Colgate-Palmolive, a caring, innovative growth company reimagining a healthier future for people, their pets, and our planet. Guided by our core values—Caring, Inclusive, and Courageous—we foster a culture that inspires our people to achieve common goals. Together, let's build a brighter, healthier future for all.\n\nPosition Summary\n\nThe Packaging Engineering Intern/Co-op will support the development, qualification, and implementation of packaging solutions for pet food products at Hill’s Pet Nutrition. This role partners closely with cross-functional teams to deliver consumer-centric packaging that meets performance, quality, cost, and manufacturability requirements.\n\nPrincipal Duties and Responsibilities\n\nSupport packaging project execution\n\n• Assist packaging engineers in driving packaging projects to closure from concept through commercialization. Contribute to project documentation, timelines, and progress updates.\n\n• Support LCA (Life cycle assessment) on packaging solutions and provide recommendations.\n\n• Cross-functional collaboration: Work with Product Development, Marketing,Design, Supply Chain, and other functional groups to identify and develop packaging technologies.\n\n• Help ensure solutions meet key attributes such as cost targets, consumer usage/functionality, manufacturability, and compatibility of materials with product formulations.\n\nTechnical communication and reporting\n\n• Prepare and present clear technical summaries, packaging concepts, test results, and business impact to both technical and non-technical stakeholders.\n\n• Develop written reports, slide presentations, and supporting documentation.\n\nPackaging development, scale-up, and technology transfer\n\n• Support packaging development through pilot and manufacturing scale-up.\n\n• Partner with Quality, Product Development, and manufacturing site teams to: Ensure packaging equipment/material system specifications, functionality, and design are appropriate for intended use.\n\n• Confirm that packaging maintains product integrity and visual appeal under various shipping, handling, and display conditions.\n\nTesting, analysis, and recommendations\n\n• Monitor and/or conduct package testing (e.g., stability, transit, drop, compression, sealing, etc.).\n\n• Analyze test data and prepare reports including conclusions and recommendations for design or process changes.\n\n• Case/cube information, cost estimates, and savings estimates\n\nLaboratory and equipment understanding\n\n• Develop a working knowledge of Packaging Laboratory test equipment and capabilities.\n\n• Learn and apply standard operating procedures for equipment use and data collection.\n\nEducation & Qualifications\n\nCurrently enrolled in a Bachelor’s degree program in:\n\nPackaging Engineering / Packaging Science\n\nMaterials Science\n\nOr a closely related technical field\n\nMinimum GPA : 3.0 (on a 4.0 scale)\n\nStrong analytical, problem-solving, and communication skills\n\nAbility to work effectively in a cross-functional, team-oriented environment\n\nProficiency in Microsoft Office (Excel, PowerPoint, Word); familiarity with CAD or packaging-related software is a plus\n\nCompensation and Benefits\n\nSalary Range\n\n$26.00 - $38.00 USD\n\nPay is determined based on experience, qualifications, and location. Salaried employees may also be eligible for discretionary bonuses, profit-sharing, and long-term incentives for Executive-level roles.\n\nBenefits\n\nSalaried employees enjoy a comprehensive benefits package, including medical, dental, vision, basic life insurance, paid parental leave, disability coverage, and participation in the 401(k) retirement plan with company matching contributions subject to eligibility requirements. Additional benefits include a minimum of 15 vacation/PTO days (hourly employees receive a minimum of 120 hours) and 13 paid holidays (vacation days are prorated based on the employee's hire date within the calendar year). Paid sick leave is adjusted based on role and location in accordance with local laws. Detailed information regarding paid sick leave entitlements will be provided to employees upon hiring and may be subject to adjustments based on changes in legislation or company policies.\n\nOur Commitment to Inclusion\nOur journey begins with our people—developing strong talent with diverse backgrounds and perspectives to best serve our consumers around the world and fostering an inclusive environment where everyone feels a true sense of belonging. We are dedicated to ensuring that each individual can be their authentic self, is treated with respect, and is empowered by leadership to contribute meaningfully to our business.\n\nEqual Opportunity Employer\n\nColgate is an equal opportunity employer and all qualified applicants will receive consideration for employment without regard to race, color, religion, gender, gender identity, sexual orientation, national origin, ethnicity, age, disability, marital status, veteran status (United States positions), or any other characteristic protected by law.\n\nReasonable accommodation during the application process is available for persons with disabilities. Please complete this request form should you require accommodation.\n\nFor additional Colgate terms and conditions, please click here .\n\n#LI-Hybrid",
+      "salary": null,
+      "niche": "cpg",
+      "source": "successfactors"
+    },
+    {
+      "id": "colgate-1bb94a238f528f72",
+      "sourceId": "https://jobs.colgate.com/job/Piscataway-Packaging-Validation-Engineer-NJ/1429573600/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+      "hash": "1bb94a238f528f72",
+      "company": "Colgate-Palmolive",
+      "companySlug": "colgate",
+      "title": "Packaging Validation Engineer",
+      "department": null,
+      "location": "Piscataway, NJ, US",
+      "state": "NJ",
+      "remote": true,
+      "postedAt": null,
+      "applyUrl": "https://jobs.colgate.com/job/Piscataway-Packaging-Validation-Engineer-NJ/1429573600/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+      "description": "No Relocation Assistance Offered\nJob Number #175922 - Piscataway, New Jersey, United States\n\nWho We Are\n\nColgate-Palmolive Company is a global consumer products company operating in over 200 countries specializing in Oral Care, Personal Care, Home Care, Skin Care, and Pet Nutrition. Our products are trusted in more households than any other brand in the world, making us a household name!\n\nJoin Colgate-Palmolive, a caring, innovative growth company reimagining a healthier future for people, their pets, and our planet. Guided by our core values—Caring, Inclusive, and Courageous—we foster a culture that inspires our people to achieve common goals. Together, let's build a brighter, healthier future for all.\n\nRole Summary:\n\nAs the Packaging Validation Engineer within our Global Packaging team, you will drive the global strategy, creation, and deployment of predictive packaging test methods and quality standards across Colgate's product portfolio. In this high-impact position, you will directly manage the Piscataway Packaging Lab while providing guidance to our worldwide network of package testing facilities. You will lead key packaging initiatives, ensuring our packaging validation frameworks directly support global product innovation, quality, and regulatory compliance.\n\nResponsibilities\n\n• Global Standards & Test Methods: Drive the global strategy, creation, and continuous evolution of test plans and methods to establish centralized rigor, efficiency, and predictive quality across all categories.\n\n• Laboratory Operations & Network Leadership: Direct daily operations, capital expenditure budgets, data integrity compliance, and long-term strategic roadmaps for the Piscataway Packaging Lab, while providing technical governance to Colgate's global package testing network.\n\n• Quality & Product Safety: Partner closely with Quality and Safety teams to manage Packaging Materials of Concern, Tech Transfer Program, and environmental compliance for chemical/packaging waste.\n\n• Validation & Equipment Management: Oversee installation, operation, and performance qualifications (IQ/OQ/PQ) for new laboratory equipment, while complying with digital laboratory management systems and change controls.\n\n• Capability Building & Audits: Lead internal laboratory audits, verification procedures, and global training programs to ensure standard operating procedure compliance and seamless technology transfer across international teams.\n\nRequired Qualifications:\n\n• Bachelor’s degree in Packaging, Industrial Design, Engineering, or a related technical field.\n\n• 6+ years of experience in Packaging Engineering or related experience.\n\n• Hands-on experience in packaging development, validation protocols, and laboratory test method execution.\n\n• Demonstrated experience with laboratory equipment qualification (IQ/OQ/PQ), data integrity compliance, and standard operating procedures in a regulated environment.\n\nPreferred Qualifications\n\n• 5+ years of packaging engineering experience within a CPG, cosmetics, or pharmaceutical environment.\n\n• Technical expertise across diverse materials and technologies, including films, laminates, rigid containers, dispensing systems, printing, cartons, and corrugate systems.\n\n• Demonstrated functional competencies in cross-functional collaboration, lab management, project management, capital budgeting, and continuous improvement.\n\nCompensation and Benefits\n\nSalary Range\n\n$109,600.00 - $155,000.00 USD\n\nPay is determined based on experience, qualifications, and location. Salaried employees may also be eligible for discretionary bonuses, profit-sharing, and long-term incentives for Executive-level roles.\n\nBenefits\n\nSalaried employees enjoy a comprehensive benefits package, including medical, dental, vision, basic life insurance, paid parental leave, disability coverage, and participation in the 401(k) retirement plan with company matching contributions subject to eligibility requirements. Additional benefits include a minimum of 15 vacation/PTO days (hourly employees receive a minimum of 120 hours) and 13 paid holidays (vacation days are prorated based on the employee's hire date within the calendar year). Paid sick leave is adjusted based on role and location in accordance with local laws. Detailed information regarding paid sick leave entitlements will be provided to employees upon hiring and may be subject to adjustments based on changes in legislation or company policies.\n\nOur Commitment to Inclusion\nOur journey begins with our people—developing strong talent with diverse backgrounds and perspectives to best serve our consumers around the world and fostering an inclusive environment where everyone feels a true sense of belonging. We are dedicated to ensuring that each individual can be their authentic self, is treated with respect, and is empowered by leadership to contribute meaningfully to our business.\n\nEqual Opportunity Employer\n\nColgate is an equal opportunity employer and all qualified applicants will receive consideration for employment without regard to race, color, religion, gender, gender identity, sexual orientation, national origin, ethnicity, age, disability, marital status, veteran status (United States positions), or any other characteristic protected by law.\n\nReasonable accommodation during the application process is available for persons with disabilities. Please complete this request form should you require accommodation.\n\nFor additional Colgate terms and conditions, please click here .\n\n#LI-Hybrid",
+      "salary": null,
+      "niche": "pharma",
+      "source": "successfactors"
+    },
+    {
       "id": "general-mills-4807bc2acc31a53d",
       "sourceId": "/job/Cedar-Rapids-IA/Principal-Process-and-Packaging-Engineer---Cedar-Rapids--IA_10131253",
       "hash": "4807bc2acc31a53d",
@@ -241,12 +332,12 @@
       "companySlug": "general-mills",
       "title": "Principal Process and Packaging Engineer - Cedar Rapids, IA",
       "department": null,
-      "location": "Cedar Rapids, IA, United States of America",
+      "location": "Cedar Rapids, IA",
       "state": "IA",
       "remote": false,
-      "postedAt": "Posted 16 Days Ago",
+      "postedAt": "Posted 18 Days Ago",
       "applyUrl": "https://genmills.wd1.myworkdayjobs.com/GMI_External_Careers/job/Cedar-Rapids-IA/Principal-Process-and-Packaging-Engineer---Cedar-Rapids--IA_10131253",
-      "description": "COMPANY OVERVIEW\n\nWe exist to make food the world loves. But we do more than that. Our company is a place that prioritizes being a force for good, a place to expand learning, explore new perspectives and reimagine new possibilities, every day. We look for people who want to bring their best — bold thinkers with big hearts who challenge one another and grow together. Because becoming the undisputed leader in food means surrounding ourselves with people who are hungry for what’s next.\n\n&#xa; Position  Overview\n\nThe Principal Process and Packaging Engineer, internally called a Principal Systems Engineer, provides technical leadership and serves as a system and product specialist. They are responsible to build the team’s packaging and processing technical skills through a hands-on approach. They are accountable for the operational foundational systems across their system, plant and business platform to secure basic conditions and drive out losses. The Systems Engineer plays a critical role to continuously improve by optimizing system performance and product quality while driving strategic productivity and capacity solutions for the platform and ultimately the business. They are the system, product and process expert for their peers and business team.\n\nPerforming at this level will have accountability for Center of Excellence, Community of Practice or similar for a technology, tool, etc. The role will work beyond the site and may include partnering with ITQ, Corporate Engineering functions, ESC, and business for strategic future technologies, improvements, investments or transformations. This role leverages skills across local and network levels, either plant-focused with network responsibilities or corporate-based, focused on key business platforms. A significant portion of time (25%) supports broader technical needs, while maintaining strong local plant connections. This role provides platform expertise and leadership, expanding beyond the home facility to collaborate with business and plant leaders on key metrics (Spring Plan, CPC, etc.) and improvement deliverables (Growth, HMM, Flexibility, etc.). The role includes mentoring and developing team members and assessing SE talent.\n\nKey Accountabilities\n\n(including people management needs)\n\nSafety\n\n• Lead Food and Human Safety through Safety 2.0 leadership principles and standards.\n• Foster a culture that reduces risk to our people and communities by increasing capability to identify and control critical risk. Specifically, responsible as the Control of Hazardous Energy (CoHE) Platform Owner for ensuring safe system designs, managing procedure changes, partnering with site owner for reviews, and coaching best practices, while reinforcing accountability for execution and adherence at the operational level.\n• Cultivate Food Safety Culture that is committed to manufacturing safe food that is compliant with policy and regulatory requirements.\nPeople Leadership & Capability Building\n\n• Coaching to build capability of others within and outside the plant through loss elimination tasks to improve system and equipment reliability.\n• Actively contribute to connections and networking across platforms on SE Calls, O&T calls, SEAT membership, connections with SCD program, etc.\n• Regularly guide and develop SEs, Maintenance, Project Engineers, Operations Leaders and other peers at the site. • Actively assess and support SE talent. Be the lead resource for site and platform wide initiatives by plant operations, finance, corporate engineering, R&D and business teams.\nProcess Leadership and Ownership Driving System Utilization:\n\n• Responsible to facilitate and coach execution of Loss Tree and Glidepath efforts, building skills of the broader site team around glidepath development and impact on the improvement plan.\n• Lead and execute HMM initiatives and strategy at site and at platform level.\n• Deliver industry leading data and information efforts and are partnered with organizational experts to develop broad strategic improvements (performance metrics, financial information, data historian, maintenance management system, system and network capabilities).\nOperations Foundational Systems:\n\n• Accountable for the operations foundational systems across the platform to secure basic conditions and drive out losses (Clean-Inspect-Lubricate CIL, Centerlines CL and Theory of Operation TOO).\nVertical Start-Up (VSU) and Project Management (PM):\n\n• Lead improvement, HMM and broader strategic initiatives.\n• Provide project support (planning, startup)\nKnow your Technology, Data and Operation\n\n• Mastery with the 4M's (machine, materials, methods, human) and seen as a key decision maker in partnerships into the R&D and Sourcing communities.\n• Actively showcase system mastery via application and understanding of system, food and material science, providing technical expertise to others.\n• Secure material balance and unit operation expertise of the system(s) to ensure optimal production rates, parameters, and formulas. Engage with R&D partners on impacts of formulations, HMM efforts, etc. to optimize 4M interface.\n• Be the technical leader and communicator across the full site. An essential partner with corporate engineering, R&D and business teams to advocate for system and platform current and future state across technologies, OEMs and manufacturing processes.\n• Clearly articulate financial impact to the plant/platform based on business and plant decisions in support of annual financial, capital and capacity planning.\nBack-Up Support\n\n• This position will provide backup support as needed, ensuring business continuity and operational efficiency.\n• Technical partners on platform team (PLT, SE, QE, Maintenance)\n\nRequired Skills/Experience\n\n• Bachelor of Science degree in Engineering, or related degree with applicable experience, or extensive relevant work experience.\n• 10+ years of related experience:\n\nPreferred Skills/Experience\n\n• Theory/functionality and leadership of manufacturing systems and unit operations\n• Food science or process/packaging science experience\n• Consumer Products or Process Industry experience\n• Advanced Mechanical aptitude and agility to support systems outside of the Engineers immediate expertise.\n• Examples of Loss Tree and Glide path ownership and improvement plan execution\n• Advanced data and statistical analysis capabilities\n• Strong financial acumen at the business level to define and drive cost saving efforts\n• Actively showcases and coaches’ others through system mastery via application and understanding of Foundational Systems.\n• Demonstrated supply chain leadership and working in a highly collaborative environment\n• Success in driving results through process and teamwork\n• Proven success reducing losses and improving performance in a manufacturing setting\n• Demonstrated technical capability and knowledge of unit operations and manufacturing machinery\n• Skilled at communicating between work groups, cross-functional resources, and other members of the plant and corporate teams\n• Working knowledge of manufacturing data analysis systems (examples: SAP, Maximo, Manufacturing Analytics, MQIS) and proven success with decision making for results.\n\nAdditional Considerations\n\n• International relocation or international remote working arrangements (outside of the US) will not be considered.\n• Applicants for this position must be currently authorized to work in the United States on a full-time basis. General Mills will not sponsor applicants for this position for work visas.\n• On -Site Position Located in Cedar Rapids: This is an on-site role located in Cedar Rapids; remote work is not available for this position. Candidates must reside within commuting distance or be willing to relocate. Relocation assistance may be provided.\n\n&#xa;\n\nSALARY RANGE\n\nThe salary range for this position is:\n\n$128,900 - $193,400 Annual&#xa;&#xa; At General Mills we strive for each employee's pay at any point in their career to reflect their experiences performance and skills for their current role. The salary range for this role represents the numerous factors considered in the hiring decisions including, but not limited to, educations, skills, work experience, certifications, etc. As such, pay for the successful candidate(s) could fall anywhere within the stated range.\n\nBeyond base salary, General Mills offers a competitive Total Rewards package focusing on your overall well-being. We are proud to offer a foundation of health benefits, retirement and financial wellbeing, time off programs, wellbeing support and perks. Benefits may vary by role, country, region, union status, and other employment status factors. You may also be eligible to participate in an annual incentive program. An incentive award, if any, depends on various factors, including, individual and organizational performance.\n\n&#xa; ELIGIBILITY\n\nApplicants must meet a minimum 18-year age qualification.\n\n&#xa;\n\nEQUAL OPPORTUNITY EMPLOYER (EOE)\n\nGeneral Mills is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, creed, sex, sexual orientation, gender identity, national origin, age, disability, veteran status, marital or familial status, status regarding public assistance, or membership or activity in a local human rights commission.\n\n&#xa;\n\nREASONABLE ACCOMMODATION REQUEST\n\nIf you need to request an accommodation during the application or hiring process, please fill out our online accommodation request form by following this link: Accommodation Request .",
+      "description": "Principal Process and Packaging Engineer - Cedar Rapids, IA",
       "salary": null,
       "niche": "food-beverage",
       "source": "workday"
@@ -259,12 +350,12 @@
       "companySlug": "3m",
       "title": "Internship - Spring 2027 / Fall 2027 Packaging Solutions Co-op",
       "department": null,
-      "location": "US, Minnesota, Maplewood",
+      "location": "US, Minnesota, Maplewood, United States of America",
       "state": "MN",
       "remote": false,
       "postedAt": "Posted 30+ Days Ago",
       "applyUrl": "https://3m.wd1.myworkdayjobs.com/Search/job/US-Minnesota-Maplewood/Internship---Spring-2027---Fall-2027-Packaging-Solutions-Co-op_R01171453",
-      "description": "Internship - Spring 2027 / Fall 2027 Packaging Solutions Co-op",
+      "description": "Job Description\n\nInternship - Spring 2027 / Fall 2027 Packaging Solutions Co-op\n\nCollaborate with Innovative 3Mers Around the World\n\nChoosing where to start and grow your career has a major impact on your professional and personal life, so it’s equally important you know that the company that you choose to work at, and its leaders, will support and guide you. With a wide variety of people, global locations, technologies and products, 3M is a place where you can collaborate with other curious, creative 3Mers.\n\nAn internship is a temporary position within 3M. Packaging Solutions Co-ops typically work a full-time schedule throughout a 20-22 week assignment. This position is limited to working 899 hours per service credit year. 3M provides eligible interns with a housing and transportation stipend in accordance with current policy.\n\nThis position provides an opportunity to transition from other private, public, government or military experience to a 3M career.\n\nApplications on this requisition are reviewed and filled on a rolling basis; it is in a candidate’s best interest to apply as soon as possible. Interested candidates should include a resume as part of their application.\n\nThe Impact You’ll Make in this Role\n\nAs a Packaging Solutions Co-op , you will have the opportunity to tap into your curiosity and collaborate with some of the most innovative people around the world. Here, you will make an impact by:\n\n• Developing and implementing creative and innovative package solutions that span across all three business groups in collaboration with cross-functional team members\n• Supporting the modification and improvement of existing package designs, methods and/or solutions\n• Performing and coordinating package testing according to established protocols\n• Working with suppliers of packaging materials and/or contract packaging vendors to obtain price/cost estimates, sample/material needs, and design requirements\n• Creating, maintaining, obtaining, and analyzing packaging data that enables improvements in the packaging implementation and optimization process\n\nYour Skills and Expertise\n\nTo set you up for success in this role from day one, 3M requires (at a minimum) the following qualifications:\n\n• Currently pursuing a bachelor’s degree from an accredited institution\n• Completed at a minimum of sophomore year (4 semesters) by the start of the internship\n\nAdditional qualifications that could help you succeed even further in this role include:\n\n• Currently pursuing a bachelor’s degree or higher in in Package Engineering, Packaging Science, or Supply Chain from an accredited institution\n• Completion of Package Materials and Package Design & Development curriculum\n• Current cumulative GPA of 3.0 or higher on a 4.0 scale\n• Previous experience in the packaging industry\n\nWork location:\n\n• Work location: This role follows an on-site working model, requiring the employee to work at least four days a week at the 3M Center in Maplewood, MN.\n• Relocation: 3M provides eligible interns with a housing and transportation stipend in accordance with current policy.\n\nMust be legally authorized to work in country of employment without sponsorship for employment visa status (e.g., H1B status).\n\nSupporting Your Well-being\n\n3M offers many programs to help you live your best life – both physically and financially. To ensure competitive pay and benefits, 3M regularly benchmarks with other companies that are comparable in size and scope.\n\nChat with Max\n\nFor assistance with searching through our current job openings or for more information about all things 3M, visit Max, our virtual recruiting assistant on 3M.com/careers.\n\nAll US-based 3M full time employees will need to sign an employee agreement as a condition of employment with 3M. This agreement lays out key terms on using 3M Confidential Information and Trade Secrets. It also has provisions discussing conflicts of interest and how inventions are assigned. Employees that are Job Grade 7 or equivalent and above may also have obligations to not compete against 3M or solicit its employees or customers, both during their employment, and for a period after they leave 3M.\n\nLearn more about 3M’s creative solutions to the world’s problems at www.3M.com or on Instagram, Facebook, and LinkedIn @3M.\n\nResponsibilities of this position include that corporate policies, procedures and security standards are complied with while performing assigned duties.\n\nSafety is a core value at 3M. All employees are expected to contribute to a strong Environmental Health and Safety (EHS) culture by following safety policies, identifying hazards, and engaging in continuous improvement.\n\nPay & Benefits Overview: https://www.3m.com/3M/en_US/careers-us/working-at-3m/benefits/\n\n3M does not discriminate in hiring or employment on the basis of race, color, sex, national origin, religion, age, disability, veteran status, or any other characteristic protected by applicable law.\n\nPlease note: your application may not be considered if you do not provide your education and work history, either by: 1) uploading a resume, or 2) entering the information into the application fields directly.\n\n3M Global Terms of Use and Privacy Statement\n\nCarefully read these Terms of Use before using this website. Your access to and use of this website and application for a job at 3M are conditioned on your acceptance and compliance with these terms.\n\nPlease click on the following links and select the country where you are applying for employment to review the applicable Terms of Use (link here) and Privacy Policy (link here) . Before submitting your application, you will be asked to confirm your agreement with the terms.",
       "salary": null,
       "niche": "industrial",
       "source": "workday"
@@ -331,12 +422,12 @@
       "companySlug": "clorox",
       "title": "R&D Packaging Scientist 1 (Recent Grad Starting in 2027)",
       "department": null,
-      "location": "Pleasanton, CA - USA, United States of America",
+      "location": "Pleasanton, CA - USA",
       "state": "CA",
-      "remote": true,
+      "remote": false,
       "postedAt": "Posted 30+ Days Ago",
       "applyUrl": "https://clorox.wd1.myworkdayjobs.com/Clorox/job/Pleasanton-CA---USA/R-D-Packaging-Scientist-1--Recent-Grad-Starting-in-2027-_23290",
-      "description": "Clorox is the place that’s committed to growth – for our people and our brands. Guided by our purpose and values, and with people at the center of everything we do, we believe every one of us can make a positive impact on consumers, communities and teammates. Join our team. #CloroxIsThePlace\n\nYour role at Clorox\n\nThe Research and Development organization is embedded within each of our Clorox businesses, taking new generations of consumer products from concept to reality. With such diverse roles as engineers, scientists, packaging experts, and technicians R&D is a community of technical leaders and managers actively involved in virtually every step in the lifecycle of our products, from initial concept to raw materials to final goods on store shelves. R&D is committed to leveraging the latest technology to bring consumers the high-quality, innovative products they expect and deserve.\n\nIn this role, you will:\n\nAs an R&D Packaging Scientist at Clorox you will enable superior packaging innovation that drives profitable growth, by delivering optimized packaging solutions that delight consumers, elevate brand equity and improve the consumer experience via sustainability and design. You’ll leverage an engineering mindset as you work with R&D Product and Process Development, Marketing, Sales, and Supply chain – to understand consumer needs, investigate future technologies, identify sustainable packaging opportunities, design and develop functional and cost-effective solutions while overcoming packaging technical hurdles. You’ll make a difference from day one, contributing to products used by millions of people while growing your technical and leadership skills working on some of the most trusted brands in the consumer goods industry. In this role you will:\n\n• Drive Innovation : Develop innovative packaging that delivers a superior consumer experience while meeting functional, regulatory, and brand requirements.\n• Execute with Technical Excellence: Apply engineering principles to solve complex packaging challenges by owning the end-to-end development of packaging solutions—from conceptual design, prototyping, mechanical and chemical performance testing, to consumer testing, lab validation (drop, vibration, ship tests), component tooling qualification and scale-up, production, manufacturing, and supply chain.\n• Own the Technical Details : Create and manage packaging specifications, including fill weights, pallet configurations, and cube information for each individual primary unit, secondary, tertiary, and display packaging components including creating assembly diagrams which are critical inputs for successful product launches.\n• Support Commercialization : Develop and apply SOPs, test methods, and best practices while leading pilot and production trials for new packaging components, analyze results, troubleshoot issues, and provide insights that enable smooth scale-up and successful product launches.\n• Collaborate Across Functions : Work with R&D, Sales, Marketing, and Supply Chain teams to interpret data, meet project objectives, and drive efficiency while managing technical risk.\n• Grow Your Career : Be part of a team that values playing to win, technical curiosity, and raising the bar where your contributions help shape the future of Packaging Innovation at Clorox.\n\nWhat we look for\n\n• Majors: • B.S. Packaging Engineering, B.S. Material Science Engineering, or B.S. Mechanical Engineering, M.S. Packaging Science\n\n• Requirements: • Graduating between December 2026 and August 2027\n• Minimum GPA of 3.0 or higher\n• Ability to work in a lab with various materials, including dust.\n• Fine motor skills to prototype samples\n• Knowledge of ASTM packaging testing methods\n• Working knowledge of packaging software (ArtiosCAD and TOPS)\n• Ability to learn fast, and demonstrate strong leadership and influencing skills\n• Excellent organization skills with the ability to manage multiple projects simultaneously and effectively\n• Confident self-starter, critical thinker, capable of working independently and cross-functionally with minimal supervision and direction in a fast-paced environment.\n\nWorkplace type:\n\nHybrid\nOur values-based culture connects to our purpose and empowers people to be their best, professionally and personally. We serve a diverse consumer base which is why we believe teams that reflect our consumers bring fresh perspectives, drive innovation, and help us stay attuned to the world around us. That’s why we foster an inclusive culture where every person can feel respected, valued, and fully able to participate, and ultimately able to thrive. Learn more .\n\n[U.S.]Additional Information:\n\nAt Clorox, we champion people to be well and thrive, starting with our own people. To help make this possible, we offer comprehensive, competitive benefits that prioritize all aspects of wellbeing and provide flexibility for our teammates’ unique needs. This includes robust health plans, a market-leading 401(k) program with a company match, flexible time off benefits (including half-day summer Fridays depending on location), inclusive fertility/adoption benefits, and more.\n\nWe are committed to fair and equitable pay and are transparent with current and future teammates about our full salary ranges. We use broad salary ranges that reflect the competitive market for similar jobs, provide sufficient opportunity for growth as you gain experience and expand responsibilities, while also allowing for differentiation based on performance. Based on the breadth of our ranges, most new hires will start at Clorox in the first half of the applicable range. Your starting pay will depend on job-related factors, including relevant skills, knowledge, experience and location. The applicable salary range for every role in the U.S. is based on your work location and is aligned to one of three zones according to the cost of labor in your area.\n\n–Zone A: $74,200 - $135,800\n\n–Zone B: $68,000 - $124,500\n\n–Zone C: $61,800 - $113,100\n\nAll ranges are subject to change in the future. Your recruiter can share more about the specific salary range for your location during the hiring process.\n\nThis job is also eligible for participation in Clorox’s incentive plans, subject to the terms of the applicable plan documents and policies.\n\nPlease apply directly to our job postings and do not submit your resume to any person via text message. Clorox does not conduct text-based interviews and encourages you to be cautious of anyone posing as a Clorox recruiter via unsolicited texts during these uncertain times.\n\nTo all recruitment agencies: Clorox (and its brand families) does not accept agency resumes. Please do not forward resumes to Clorox employees, including any members of our leadership team. Clorox is not responsible for any fees related to unsolicited resumes.",
+      "description": "R&D Packaging Scientist 1 (Recent Grad Starting in 2027)",
       "salary": null,
       "niche": "cpg",
       "source": "workday"
@@ -367,12 +458,12 @@
       "companySlug": "campbells",
       "title": "Packaging Engineer",
       "department": null,
-      "location": "USA - NJ - Camden, United States of America",
+      "location": "USA - NJ - Camden",
       "state": "NJ",
       "remote": false,
-      "postedAt": "Posted 29 Days Ago",
+      "postedAt": "Posted 30+ Days Ago",
       "applyUrl": "https://campbellsoup.wd5.myworkdayjobs.com/ExternalCareers_GlobalSite/job/USA---NJ---Camden/Packaging-Engineer_Req-69622",
-      "description": "Since 1869, we've connected people through food they love. We’re proud to be stewards of amazing brands that people trust. Our portfolio includes the iconic Campbell’s brand, as well as Cape Cod, Chunky, Goldfish, Kettle Brand, Lance, Late July, Pacific Foods, Pepperidge Farm, Prego, Pace, Rao’s Homemade, Snack Factory, Snyder’s of Hanover. Swanson, and V8.\n\nHere, you will make a difference every day. You will be supported to build a rewarding career with opportunities to grow, innovate and inspire. Make history with us.\n\nWhy Campbell’s…\n\n• Benefits begin on day one and include medical, dental, short and long-term disability, AD&D, and life insurance (for individual, families, and domestic partners).\n• Employees are eligible for our matching 401(k) plan and can enroll on the first day of employment with immediate vesting.\n• Campbell’s offers unlimited sick time along with paid time off and holiday pay.\n• If in WHQ – free access to the fitness center. Access to on-site day care (operated by Bright Horizons) and company store.\n• Giving back to the communities where our employees work and live is very important to Campbell’s. Our “Campbell’s Cares” program matches employee donations and/or volunteer activity up to $1,500 annually.\n• Campbell’s has a variety of Employee Resource Groups (ERGs) to support employees.\n\nHow you will make history here...\n\nIn this role, the Research and Development team for Campbell’s is seeking a Packaging Engineer responsible for developing and implementing packaging solutions to support Campbell’s Meals & Beverages, specifically our Foodservice brands and Growth Channels. The role will support both frozen and shelf-stable products across a variety of packaging formats and technologies. This includes primary, secondary, and tertiary packaging and requires and emerging knowledge of packaging materials, particularly heat-seal flexible films and pouches, rigid plastic containers, and corrugate, along with a general understanding of how these materials interface with packaging equipment. In addition, this position will support multipacks and repacks for customer-specific needs. This position requires strong communication and organizational skills to reliably manage and execute multiple projects at once.\n\nWhat you will do\n\n• Develops and implements packaging solutions supporting new product launches, continuous quality improvements, and cost savings initiatives.\n\n• Concurrently manages and executes multiple projects with minimal supervision, ensuring timely and successful completion of activities to meet project milestones.\n\n• Provides technical thought leadership for the role of packaging to project teams, demonstrating an understanding of cost drivers, material properties, equipment capabilities, customer requirements, and consumer interaction.\n\n• Drives alignment with key project stakeholders on packaging development direction.\n\n• Collaborates with Campbell’s internal cross functional teams, as well as with external vendors and manufacturing facilities.\n\n• Develops relationships with vendors to identify improvement opportunities for packaging materials and equipment.\n\n• Applies the principles of data management, statistics, and experimental design to determine, execute, and document test plans.\n\n• Troubleshoots issues that arise during assessment, feasibility, development, and commercialization with some manager supervision, implementing and executing plan of action.\n\n• Understands and utilizes business systems to develop and document new and updated package components, including packaging component drawings and dieline(s), written specifications, production Bill of Materials, finished product specifications, and distribution specifications.\n\n• Provides support to address operational quality issues related to packaging materials or equipment with the objective to minimize future recurrence.\n\n• Collaborates to help identify new approaches, processes, and best practices.\n\nWho you will work with...\n\nIn this role you will report to the Senior Manager for Research & Development, Packaging. You will work with the broader R&D team, Marketing, Supply Chain, Procurement, and Quality to execute low to medium risk Package Development projects.\n\nWhat you bring to the table…\n\n• Bachelor's Degree in a materials science or Packaging related program.\n\n• 6 months+ experience in Packaging R&D roles, including Co-op or Internship experience.\n\nIt would be great to have…\n\n• Strong communication and written skills.\n\n• Experience with packaging development software desired (TOPS or CAPE), specification database management, and MS Office.\n\n• Able to develop a development and implementation plan for low-moderate risk projects using sound technical methodology.\n\n• Self-starter, with the ability to drive technical solutions forward and multi-task on key programs / projects.\n\n• Ability to identify and conduct appropriate tests to simulate the distribution environment.\n\n• Must be able to travel.\n\nCompensation and Benefits\n\nThe target base salary range for this full-time, salaried position is between\n\n$76,000-$104,500\n\nIndividual base pay depends on work location and additional factors such as experience, job-related skills, and relevant education or training. Total pay may include other forms of compensation. In addition, we offer competitive health, dental, 401k and wellness benefits beginning on the first day of employment. Please ask your Talent Acquisition Partner for more information about our total rewards package.\n\nThe Company is committed to providing equal opportunity for employees and qualified applicants in all aspects of the employment relationship, including consideration for employment, without regard to race, color, sex, sexual orientation, gender identity, national origin, citizenship, marital status, protected veteran status, disability, age, religion, or any other classification protected by law.",
+      "description": "Packaging Engineer",
       "salary": null,
       "niche": "food-beverage",
       "source": "workday"
@@ -385,12 +476,12 @@
       "companySlug": "campbells",
       "title": "Packaging Engineer Co-Op",
       "department": null,
-      "location": "USA - NJ - Camden, United States of America",
+      "location": "USA - NJ - Camden",
       "state": "NJ",
       "remote": false,
       "postedAt": "Posted 30+ Days Ago",
       "applyUrl": "https://campbellsoup.wd5.myworkdayjobs.com/ExternalCareers_GlobalSite/job/USA---NJ---Camden/Packaging-Engineer-Co-Op_Req-68753",
-      "description": "Since 1869, we've connected people through food they love. We’re proud to be stewards of amazing brands that people trust. Our portfolio includes the iconic Campbell’s brand, as well as Cape Cod, Chunky, Goldfish, Kettle Brand, Lance, Late July, Pacific Foods, Pepperidge Farm, Prego, Pace, Rao’s Homemade, Snack Factory, Snyder’s of Hanover. Swanson, and V8.\n\nHere, you will make a difference every day. You will be supported to build a rewarding career with opportunities to grow, innovate and inspire. Make history with us.\n\nThe Company is committed to providing equal opportunity for employees and qualified applicants in all aspects of the employment relationship, including consideration for employment, without regard to race, color, sex, sexual orientation, gender identity, national origin, citizenship, marital status, protected veteran status, disability, age, religion, or any other classification protected by law.",
+      "description": "Packaging Engineer Co-Op",
       "salary": null,
       "niche": "food-beverage",
       "source": "workday"
@@ -421,12 +512,12 @@
       "companySlug": "sc-johnson",
       "title": "Sr. Associate, Development Engineering Packaging",
       "department": null,
-      "location": "USA - WI - Racine, United States of America",
+      "location": "USA - WI - Racine",
       "state": "WI",
-      "remote": true,
-      "postedAt": "Posted 10 Days Ago",
+      "remote": false,
+      "postedAt": "Posted 12 Days Ago",
       "applyUrl": "https://scj.wd5.myworkdayjobs.com/External_Career_Site/job/USA---WI---Racine/Sr-Associate--Development-Engineering-Packaging_34332",
-      "description": "SC Johnson has been leading with purpose for 140 years, building high-quality products and iconic brands found in homes, schools and businesses in virtually every country worldwide – including OFF!®, Raid®, Glade®, Windex®, Scrubbing Bubbles®, Ziploc®, Mrs. Meyer’s Clean Day®, method®, Autan®, Baygon®, Mr Muscle®, Duck®, Lysoform® and more.\n\nThe 13,000 people of our global, fifth-generation family company are committed to making the world a better place today and for future generations.\n\nABOUT THE ROLE\n\nAs a Senior Associate, Packaging Engineer , you will play a key role in the development, testing, and implementation of new and improved packaging solutions. You will be responsible for providing technical expertise to support new product launches, packaging enhancements, and line extensions while ensuring packaging solutions meet business needs and market requirements.\n\nIn this role, you will lead packaging-related activities across projects focused on strengthening supply chain resilience, reducing costs, advancing sustainability initiatives, improving manufacturing efficiency, and supporting e-commerce requirements.\n\nYou will collaborate with cross-functional teams to develop and deliver innovative, effective, and reliable packaging solutions that align with project objectives and business priorities. You will also provide technical guidance, troubleshoot packaging challenges, and help ensure successful project execution.\n\nThis position reports to a Research Development and Engineering (RD&E) Manager and offers the opportunity to contribute to packaging innovation and continuous improvement across the business.\n\nKEY RESPONSIBILITIES\n\n• Lead end-to-end packaging development for projects across the North America Region including primary, secondary, and e-commerce packaging.\n• Create robust specifications for packaging components, finished goods, and pallet factors, along with accurate BOM setup.\n• Collaborate with project managers and cross-functional teams to establish project timelines, lead technical discussions, influence technical decisions, own packaging deliverables and milestones, and develop and execute technical risk mitigation plans.\n• Focus on growth, business continuity, sustainability, and cost-saving projects, following the established technical processes and procedures.\n• Complete all technical deliverables accurately and on time.\n• Complete package performance, compatibility, and distribution testing in support of packaging component changes or new formulations.\n• Develop validation and line qualification plans, perform laboratory tests and line trials, and document results in technical reports and electronic laboratory notebooks (ELNs).\n• Lead cross-functional investigations of complex or cross-functional packaging-related issues, using technical expertise and data-driven judgment to take ownership of corrective actions, execute mitigation plans, and drive resolution while protecting production schedules and product quality.\n• Apply root cause analysis and problem-solving skills to identify critical product and process design factors that contribute to successful product design and project implementation.\n• Lead or actively participate in defined process improvement workstreams to strengthen packaging development processes, standardize technical practices, and improve efficiency and execution across projects.\n• Actively contribute to the Packaging Community of Practice by sharing technical learnings and supporting the adoption of packaging best practices.\n\nREQUIRED EXPERIENCE YOU’LL BRING\n\n• Bachelor's degree in packaging engineering, packaging science, or a related engineering discipline with at least 4 years of product or packaging development experience; or an advanced degree in a related field with at least 2 years of relevant experience.\n• Qualified candidates must be legally authorized to work in the United States without current or future sponsorship.\n\nPREFERRED EXPERIENCE\n\nS AND SKILLS\n\n• Demonstrated ability to collaborate effectively, take initiative, and deliver results.\n• Experience with e-commerce packaging design, certifications, and qualifications.\n• Ability to communicate effectively through oral and written presentations, including effective storytelling to the non-technical individual.\n• Knowledge of product development processes involving various delivery system technologies. (e.g., aerosol formulation, emulsion chemistry, gel formulation, polymer chemistry, reaction products, surfactants, solvents, builders)\n• Experience and technical competency in primary, secondary, and tertiary packaging design and qualification (e.g., product/package compatibility, distribution/warehouse testing and manufacturing qualification).\n• Expertise in multiple packaging disciplines such as aerosols and liquids packaging, dispensing systems, materials, closures, manufacturing line requirements, plastic molding techniques, and/or product/environment compatibility.\n• Experience applying sustainable packaging principles, including Design for Recycling, integration of post-consumer recycled materials, and understanding of Extended Producer Responsibility regulations.\n• Experience with Association of Plastic Recyclers test methods and applications.\n• Demonstrated problem-solving abilities, including anticipation and communication of technical risks and mitigation plans.\n• Strategic thinking and action to effectively navigate complex and/or ambiguous situations.\n• Knowledge of US DOT Regulations related to the Transportation of Dangerous Goods.\n• Experience using artificial intelligence (AI) tools to improve productivity, support analysis, and streamline workflows.\n• Experience with any of the following support systems such as PLM (Product Lifecycle Management), Microsoft Office Suite, CAPE, & graphics approval software.\n\nJOB REQUIREMENTS\n\n• Full-time position.\n• Travel up to 25%.\n• Ability to lift 10 – 40 pounds.\n• Office work environment: Remote work is available once per week for eligible employees after the 90-day onboarding period.\n• This role is eligible for domestic relocation.\n\nBENEFITS AND PERKS\n\nSC Johnson’s total compensation packages are at or above industry levels. In addition to salary, total packages may include bonuses, long-term incentives, matching 401(k) contributions and profit sharing based on company profitability, job level and years of service. As a family company, we’re committed to providing benefits such as subsidized health care plans, maternity/paternity/adoption leave, flexible work arrangements, vacation purchase options, recreation and fitness centers, childcare, counseling services and more.\n\nInclusion & Diversity\n\nWe’re a global business, with people from every culture, ethnicity, race, religion, gender identity, sexual orientation, age and ability. We recognize the breadth of human experience, and we work to celebrate it. It is our goal to build a diverse, inclusive and supportive work environment where all people can thrive.\n\nWe’re committed to ongoing efforts that help us attract, hire, and retain diverse talent who want to build a positive, inclusive environment. Read more about our ongoing initiatives at https://jobs.scjohnson.com/inclusion .\n\nBetter Together\n\nAt SC Johnson, we believe people achieve their best when they collaborate and work together in person. We value connection to strengthen teamwork, accelerate problem solving, and drive innovation.\n\nEqual Opportunity Employer\n\nThe policy of the Company is to ensure equal opportunity for all qualified applicants and employees without regard to race, color, religion, gender, marital status, sexual orientation, national origin, ancestry, age, gender identity, gender expression, disability, citizenship, pregnancy, veteran status, membership in any active or reserve component of the U.S. or state military forces, genetic history or information or any other category protected by law.\n\nAccommodation Requests\n\nIf you are an individual with a disability and you need an accommodation or other assistance during the application process, please call our Human Resources department at 262-260-3343 or email your request to SCJHR@scj.com . All qualified applicants are encouraged to apply. Download the EEO Know Your Rights poster for more information.",
+      "description": "Sr. Associate, Development Engineering Packaging",
       "salary": null,
       "niche": "cpg",
       "source": "workday"
@@ -442,7 +533,7 @@
       "location": "Orion, Michigan, United States of America",
       "state": "MI",
       "remote": false,
-      "postedAt": "Posted 10 Days Ago",
+      "postedAt": "Posted 12 Days Ago",
       "applyUrl": "https://menasha.wd12.myworkdayjobs.com/MenashaCorp/job/Orion-Michigan/Custom-Packaging-Project-Manager_R17117",
       "description": "Menasha Corporation Employees, please log-in to your Workday account to apply for positions.\n\nABOUT US (AND OUR EXCITING FUTURE)\n\nMenasha Corporation is all about possibilities. Our two businesses, Menasha Packaging and ORBIS Corporation, are leaders in their industries, providing corrugated and plastic packaging products and related services to major global companies.\n\nOur employees make the difference, proving that great ideas, collaboration and quality turn possibilities into success. Working at Menasha Corporation means that your insights provide cutting-edge solutions for our customers. If you like to make things happen and are passionate about what you do, you’re going to want to be here.\n\nJoin us and become part of the power behind possible.\n\nAbout The Opportunity\n\nThis individual is accountable to identify and broaden material handling applications in accounts that are targeted for reusable packaging systems. Plan, direct and coordinate activities of packaging projects to ensure that objectives are accomplished within prescribed cost, quality, and timing parameters. A key focus will be on identifying and driving Customer savings opportunities. This individual will also be responsible to assist in selling efforts for new products and service opportunities through sales account managers. Key Duties and Responsibilities\n\n• Provides technical sales support to develop new opportunities for services and/or product revenue.\n• Provides unbiased solution set to ORBIS customers to optimize their overall supply chain.\n• Actively manages assigned program plans including areas of scope, time, cost, quality, communication, and risk.\n• Effective at developing and managing customer relationships.\n• Other duties as assigned.\n\nPerformance Measures and Outcomes\n\n• Identification of current and future Customer cost savings/avoidance opportunities.\n• Driving implementation of Customer cost savings/avoidance opportunities.\n• Identification of current and future ORBIS unplanned, incremental revenue opportunities at assigned Customer account(s).\n• Taking an active role in driving, realizing ORBIS unplanned, incremental revenue at assigned Customer account(s).\n• Proactive management of assigned projects with ongoing status & risk documentation regularly distributed to project stakeholders.\n\nWork Experience\n\nRequired:\n\n• 2-3 years of experience in project management, lean/six sigma and/or supply chain management.\nDesired:\n\n• 3-8 years of experience in project management, lean/six sigma and/or supply chain management.\n• Experience with reusable packaging applications.\n\nEducation\n\nLevel Required:\n\n• Bachelor's degree\nDesired Field:\n\n• Packaging, Industrial/Mechanical Engineering, Supply Chain Management, or equivalent work experience may be accepted in lieu of education.\n\nAdditional Knowledge, Skills, and Abilities\n\n• Customer Focus - Demonstrates the ability to understand the expectations of Customers and how our services meet those requirements.\n• Strong analytical and problem-solving skills.\n• Strong communication skills, both verbal and written.\n• Proficient in Microsoft Office, especially advanced Excel capability.\n• Ability to collaborate and cooperate with team members.\n• Ability to handle the stress of working with others.\n• Availability outside of normal business hours.\n• Ability to lead by example.\n\nTravel Requirements\n\n• Ability to travel up to 50%. Travel is required to support on site meeting activities, including overnight stays and extended work hours during meetings.\n• Valid driver’s license required/Motor Vehicle Report Required.\n\nPhysical Requirements\n\n• The characteristics listed below are representative of the physical and environmental demands required by an individual to successfully perform the essential duties of this position. Reasonable accommodations may be made to enable individuals with disabilities to perform the essential duties.\n• Motion Parameters: While performing the duties of this job, the employee is regularly required to use hands to finger, handle, or feel; reach with hands and arms; and talk or hear. The employee frequently is required to stand; walk; sit; and stoop, kneel, crouch, or crawl.\n• Work Environment: 75% office environment; 25% manufacturing environment.\n• Strength Guidelines: While performing the duties of this job, the employee is regularly required to lift, push, and pull 30 pounds.\n• Vision/Hearing Requirements: Close vision, distance vision, peripheral vision, depth perception, and the ability to adjust focus.\n• Other: May experience high temperatures while in manufacturing environment; extended periods of standing and/or sitting.\n\n#ORBIS\n\nTwo companies, one vision.\n\nMenasha Corporation consists of two companies that are leading the way to a sustainable future with packaging and supply chain solutions. Founded in 1849 and headquartered in Neenah, Wisconsin, we employ over 7,500 employees in 112 facilities in North America and Europe.\n\nOur companies are leading corrugated and plastic packaging manufacturers and supply chain solution providers. Our Menasha Packaging Company is the largest independent provider of packaging and supply chain service solutions in North America, designing, printing, and fulfilling graphic packaging, display and merchandising solutions for over 1,800 brands, both in-store and online.\n\nOur ORBIS business believes there is a better way to optimize today’s supply chains, with reusable packaging products and services. Reusable containers, pallets, dunnage, bulk systems and metal racks improve the flow product all along the supply chain to reduce costs, enhance profitability and add sustainability.\n\nOur products and services are used by global, name-brand companies in the food, beverage, health and beauty, over-the-counter pharmaceutical, industrial, automotive, and electronics industries.\n\nCome build an exciting, rewarding career with us, where you’ll have opportunities to grow.\n\nThe possibilities are endless. The power is yours!\n\nMenasha Corporation and its subsidiaries and affiliates are equal opportunity employers. All qualified applicants will be provided with equal employment opportunities without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, protected veteran status, disability status, or genetic information.",
       "salary": null,
@@ -496,7 +587,7 @@
       "location": "Jacksonville, Florida, United States of America, United States of America",
       "state": "FL",
       "remote": false,
-      "postedAt": "Posted 8 Days Ago",
+      "postedAt": "Posted 10 Days Ago",
       "applyUrl": "https://jj.wd5.myworkdayjobs.com/JJ/job/Jacksonville-Florida-United-States-of-America/Staff-Packaging-Engineer--Materials-Engineering---Jacksonville--FL_R-115171-1",
       "description": "At Johnson & Johnson, we believe health is everything. Our strength in healthcare innovation empowers us to build a world where complex diseases are prevented, treated, and cured, where treatments are smarter and less invasive, and solutions are personal. Through our expertise in Innovative Medicine and MedTech, we are uniquely positioned to innovate across the full spectrum of healthcare solutions today to deliver the breakthroughs of tomorrow, and profoundly impact health for humanity. Learn more at jnj.com .\n\nAs guided by Our Credo, Johnson & Johnson is responsible to our employees who work with us throughout the world. We provide an inclusive work environment where each person is considered as an individual. At Johnson & Johnson, we respect the diversity and dignity of our employees and recognize their merit.\n\nJob Function\n\nR&D Product Development\n\nJob Sub Function:\n\nBiomedical Engineering\n\nJob Category\n\nScientific/Technology\n\nAll Job Posting Locations\n\nJacksonville, Florida, United States of America\n\nJob Description\n\nAbout Vision\n\nFueled by innovation at the intersection of biology and technology, we’re developing the next generation of smarter, less invasive, more personalized treatments.\n\nAre you passionate about improving and expanding the possibilities of vision treatments? Ready to join a team that’s reimagining how vision is improved? Our Vision team solves the toughest health challenges. Help combine cutting-edge insights, science, technology, and people to encourage eye care professionals and patients to proactively protect, correct and enhance healthy sight for life. Our products and services address these needs – from the pediatric to aging eye – in a patient’s lifetime.\n\nYour unique talents will help patients on their journey to wellness. Learn more at https://www.jnj.com/medtech\n\nWe are searching for the best talent for a Staff Packaging Engineer, Materials Engineering to join our J&J Vision team. This position is based in Jacksonville, FL.\n\nPurpose\n\nThe Staff Packaging Engineer will be directly responsible for leading multiple primary package material and process related projects for manufacturing contact lenses. You will lead multi-functional teams and ensure that projects are completed on time and within budget. You will be an integral member of the Materials Engineering team and be fully accountable for Business Continuity, Cost Improvement, Supplier Enabled Innovation projects and technical leadership of Supplier Process Changes. You will partner closely with key business partners including Source, R&D, Supplier Quality, Engineering, Operations, Quality Assurance, and Regulatory Affairs to deliver on business goals and objectives. This role entails working in a medical device environment and applying Materials and Engineering knowledge to deliver innovative solutions to the business, both internally and at external supplier manufacturing sites through feasibility and scale-up. You will act as an advocate for continuous improvement of technology and processes, minimizing lifecycle costs, and adhering to environmental policies and procedures.\n\nKey Responsibilities\n\n• Accountable for developing and qualifying primary packaging materials and developing/updating the appropriate specifications.\n• Lead multiple material-based projects and cross-functional project teams.\n• Develop project plans and lead projects to established timelines and budgets.\n• Conduct risk assessments and lead detailed product / process design reviews.\n• Possess and maintain in depth understanding of contact lens manufacturing processes, polymer processing, packaging, and be the Materials specialist.\n• Build positive relationships with other business functions across the Franchise to ensure alignment and support for business Goals and Objectives.\n• Implement cost effective manufacturing solutions to drive end-to-end manufacturing efficiencies in partnership with Procurement and strategic suppliers.\n• Partner closely with R&D to characterize materials and support new product introductions.\n• Provide technical leadership for supplier process changes in partnership with Supplier Quality.\n• Support Regulatory Affairs with submissions to Regulatory bodies and associated enquiries.\n• Conduct feasibility studies to assess new technologies, materials, or process improvements.\n• Apply appropriate statistical and validation techniques based on overall risk.\n• Apply a focused approach in solving complex problems and in support of root cause analysis activities related to materials and associated processes.\n• Support the development of cases for new materials and process development projects\n• Ensure all activities follow GMP, ISO, and quality system requirements.\n• Ensure that all health, safety and environmental requirements are fulfilled.\n\nQualifications\n\nEducation & Experience:\n\n• Bachelor’s degree in a relevant engineering or science field (e.g. Chemical Engineering, Biomedical Engineering, Materials Science, Polymer Science, Packaging) with a minimum of 4-6 years related work experience OR a master's degree in a relevant engineering or science field with 3-4 year works experience OR a PhD with 2 years experience in a relevant engineering or science field.\n\nRequired Skills:\n\n• Ability to manage multiple projects/priorities simultaneously and be flexible to different work schedules as needed by the business.\n• Excellent organizational skills, attention to detail, and ability to work on own initiative.\n• Strong technical writing skills and ability to present work clearly and with the appropriate content for the given audience.\n• Good interpersonal, influencing, and communication skills with proven leadership abilities.\n• Strong analytical and problem-solving skills.\n• Able to travel domestically and internationally up to 25%.\n\nPreferred Skills:\n\n• Knowledge and experience with polymer processing techniques, including film extrusion and injection molding is strongly preferred.\n• Knowledge and experience with flexible packaging, lamination, web converting and handling is strongly preferred.\n• Experience with highly automated manufacturing processes and equipment is preferred.\n• Experience within regulated medical device, pharmaceutical, or consumer packaged goods industry is preferred.\n\nJohnson & Johnson is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, age, national origin, disability, protected veteran status or other characteristics protected by federal, state or local law. We actively seek qualified candidates who are protected veterans and individuals with disabilities as defined under VEVRAA and Section 503 of the Rehabilitation Act.\n\nJohnson & Johnson is committed to providing an interview process that is inclusive of our applicants’ needs. If you are an individual with a disability and would like to request an accommodation, please contact us via https://www.jnj.com/contact-us/careers or contact AskGS to be directed to your accommodation resource.\n\n#LI-JS3\n\n#LI-onsite\n\nRequired Skills:\n\nAnalytical Thinking, Communication, Engineering, Project Management, Technical Writing\n\nPreferred Skills:\n\nFilm Extruders, Flexible Packaging, Injection Moldings, Laminating, Polymer",
       "salary": null,
@@ -511,12 +602,12 @@
       "companySlug": "abbott",
       "title": "Program Manager, Packaging Product Stewardship - Nutrition - Columbus, OH",
       "department": null,
-      "location": "United States - Ohio - Columbus",
+      "location": "United States - Ohio - Columbus, United States of America",
       "state": null,
       "remote": false,
       "postedAt": "Posted 30+ Days Ago",
       "applyUrl": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---Ohio---Columbus/Program-Manager--Packaging-Product-Stewardship---Nutrition---Columbus--OH_31164411-2",
-      "description": "Program Manager, Packaging Product Stewardship - Nutrition - Columbus, OH",
+      "description": "Abbott is a global healthcare leader that helps people live more fully at all stages of life. Our portfolio of life-changing technologies spans the spectrum of healthcare, with leading businesses and products in diagnostics, medical devices, nutritionals and branded generic medicines. Our 122,000 colleagues serve people in more than 160 countries.\n\nJOB DESCRIPTION\n\nProgram Manager, Packaging Product Stewardship\n\nAbout Abbott\n\nWorking at Abbott\n\nOur nutrition business develops science-based nutrition products for people of all ages, from helping babies and children grow to keeping adult bodies strong and active. Millions of people around the world count on our leading brands – including Similac®, PediaSure®, Pedialyte®, Ensure®, and Glucerna® – to help them get the nutrients they need to live their healthiest lives.\n\nAt Abbott, you can do work that matters, grow, and learn, care for yourself and your family, be your true self, and live a full life. You’ll also have access to:\n\n• Career development with an international company where you can grow the career you dream of.\n• Employees can qualify for free medical coverage in our Health Investment Plan (HIP) PPO medical plan in the next calendar year.\n• An excellent retirement savings plan with a high employer contribution\n• Tuition reimbursement, the Freedom 2 Save student debt program, and FreeU education benefit - an affordable and convenient path to getting a bachelor’s degree.\n• A company recognized as a great place to work in dozens of countries worldwide and named one of the most admired companies in the world by Fortune.\n• A company that is recognized as one of the best big companies to work for as well as the best place to work for diversity, working mothers, female executives, and scientists.\n\nThe Opportunity\n\nOur Columbus, Ohio location currently has an opportunity for a Program Manager within the Global Analytical & Food Safety (GAFS) organization, a key function within Abbott Nutrition Research & Development (R&D).\n\nThe Program Manager will lead Abbott Nutrition's Packaging Restricted Substance Management (RSM) Program and support strategic product stewardship initiatives that help ensure the safety, quality, regulatory compliance, and sustainability of Abbott Nutrition packaging worldwide.\n\nThis role serves as a key technical and program leader responsible for monitoring emerging packaging chemical regulations, assessing potential risks associated with substances of concern, and developing strategies to mitigate business impacts. The individual will partner closely with Packaging Engineering, Packaging R&D, Regulatory Affairs, Quality, Procurement, Supply Chain, Legal, Government Affairs, and external suppliers while collaborating across Abbott businesses to evaluate materials, support compliance programs, and drive risk-based decision making.\n\nAs part of the GA&FS organization, the Program Manager will apply scientific knowledge, regulatory insight, and strong project leadership skills to address evolving global requirements related to chemicals in packaging, packaging materials, and medical device components while supporting innovation and business continuity across Abbott Nutrition.\n\nWHAT YOU’LL DO\n\n• Lead Abbott Nutrition's Packaging Restricted Substance Management (RSM) Program and associated compliance activities.\n• Monitor emerging chemical and product stewardship packaging requirements and evaluate potential impacts to Abbott Nutrition packaging and medical device components.\n• Conduct risk assessments and provide recommendations regarding restricted substances, substances of concern, and evolving regulatory packaging requirements.\n• Manage packaging restricted substance and material compliance data within internal systems and databases to support reporting, compliance, and business decision making.\n• Lead annual packaging supplier surveillance and compliance verification programs to ensure adherence to Abbott requirements and applicable regulatory obligations.\n• Evaluate new packaging materials, components, and supplier-submitted documentation for compliance with internal requirements and global regulatory requirements.\n• Support material assessments for packaging, medical device components, and other materials used within Abbott Nutrition packaging and operations.\n• Maintain compliance programs related to REACH, RoHS, Extended Producer Responsibility (EPR), Conflict Minerals, and other applicable global substance regulations.\n• Collect, review, and assess supplier declarations, compliance certifications, technical dossiers, and supporting documentation for packaging.\n• Provide technical support for internal stakeholders, customer inquiries, commercial opportunities, audits, and government affairs requests related to restricted substances and material compliance for packaging.\n• Collaborate with cross-functional teams to identify, assess, and mitigate compliance and business continuity risks associated with emerging packaging regulatory requirements.\n• Develop and communicate packaging regulatory intelligence, risk assessments, and compliance strategies to support informed business decisions.\n• Prepare management updates, compliance reports, presentations, and recommendations for leadership and key stakeholders.\n• Drive continuous improvement initiatives related to product stewardship, restricted substance management, and material compliance processes.\n\nEDUCATION AND EXPERIENCE YOU’LL BRING\n\nRequired Qualifications\n\n• Bachelor's degree in Product Stewardship, Regulatory Affairs, Materials Science, Packaging Engineering, Environmental Science, Chemistry, or a related scientific discipline.\n• Minimum 7 years of experience in product stewardship, regulatory affairs, material compliance, packaging compliance, environmental compliance, food safety, or a related technical field.\n• Experience interpreting complex regulatory requirements and translating them into actionable business recommendations.\n• Strong project management, leadership, communication, and stakeholder engagement skills.\n• Experience working collaboratively across multiple functions and organizational levels.\n• Ability to manage multiple priorities and drive projects to successful completion.\n\nPreferred Qualifications\n\n• Advanced degree in a scientific, engineering, regulatory, or related discipline.\n• Demonstrated knowledge of global chemical and product regulations, including REACH, RoHS, Conflict Minerals, Extended Producer Responsibility (EPR), and other substance restriction requirements.\n• Experience supporting food, nutrition, medical device, pharmaceutical, consumer product, or packaging industries.\n• Experience with food contact materials, packaging materials, and global food contact regulatory compliance requirements.\n• Knowledge of U.S. FDA food contact regulations, EU food contact legislation, and other international food contact material frameworks.\n• Experience evaluating packaging components, supplier compliance documentation, migration data, and material risk assessments.\n• Experience leading supplier compliance, material stewardship, or restricted substance management programs.\n• Familiarity with sustainability, circular economy, packaging stewardship, and chemicals management initiatives.\n• Experience with regulatory intelligence, emerging issue monitoring, and risk assessment methodologies.\n\nMISC:\n\n• This is an on-site role - not a remote role.\n• Sponsorship: we will not provide sponsorship of any kind for this role (including OPT).\n• Relocation assistance is not offered for this role.\n\nApply Now\n\nLearn more about our health and wellness benefits, which provide the security to help you and your family live full lives: www.abbottbenefits.com\n\nFollow your career aspirations to Abbott for diverse opportunities with a company that can help you build your future and live your best life. Abbott is an Equal Opportunity Employer, committed to employee diversity.\n\nConnect with us at www.abbott.com , on Facebook at www.facebook.com/Abbott and on Twitter @AbbottNews and @AbbottGlobal.\n\nThe base pay for this position is\n\n$99,300.00 – $198,700.00 In specific locations, the pay range may vary from the range posted.\n\nJOB FAMILY:\n\nQuality Assurance\n\nDIVISION:\n\nANRD Nutrition Research & Development\n\nLOCATION:\n\nUnited States > Columbus : RP04\n\nADDITIONAL LOCATIONS\n\nWORK SHIFT:\n\nStandard\n\nTRAVEL:\n\nYes, 5 % of the Time\n\nMEDICAL SURVEILLANCE:\n\nNo\n\nSIGNIFICANT WORK ACTIVITIES:\n\nContinuous sitting for prolonged periods (more than 2 consecutive hours in an 8 hour day), Keyboard use (greater or equal to 50% of the workday)\n\nAbbott is an Equal Opportunity Employer of Minorities/Women/Individuals with Disabilities/Protected Veterans.\n\nEEO is the Law link - English: http://webstorage.abbott.com/common/External/EEO_English.pdf\n\nEEO is the Law link - Espanol: http://webstorage.abbott.com/common/External/EEO_Spanish.pdf",
       "salary": null,
       "niche": "pharma",
       "source": "workday"
@@ -529,12 +620,12 @@
       "companySlug": "thermo-fisher",
       "title": "Manager, Packaging/Labeling (3rd Shift)",
       "department": null,
-      "location": "Allentown, Pennsylvania, USA, United States of America",
+      "location": "Allentown, Pennsylvania, USA",
       "state": "PA",
       "remote": false,
-      "postedAt": "Posted 2 Days Ago",
+      "postedAt": "Posted 4 Days Ago",
       "applyUrl": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Allentown-Pennsylvania-USA/Manager--Packaging-Labeling--3rd-Shift-_R-01367900",
-      "description": "Work Schedule\n\nThird Shift (Nights)\n\nEnvironmental Conditions\n\nAdherence to all Good Manufacturing Practices (GMP) Safety Standards, Cleanroom: no hair products, jewelry, makeup, nail polish, perfume, exposed piercings, facial hair etc... allowed, Cold Room/Freezers -22degreesF/-6degrees C, Some degree of PPE (Personal Protective Equipment) required (safety glasses, gowning, gloves, lab coat, ear plugs etc.)\n\nJob Description\n\nTitle: Manager, Packaging/Labeling (3rd Shift)\n\nAs part of the Thermo Fisher Scientific team, you’ll discover meaningful work that makes a positive impact on a global scale. Join our colleagues in bringing our Mission to life every single day to enable our customers to make the world healthier, cleaner and safer. We provide our global teams with the resources needed to achieve individual career goals while helping to take science a step beyond by developing solutions for some of the world’s toughest challenges, like protecting the environment, making sure our food is safe or helping find cures for cancer.\n\nLocation/Division Specific Information\n\nRole reports to Allentown, PA site and supports Clinical Trial Division. CTD partners with pharmaceutical and biotech customers around the world to ensure the right patients get the right therapies in the right doses at the right time – a concept that we internally embrace as “There is a Patient Waiting.” Our unique blend of services includes project management, packaging, distribution, transportation management and specialty logistics, ancillary supply management, clinical supply optimization, bio-repository storage and much more.\n\nOur more than 3000 employees in over 15 countries work hard every day knowing that what they do matters.\n\nDiscover Impactful Work:\n\nThe Manager, Packaging and Labeling is responsible for the daily oversight of clinical products processed through primary and secondary packaging operations. This role requires attention to details, the ability to interact with all levels of the organization, the desire to provide hands-on coaching and mentoring of staff, ability to communicate both verbally and written, and collaborate with cross-functional groups.\n\nA Day in the Life:\n\n• You will oversee workflow with an eye toward maximizing productivity, efficiency, and quality through ongoing review of data and metrics as well as use of PPI in a fast-paced environment.\n• Must maintain awareness of business results and financial results and ensure alignment with division goals.\n• Applies Good Manufacturing Principles in all areas of responsibility.\n• Demonstrates and promotes the company through 4 I’s - Intensity, Integrity, Innovation, and Involvement.Implements Standard Operating Procedures (SOPs) for manufacturing and packaging operations.\n• Responsible for ensuring training and adherence by all packaging associates for all cGMP and SOP guidelines as well as ensuring quality guidelines and timelines are met.\n• Responsible for adherence to health and safety policies and procedures.\n• Responsible for product quality standards and SQIPP (Safety, Quality, Identity, Potency, and Purity) of the product.\n• Analyzes and monitors production to detect safety, quality, and productivity problems and trends. Creates effective actions to resolve them.\n• Resolves and owns the labor and resources to meet production targets with consideration of client timelines, cost effectiveness, and workforce scheduling.\n• Resolves and implements improvements to the production process by participating and actively encouraging a culture of Continuous Improvement through Thermo Fisher’s Practical Process Improvement (PPI) business model.\n• Ensures effective cross-functional participation and collaboration with other relevant departments (e.g. Quality, Client Services, Facilities, etc.).\n• Acts as an effective Change Leader, supporting change and continuous improvement in the department.\n• Performs other duties as assigned to meet the needs of business.\n\nKeys to Success:\n\nEducation\n\n• Bachelor's degree is required.\n\nExperience\n\n• 3-5 years in a regulated environment (relevant cGXP industry such as Clinical Packaging, Commercial Pharmaceutical, Devices, etc.) required.\n• 3-5 years of people management and/or leadership experience, serving as a role model for diversity and inclusion.\nKnowledge, Skills, Abilities\n\n• Exceptional leadership ability and excellent communication skills\n• Thorough understanding of all packaging processes, SOPs, and cGMP requirements.\n• Knowledge of Quality systems and standards\n• Knowledge of Engineering principles and practices\n• Sound eye for business, with knowledge of financial principles and practices\n• Knowledge and experience in operations management\n• Knowledge of human resources practices\n• Knowledge of project management practices\n• Knowledge of lean manufacturing.\n• Ability to think critically and problem solve\n• Decision making skills\n• Communication and influence skills\n• Conflict Management\n• Cultivation of collaboration and partnership\n• Adaptability and ability to multi-task in an environment where priorities may change on a daily basis\n• Mastery of skills required to read, understand, and adhere to the SOPs and policies of a GMP environment.\n• Vision requirements for this position: close vision (clear vision at 20 inches or less), distance vision (clear vision at 20 feet or more), color vision, peripheral vision (ability to observe an area that can be seen up and down or to the left and right while eyes are fixed on a given point), depth perception (three dimensional vision) and the ability to adjust focus.\nEnvironment\n\nPersonal Protective Equipment Certification (PPE) including but not limited to filtering face masks, PAPR, N-95 masks, half face masks and safety glasses is required to perform this position\n\nMust be able to work in temperature-controlled, cold and frozen, environments\n\nJoin us and contribute to our singular mission—enabling our customers to make the world healthier, cleaner and safer.\n\nBenefits\n\nWe offer competitive remuneration, annual incentive plan bonus scheme, healthcare, and a range of employee benefits! Thermo Fisher Scientific offers employment with an innovative, forward-thinking organization, and outstanding career and development prospects. We offer an exciting company culture that stands for integrity, intensity, involvement, and innovation.",
+      "description": "Manager, Packaging/Labeling (3rd Shift)",
       "salary": null,
       "niche": "pharma",
       "source": "workday"
@@ -550,7 +641,7 @@
       "location": "Allentown, Pennsylvania, USA, United States of America",
       "state": "PA",
       "remote": false,
-      "postedAt": "Posted 5 Days Ago",
+      "postedAt": "Posted 7 Days Ago",
       "applyUrl": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Allentown-Pennsylvania-USA/Manager--Packaging-Labeling--2nd-Shift-_R-01367901",
       "description": "Work Schedule\n\nSecond Shift (Afternoons)\n\nEnvironmental Conditions\n\nAdherence to all Good Manufacturing Practices (GMP) Safety Standards, Cleanroom: no hair products, jewelry, makeup, nail polish, perfume, exposed piercings, facial hair etc... allowed, Cold Room/Freezers -22degreesF/-6degrees C, Some degree of PPE (Personal Protective Equipment) required (safety glasses, gowning, gloves, lab coat, ear plugs etc.)\n\nJob Description\n\nTitle: Manager, Packaging/Labeling (2nd Shift)\n\nAs part of the Thermo Fisher Scientific team, you’ll discover meaningful work that makes a positive impact on a global scale. Join our colleagues in bringing our Mission to life every single day to enable our customers to make the world healthier, cleaner and safer. We provide our global teams with the resources needed to achieve individual career goals while helping to take science a step beyond by developing solutions for some of the world’s toughest challenges, like protecting the environment, making sure our food is safe or helping find cures for cancer.\n\nLocation/Division Specific Information\n\nRole reports to Allentown, PA site and supports Clinical Trial Division. CTD partners with pharmaceutical and biotech customers around the world to ensure the right patients get the right therapies in the right doses at the right time – a concept that we internally embrace as “There is a Patient Waiting.” Our unique blend of services includes project management, packaging, distribution, transportation management and specialty logistics, ancillary supply management, clinical supply optimization, bio-repository storage and much more.\n\nOur more than 3000 employees in over 15 countries work hard every day knowing that what they do matters.\n\nDiscover Impactful Work:\n\nThe Manager, Packaging and Labeling is responsible for the daily oversight of clinical products processed through primary and secondary packaging operations. This role requires attention to details, the ability to interact with all levels of the organization, the desire to provide hands-on coaching and mentoring of staff, ability to communicate both verbally and written, and collaborate with cross-functional groups.\n\nA Day in the Life:\n\n• You will oversee workflow with an eye toward maximizing productivity, efficiency, and quality through ongoing review of data and metrics as well as use of PPI in a fast-paced environment.\n• Must maintain awareness of business results and financial results and ensure alignment with division goals.\n• Applies Good Manufacturing Principles in all areas of responsibility.\n• Demonstrates and promotes the company through 4 I’s - Intensity, Integrity, Innovation, and Involvement.Implements Standard Operating Procedures (SOPs) for manufacturing and packaging operations.\n• Responsible for ensuring training and adherence by all packaging associates for all cGMP and SOP guidelines as well as ensuring quality guidelines and timelines are met.\n• Responsible for adherence to health and safety policies and procedures.\n• Responsible for product quality standards and SQIPP (Safety, Quality, Identity, Potency, and Purity) of the product.\n• Analyzes and monitors production to detect safety, quality, and productivity problems and trends. Creates effective actions to resolve them.\n• Resolves and owns the labor and resources to meet production targets with consideration of client timelines, cost effectiveness, and workforce scheduling.\n• Resolves and implements improvements to the production process by participating and actively encouraging a culture of Continuous Improvement through Thermo Fisher’s Practical Process Improvement (PPI) business model.\n• Ensures effective cross-functional participation and collaboration with other relevant departments (e.g. Quality, Client Services, Facilities, etc.).\n• Acts as an effective Change Leader, supporting change and continuous improvement in the department.\n• Performs other duties as assigned to meet the needs of business.\n\nKeys to Success:\n\nEducation\n\n• Bachelor's degree is required.\n\nExperience\n\n• 3-5 years in a regulated environment (relevant cGXP industry such as Clinical Packaging, Commercial Pharmaceutical, Devices, etc.) required.\n• 3-5 years of people management and/or leadership experience, serving as a role model for diversity and inclusion.\n\nKnowledge, Skills, Abilities\n\n• Exceptional leadership ability and excellent communication skills\n• Thorough understanding of all packaging processes, SOPs, and cGMP requirements.\n• Knowledge of Quality systems and standards\n• Knowledge of Engineering principles and practices\n• Sound eye for business, with knowledge of financial principles and practices\n• Knowledge and experience in operations management\n• Knowledge of human resources practices\n• Knowledge of project management practices\n• Knowledge of lean manufacturing.\n• Ability to think critically and problem solve\n• Decision making skills\n• Communication and influence skills\n• Conflict Management\n• Cultivation of collaboration and partnership\n• Adaptability and ability to multi-task in an environment where priorities may change on a daily basis\n• Mastery of skills required to read, understand, and adhere to the SOPs and policies of a GMP environment.\n• Vision requirements for this position: close vision (clear vision at 20 inches or less), distance vision (clear vision at 20 feet or more), color vision, peripheral vision (ability to observe an area that can be seen up and down or to the left and right while eyes are fixed on a given point), depth perception (three dimensional vision) and the ability to adjust focus.\nEnvironment\n\nPersonal Protective Equipment Certification (PPE) including but not limited to filtering face masks, PAPR, N-95 masks, half face masks and safety glasses is required to perform this position\n\nMust be able to work in temperature-controlled, cold and frozen, environments\n\nJoin us and contribute to our singular mission—enabling our customers to make the world healthier, cleaner and safer.\n\nBenefits\n\nWe offer competitive remuneration, annual incentive plan bonus scheme, healthcare, and a range of employee benefits! Thermo Fisher Scientific offers employment with an innovative, forward-thinking organization, and outstanding career and development prospects. We offer an exciting company culture that stands for integrity, intensity, involvement, and innovation.",
       "salary": null,
@@ -583,12 +674,12 @@
       "companySlug": "thermo-fisher",
       "title": "Packaging Project Manager",
       "department": null,
-      "location": "Allentown, Pennsylvania, USA, United States of America",
+      "location": "Allentown, Pennsylvania, USA",
       "state": "PA",
       "remote": false,
-      "postedAt": "Posted 26 Days Ago",
+      "postedAt": "Posted 28 Days Ago",
       "applyUrl": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Allentown-Pennsylvania-USA/Packaging-Project-Manager_R-01374950",
-      "description": "Work Schedule\n\nStandard (Mon-Fri)\n\nEnvironmental Conditions\n\nOffice\n\nJob Description\n\nAs part of the Thermo Fisher Scientific team, you’ll discover meaningful work that makes a positive impact on a global scale. Join our colleagues in bringing our Mission to life every single day to enable our customers to make the world healthier, cleaner and safer. We provide our global teams with the resources needed to achieve individual career goals while helping to take science a step beyond by developing solutions for some of the world’s toughest challenges, like protecting the environment, making sure our food is safe or helping find cures for cancer.\n\nDESCRIPTION:\nJoin Thermo Fisher Scientific as a Client Services Project Manager III and make a meaningful impact on global healthcare. You'll independently manage a portfolio of moderate to strategic client projects, leading end-to-end delivery of technical and service aspects while developing effective solutions for optimal outcomes. As part of our collaborative team, you'll serve as the key liaison between customers and internal stakeholders, ensuring consistent project execution from initial discussions through completion. This role offers the opportunity to shape client strategy, improve processes, and support team members while contributing to our mission of enabling customers to make the world healthier, cleaner and safer.\n\nREQUIREMENTS\n\n• Advanced Degree plus 3 years of experience, or Bachelor's Degree plus 5 years of experience in project management or client-facing roles\n• Preferred Fields of Study: Life Sciences, Engineering, or health-related field\n• Project Management Professional (PMP) certification or equivalent preferred\n• Expertise in clinical trials, pharmaceutical, or biotech industry preferred\n• Strong proficiency in project management methodologies, tools and best practices\n• Advanced skills in budget management, forecasting, and financial tracking\n• Demonstrated ability to manage complex, multi-stakeholder projects independently\n• Excellent communication and presentation skills, with ability to work effectively at all levels\n• Strong problem-solving abilities and record of implementing effective solutions\n• Proficiency in relevant systems (Salesforce, ERP, MS Office Suite, project management tools)\n• Experience with GMP/GxP regulations and quality management systems\n• Proven ability to build and maintain strategic client relationships\n• Exceptional organizational and time management capabilities\n• Ability to support and guide team members and provide project leadership\n• May require up to 25% travel\n• Foreign language skills beneficial\n• Ability to work effectively in a collaborative matrix organization",
+      "description": "Packaging Project Manager",
       "salary": null,
       "niche": "pharma",
       "source": "workday"
@@ -658,112 +749,42 @@
       "location": "Santa Ana, California, United States of America, United States of America",
       "state": "CA",
       "remote": false,
-      "postedAt": "Posted 4 Days Ago",
+      "postedAt": "Posted 6 Days Ago",
       "applyUrl": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Santa-Ana-California-United-States-of-America/Senior-Packaging-Engineer_R82747-1",
       "description": "We anticipate the application window for this opening will close on - 4 Jan 2027\n\nCareers that change lives start here. Medtronic is a global leader in healthcare technology with a Mission to alleviate pain, restore health, and extend life. Our 95,000 employees work across more than 150 countries to put patients first — developing innovative medical technologies that improve the lives of 72+ million patients each year. Your unique talents will help shape the future of healthcare while building a career grounded in purpose, growth, and impact.\n\nA Day in the Life\n\nThe Senior Packaging Engineer role supports the design, development, validation, and lifecycle management of packaging systems for sterile medical devices, including Class II and Class III implantable products, drug-device combination products, components, accessories, and labeling.\n\nThis position is based in Santa Ana, California and is onsite. Limited travel (less than 10%) may be required for this role.\n\nThe Senior Packaging Engineer will lead packaging development and improvement activities for new and existing medical devices, with responsibility for packaging design, testing, validation, process development, and shelf-life activities. This role will collaborate across functions and sites to develop robust sterile barrier packaging solutions that meet product performance, manufacturing, quality, and regulatory requirements.\n\nPrimary Responsibilities\n\n• Lead the development, implementation, and qualification of packaging systems for new and existing sterile medical devices.\n• Develop packaging designs and processes that meet applicable U.S. Food and Drug Administration (FDA), International Organization for Standardization (ISO), ASTM International, and International Safe Transit Association (ISTA) requirements and standards.\n• Lead packaging improvement and standardization initiatives focused on performance, manufacturability, and cost effectiveness.\n• Develop and execute packaging test protocols, validation plans, technical documentation, and reports supporting package design qualification and release.\n• Develop accelerated and real-time aging plans to establish and support product shelf life.\n• Develop and support packaging assembly processes for manufacturing, including sterile barrier sealing equipment and processes.\n• Collaborate with cross-functional and cross-site teams on new product development, packaging technology, and process improvement initiatives.\n• Evaluate packaging materials and suppliers and coordinate material testing and qualification activities.\n\nRequired Qualifications\n\n• Bachelor's degree in Packaging Engineering, Mechanical Engineering, or Industrial Engineering with 4+ years of packaging engineering experience OR Master's degree in Packaging Engineering, Mechanical Engineering, or Industrial Engineering with 2+ years of packaging engineering experience.\n• Medical device or pharmaceutical packaging experience.\n• Experience with ISO, ASTM International, and ISTA packaging standards.\n• Experience with FDA quality system requirements applicable to medical device design and manufacturing.\n\nPreferred Qualifications\n\n• Certified Packaging Professional (CPP) certification.\n• Experience with threaded containers and sterile barrier sealing equipment and processes.\n• Experience with ethylene oxide (EtO), steam, liquid chemical, or radiation sterilization methods.\n• Experience with Design for Lean Six Sigma (DFLSS), Design for Manufacturability (DFM), Design of Experiments (DOE), design verification, or process validation.\n• Experience with Minitab, Microsoft Project, SOLIDWORKS, Agile, or SAP software.\nFor Baccalaureate degrees earned outside of the United States, a degree that satisfies the requirements of 8 C.F.R. § 214.2(h)(4)(iii)(A) is required.\n\nPhysical Job Requirements\n\nThe above statements are intended to describe the general nature and level of work being performed by employees assigned to this position, but they are not an exhaustive list of all the required responsibilities and skills of this position.\n\nThe physical demands described within the Responsibilities section of this job description are representative of those that must be met by an employee to successfully perform the essential functions of this job. Reasonable accommodations may be made to enable individuals with disabilities to perform the essential functions. For Office Roles: While performing the duties of this job, the employee is regularly required to be independently mobile. The employee is also required to interact with a computer, and communicate with peers and co-workers. Contact your manager or local HR to understand the Work Conditions and Physical requirements that may be specific to each role.\n\nU.S. Work Authorization & Sponsorship\n\nAt Medtronic, we are committed to fostering an environment where employees can thrive and make a meaningful impact. In alignment with our enterprise-wide workforce planning approach, U.S. work authorization sponsorship (H-1B, TN, J, etc.) is offered exclusively for Principal-level roles and above, where specialized expertise aligns with long-term business needs. Roles below the Principal level require candidates to possess unrestricted U.S. work authorization at the time of hire and for the duration of employment.\n\n‌\n\nRecruitment Fraud Alert\n\nWe are aware of phishing scams targeting job seekers. Please keep the following in mind:\n\nApply only through official Medtronic channels. All legitimate Medtronic recruiting communications come from approved Medtronic platforms and official @medtronic.com email addresses.\n\nMedtronic will never ask for payment or sensitive personal information (such as bank account or Social Security details) during early stages of the hiring process. Any such requests are not legitimate.\n\nIf you receive a suspicious message claiming to be from Medtronic, do not respond, click links, or open attachments.\n\nIf you have any questions, concerns regarding the authenticity of a communication alleged to have been made by or on behalf of Medtronic, please contact us immediately at AskHR@medtronic.com .\n\n‌\n\nBenefits & Compensation\n\nMedtronic offers a competitive Salary and flexible Benefits Package\nA commitment to our employees lives at the core of our values. We recognize their contributions. They share in the success they help to create. We offer a wide range of benefits, resources, and competitive compensation plans designed to support you at every career and life stage.\n\nSalary range\n\ns for U.S (excl. PR) locations (USD):$98,400.00 - $147,600.00\n\n‌\n\nThis position is eligible for a short-term incentive called the Medtronic Incentive Plan (MIP).\n\nThe base salary range is applicable across the United States, excluding Puerto Rico and specific locations in California. The offered rate complies with federal and local regulations and may vary based on factors such as experience, certification/education, market conditions, and location.\n\nCompensation and benefits\n\ninformation pertains solely to candidates hired within the United States (local market compensation and benefits will apply for others).\n\nThe following benefits and additional compensation are available to those regular employees who work 20+ hours per week: Health, Dental and vision insurance , Health Savings Account , Healthcare Flexible Spending Account , Life insurance, Long-term disability leave , Dependent daycare spending account , Tuition assistance/reimbursement , and Simple Steps (global well-being program).\n\nThe following benefits and additional compensation are available to all regular employees: Incentive plans, 401(k) plan plus employer contribution and match , Short-term disability , Paid time off , Paid holidays , Employee Stock Purchase Plan , Employee Assistance Program , Non-qualified Retirement Plan Supplement (subject to IRS earning minimums) , and Capital Accumulation Plan (available to Vice Presidents and above, or subject to IRS earning minimums).\n\nRegular employees are those who are not temporary, such as interns. Temporary employees are eligible for paid sick time, as required under applicable state law, and the Employee Stock Purchase Plan. Please note some of the above benefits may not apply to workers in Puerto Rico.\n\nFurther details are available at the link below:\n\nMedtronic benefits and compensation plans\n\nIt is the policy of Medtronic to provide equal employment opportunity (EEO) to all persons regardless of age, color, national origin, citizenship status, physical or mental disability, race, religion, creed, gender, sex, sexual orientation, gender identity and/or expression, genetic information, marital status, status with regard to public assistance, veteran status, or any other characteristic protected by federal, state or local law. In addition, Medtronic will provide reasonable accommodations for qualified individuals with disabilities.\n\nIf you are applying to perform work for Medtronic, Inc. (“Medtronic”) in any position which will involve performing at least two (2) hours of work on average each week within the unincorporated areas of Los Angeles County, you can find here a list of all material job duties of the specific job position which Medtronic reasonably believes that criminal history may have a direct, adverse and negative relationship potentially resulting in the withdrawal of a conditional offer of employment. Medtronic will consider for employment qualified job applicants with arrest or conviction records in accordance with the Los Angeles County Fair Chance Ordinance for Employers and the California Fair Chance Act.",
       "salary": null,
       "niche": "pharma",
       "source": "workday"
-    },
-    {
-      "id": "colgate-b557c88542f276b6",
-      "sourceId": "https://jobs.colgate.com/job/Piscataway-Sr_-Manager%2C-North-America-Packaging-NJ/1433178000/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-      "hash": "b557c88542f276b6",
-      "company": "Colgate-Palmolive",
-      "companySlug": "colgate",
-      "title": "Sr. Manager, North America Packaging",
-      "department": null,
-      "location": "Piscataway, NJ, US",
-      "state": "NJ",
-      "remote": true,
-      "postedAt": "Sat, 19 Dec 2026 8:00:00 GMT",
-      "applyUrl": "https://jobs.colgate.com/job/Piscataway-Sr_-Manager%2C-North-America-Packaging-NJ/1433178000/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-      "description": "No Relocation Assistance Offered\nJob Number #174487 - Piscataway, New Jersey, United States\n\nWho We Are\n\nColgate-Palmolive Company is a global consumer products company operating in over 200 countries specializing in Oral Care, Personal Care, Home Care, Skin Care, and Pet Nutrition. Our products are trusted in more households than any other brand in the world, making us a household name!\n\nJoin Colgate-Palmolive, a caring, innovative growth company reimagining a healthier future for people, their pets, and our planet. Guided by our core values—Caring, Inclusive, and Courageous—we foster a culture that inspires our people to achieve common goals. Together, let's build a brighter, healthier future for all.\n\nCore Responsibilities\n\n• Lead North America Oral Care Packaging organization, including a team of both central and plant based Packaging Engineers as well as Design/Artwork Execution Managers. Providing both technical as well as organizational oversight\n\n• Supervise the development of packaging materials, which includes approving packaging designs, packaging specifications, master test plans, bills of materials, etc.\n\n• Engage with various NA Division Management teams. This includes Supply Chain and Commercial functions to align on and deliver expectations for packaging projects and KPIs\n\n• Assess and organize the team’s roles, assignments, project work, and capabilities to maximize efficiency to deliver the North America Oral Care commercial project grids\n\n• Accountable for ensuring that the NA OC Packaging team adheres to all global Oral Care standards\n\nRequired Qualifications\n\n• Bachelor's Degree in Packaging, Engineering, or Related Field\n\n• 10+ years experience in Packaging development and delivering projects to the market\n\n• Understanding of Packaging Development Processes and Systems\n\n• Ability to inspire, influence, and motivate cross-functional partners and stakeholders (internal and external) to develop and implement programs, enrolling teams in a clear vision\n\n• Strong business and strategic acumen, with the ability to manage ambiguity and balance the needs of multiple stakeholders across various functions and geographies.\n\n• Strong presentation skills, speaking ability and interpersonal skills\n\n• Data Savvy: Ability to use data, analytics and AI to support perspectives\n\nPreferred Qualifications\n\n• Experience in FMCG industry\n\n• Minimum of 3 years of team management experience\n\nCompensation and Benefits\n\nSalary Range\n\n$124,000.00 - $174,000.00 USD\n\nPay is determined based on experience, qualifications, and location. Salaried employees may also be eligible for discretionary bonuses, profit-sharing, and long-term incentives for Executive-level roles.\n\nBenefits\n\nSalaried employees enjoy a comprehensive benefits package, including medical, dental, vision, basic life insurance, paid parental leave, disability coverage, and participation in the 401(k) retirement plan with company matching contributions subject to eligibility requirements. Additional benefits include a minimum of 15 vacation/PTO days (hourly employees receive a minimum of 120 hours) and 13 paid holidays (vacation days are prorated based on the employee's hire date within the calendar year). Paid sick leave is adjusted based on role and location in accordance with local laws. Detailed information regarding paid sick leave entitlements will be provided to employees upon hiring and may be subject to adjustments based on changes in legislation or company policies.\n\nOur Commitment to Inclusion\nOur journey begins with our people—developing strong talent with diverse backgrounds and perspectives to best serve our consumers around the world and fostering an inclusive environment where everyone feels a true sense of belonging. We are dedicated to ensuring that each individual can be their authentic self, is treated with respect, and is empowered by leadership to contribute meaningfully to our business.\n\nEqual Opportunity Employer\n\nColgate is an equal opportunity employer and all qualified applicants will receive consideration for employment without regard to race, color, religion, gender, gender identity, sexual orientation, national origin, ethnicity, age, disability, marital status, veteran status (United States positions), or any other characteristic protected by law.\n\nReasonable accommodation during the application process is available for persons with disabilities. Please complete this request form should you require accommodation.\n\nFor additional Colgate terms and conditions, please click here .\n\n#LI-Hybrid",
-      "salary": null,
-      "niche": "cpg",
-      "source": "successfactors"
-    },
-    {
-      "id": "colgate-1bb94a238f528f72",
-      "sourceId": "https://jobs.colgate.com/job/Piscataway-Packaging-Validation-Engineer-NJ/1429573600/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-      "hash": "1bb94a238f528f72",
-      "company": "Colgate-Palmolive",
-      "companySlug": "colgate",
-      "title": "Packaging Validation Engineer",
-      "department": null,
-      "location": "Piscataway, NJ, US",
-      "state": "NJ",
-      "remote": true,
-      "postedAt": null,
-      "applyUrl": "https://jobs.colgate.com/job/Piscataway-Packaging-Validation-Engineer-NJ/1429573600/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-      "description": "No Relocation Assistance Offered\nJob Number #175922 - Piscataway, New Jersey, United States\n\nWho We Are\n\nColgate-Palmolive Company is a global consumer products company operating in over 200 countries specializing in Oral Care, Personal Care, Home Care, Skin Care, and Pet Nutrition. Our products are trusted in more households than any other brand in the world, making us a household name!\n\nJoin Colgate-Palmolive, a caring, innovative growth company reimagining a healthier future for people, their pets, and our planet. Guided by our core values—Caring, Inclusive, and Courageous—we foster a culture that inspires our people to achieve common goals. Together, let's build a brighter, healthier future for all.\n\nRole Summary:\n\nAs the Packaging Validation Engineer within our Global Packaging team, you will drive the global strategy, creation, and deployment of predictive packaging test methods and quality standards across Colgate's product portfolio. In this high-impact position, you will directly manage the Piscataway Packaging Lab while providing guidance to our worldwide network of package testing facilities. You will lead key packaging initiatives, ensuring our packaging validation frameworks directly support global product innovation, quality, and regulatory compliance.\n\nResponsibilities\n\n• Global Standards & Test Methods: Drive the global strategy, creation, and continuous evolution of test plans and methods to establish centralized rigor, efficiency, and predictive quality across all categories.\n\n• Laboratory Operations & Network Leadership: Direct daily operations, capital expenditure budgets, data integrity compliance, and long-term strategic roadmaps for the Piscataway Packaging Lab, while providing technical governance to Colgate's global package testing network.\n\n• Quality & Product Safety: Partner closely with Quality and Safety teams to manage Packaging Materials of Concern, Tech Transfer Program, and environmental compliance for chemical/packaging waste.\n\n• Validation & Equipment Management: Oversee installation, operation, and performance qualifications (IQ/OQ/PQ) for new laboratory equipment, while complying with digital laboratory management systems and change controls.\n\n• Capability Building & Audits: Lead internal laboratory audits, verification procedures, and global training programs to ensure standard operating procedure compliance and seamless technology transfer across international teams.\n\nRequired Qualifications:\n\n• Bachelor’s degree in Packaging, Industrial Design, Engineering, or a related technical field.\n\n• 6+ years of experience in Packaging Engineering or related experience.\n\n• Hands-on experience in packaging development, validation protocols, and laboratory test method execution.\n\n• Demonstrated experience with laboratory equipment qualification (IQ/OQ/PQ), data integrity compliance, and standard operating procedures in a regulated environment.\n\nPreferred Qualifications\n\n• 5+ years of packaging engineering experience within a CPG, cosmetics, or pharmaceutical environment.\n\n• Technical expertise across diverse materials and technologies, including films, laminates, rigid containers, dispensing systems, printing, cartons, and corrugate systems.\n\n• Demonstrated functional competencies in cross-functional collaboration, lab management, project management, capital budgeting, and continuous improvement.\n\nCompensation and Benefits\n\nSalary Range\n\n$109,600.00 - $155,000.00 USD\n\nPay is determined based on experience, qualifications, and location. Salaried employees may also be eligible for discretionary bonuses, profit-sharing, and long-term incentives for Executive-level roles.\n\nBenefits\n\nSalaried employees enjoy a comprehensive benefits package, including medical, dental, vision, basic life insurance, paid parental leave, disability coverage, and participation in the 401(k) retirement plan with company matching contributions subject to eligibility requirements. Additional benefits include a minimum of 15 vacation/PTO days (hourly employees receive a minimum of 120 hours) and 13 paid holidays (vacation days are prorated based on the employee's hire date within the calendar year). Paid sick leave is adjusted based on role and location in accordance with local laws. Detailed information regarding paid sick leave entitlements will be provided to employees upon hiring and may be subject to adjustments based on changes in legislation or company policies.\n\nOur Commitment to Inclusion\nOur journey begins with our people—developing strong talent with diverse backgrounds and perspectives to best serve our consumers around the world and fostering an inclusive environment where everyone feels a true sense of belonging. We are dedicated to ensuring that each individual can be their authentic self, is treated with respect, and is empowered by leadership to contribute meaningfully to our business.\n\nEqual Opportunity Employer\n\nColgate is an equal opportunity employer and all qualified applicants will receive consideration for employment without regard to race, color, religion, gender, gender identity, sexual orientation, national origin, ethnicity, age, disability, marital status, veteran status (United States positions), or any other characteristic protected by law.\n\nReasonable accommodation during the application process is available for persons with disabilities. Please complete this request form should you require accommodation.\n\nFor additional Colgate terms and conditions, please click here .\n\n#LI-Hybrid",
-      "salary": null,
-      "niche": "pharma",
-      "source": "successfactors"
-    },
-    {
-      "id": "colgate-24f0a25b576f208b",
-      "sourceId": "https://jobs.colgate.com/job/Piscataway-Sr-Packaging-Engineer-NJ/1460087600/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-      "hash": "24f0a25b576f208b",
-      "company": "Colgate-Palmolive",
-      "companySlug": "colgate",
-      "title": "Sr Packaging Engineer",
-      "department": null,
-      "location": "Piscataway, NJ, US",
-      "state": "NJ",
-      "remote": true,
-      "postedAt": null,
-      "applyUrl": "https://jobs.colgate.com/job/Piscataway-Sr-Packaging-Engineer-NJ/1460087600/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-      "description": "No Relocation Assistance Offered\nJob Number #178002 - Piscataway, New Jersey, United States\n\nWho We Are\n\nColgate-Palmolive Company is a global consumer products company operating in over 200 countries specializing in Oral Care, Personal Care, Home Care, Skin Care, and Pet Nutrition. Our products are trusted in more households than any other brand in the world, making us a household name!\n\nJoin Colgate-Palmolive, a caring, innovative growth company reimagining a healthier future for people, their pets, and our planet. Guided by our core values—Caring, Inclusive, and Courageous—we foster a culture that inspires our people to achieve common goals. Together, let's build a brighter, healthier future for all.\n\nStep into the heart of innovation with our Divisional Packaging Organization, where your role as a Packaging Engineer will be pivotal in shaping the future of packaging for North America's Home Care, Oral Care, and Personal Care Categories. Your mission is to drive the engineering and execution of innovative packaging solutions that captivate consumers and elevate our brand's prominence. With a focus on collaboration, you will work alongside Global and Division Marketing, R&D, Supply Chain, and Manufacturing to enhance operational efficiency and achieve cost savings. In this role, you will be the catalyst for change, blending creativity with technical expertise to deliver packaging solutions that meet, and ideally exceed customer and consumer expectations. Strategic thinking, project management skills, and ability to drive collaboration with cross-functional teams will be instrumental in moving our brands forward. Join us and be part of a team that is helping to redefine the future of packaging.\n\nKey Responsibilities:\n\n• Champion our core strategies of driving growth by crafting and executing consumer-centric packaging innovations, Leading sustainability, and Funding the Growth initiatives through regional project leadership and standardization initiatives . Navigate cross-functional landscapes, forging robust partnerships with Marketing, Network Operations, Manufacturing, and Supply Chain teams, as well as external packaging vendors, to deliver exceptional results.\n\n• Orchestrate the development of packaging materials for new product launches, ensuring they align with brand identity, consumer acceptance, manufacturing capabilities, quality standards, and cost objectives from inception to commercialization\n\n• Independently and proactively manage multiple packaging development projects to ensure fastest possible project timing. Feel sole accountability to deliver against initiatives.\n\n• Lead the charge in conceptualizing, initiating, and rolling out new and enhanced packaging solutions, encompassing design innovation, prototype creation, engineering specifications, mold qualification, rigorous testing, and seamless technology transfer.\n\n• Establish and refine packaging test protocols to underpin effective design, qualification, validation, and implementation of packaging technologies.\n\n• Ensure flawless Technology Transfer, guaranteeing new packaging systems perform to design specifications and achieve operational goals.\n\n• Revise packaging designs and components to maintain alignment with evolving brand and consumer requirements, manufacturing capabilities, quality benchmarks, and cost considerations.\n\n• Decode and enhance packaging test procedures and standards, delivering insightful analysis and actionable recommendations to Divisional stakeholders.\n\n• Articulate technical findings and business impacts to a diverse audience, ranging from functional leaders to non-technical personnel.\n\n• Develop comprehensive cost and savings projections, tooling/package qualification plans, technology transfer documentation, and finalize package component specifications, Bills of Materials, and manufacturing specifications.\n\n• Coordinate and oversee line trials to validate package performance, attending component and manufacturing startups to ensure proper execution of design and functionality.\n\n• Excel in project management, encompassing project planning, capital expenditure forecasting, and technology transfer, ensuring projects are delivered on schedule and within budget while managing information flow and communicating packaging related timelines, costs, and potential risks.\n\n• Understand and interpret package testing procedures and results to support the effective design, qualification, validation, and implementation of new package systems.\n\n• Analyze packaging related risks and build mitigation plans to ensure the expected level of quality is achieved.\n\n• Collaborate with plant engineering to align packaging equipment and material system specifications with design and functionality requirements.\n\n• Work collaboratively with Marketing, Global Design & Packaging, Supply Chain, and external suppliers to identify packaging technologies that fulfill key attributes such as cost-effectiveness, consumer usability, manufacturability, and material compatibility.\n\n• Identify and pursue cost-saving opportunities within your purview, driving implementation through cross-functional collaboration with commercial and operational team members.\n\nBasic Qualifications\n\n• BS/BA degree in Package Engineering/Technology/Science or related engineering field (e.g. Industrial Engineering, Industrial Design or Chemical engineer)\n\n• At least 7 years of experience, preferably in the consumer products industry\n\n• Minimum 6 years of experience in package development/engineering.\n\nPreferred Qualifications\n\n• Material science knowledge of plastics, labels, printing and decoration techniques\n\n• Knowledge of laminated and extruded tubes, PET bottles manufacturing processes and troubleshooting.\n\n• Knowledge of bottle filling line processes/specifications and troubleshooting\n\n• Knowledge of injection molding (eg: PET preforms, flip top caps), packaging operations, processes, and equipment , paperboard packaging and corrugate\n\n• Project Management skills with experience leading cross functional teams\n\n• Demonstrated written and verbal communication skills and strong interpersonal skills to work with diverse cultures and global partners\n\n• Experience with statistical and predictive engineering tools (eg.: Design of Experiments (DOE), Failure Mode Effect Analysis (FMEA), Finite Element Analysis (FEA))\n\n• Experience initiating and leading continuous improvement teams and plans\n\n• Demonstrate strong documentation skills (eg: Test reports, specifications, etc.) and using SAP or other ERP software and/or plant-related computer systems and experience with CAPE/TOPS, MS Project, AutoCAD\n\nCompensation and Benefits\n\nSalary Range\n\n$109,600.00 - $150,000.00 USD\n\nPay is determined based on experience, qualifications, and location. Salaried employees may also be eligible for discretionary bonuses, profit-sharing, and long-term incentives for Executive-level roles.\n\nBenefits\n\nSalaried employees enjoy a comprehensive benefits package, including medical, dental, vision, basic life insurance, paid parental leave, disability coverage, and participation in the 401(k) retirement plan with company matching contributions subject to eligibility requirements. Additional benefits include a minimum of 15 vacation/PTO days (hourly employees receive a minimum of 120 hours) and 13 paid holidays (vacation days are prorated based on the employee's hire date within the calendar year). Paid sick leave is adjusted based on role and location in accordance with local laws. Detailed information regarding paid sick leave entitlements will be provided to employees upon hiring and may be subject to adjustments based on changes in legislation or company policies.\n\nOur Commitment to Inclusion\nOur journey begins with our people—developing strong talent with diverse backgrounds and perspectives to best serve our consumers around the world and fostering an inclusive environment where everyone feels a true sense of belonging. We are dedicated to ensuring that each individual can be their authentic self, is treated with respect, and is empowered by leadership to contribute meaningfully to our business.\n\nEqual Opportunity Employer\n\nColgate is an equal opportunity employer and all qualified applicants will receive consideration for employment without regard to race, color, religion, gender, gender identity, sexual orientation, national origin, ethnicity, age, disability, marital status, veteran status (United States positions), or any other characteristic protected by law.\n\nReasonable accommodation during the application process is available for persons with disabilities. Please complete this request form should you require accommodation.\n\nFor additional Colgate terms and conditions, please click here .\n\n#LI-Hybrid",
-      "salary": null,
-      "niche": "cpg",
-      "source": "successfactors"
-    },
-    {
-      "id": "colgate-8d4eecd8b2a7621a",
-      "sourceId": "https://jobs.colgate.com/job/Topeka-Packaging-Engineer-InternCo-Op-KS-66601/1432000100/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-      "hash": "8d4eecd8b2a7621a",
-      "company": "Colgate-Palmolive",
-      "companySlug": "colgate",
-      "title": "Packaging Engineer Intern/Co-Op",
-      "department": null,
-      "location": "Topeka, KS, US",
-      "state": "KS",
-      "remote": true,
-      "postedAt": null,
-      "applyUrl": "https://jobs.colgate.com/job/Topeka-Packaging-Engineer-InternCo-Op-KS-66601/1432000100/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-      "description": "No Relocation Assistance Offered\nJob Number #176250 - Topeka, Kansas, United States\n\nWho We Are\n\nColgate-Palmolive Company is a global consumer products company operating in over 200 countries specializing in Oral Care, Personal Care, Home Care, Skin Care, and Pet Nutrition. Our products are trusted in more households than any other brand in the world, making us a household name!\n\nJoin Colgate-Palmolive, a caring, innovative growth company reimagining a healthier future for people, their pets, and our planet. Guided by our core values—Caring, Inclusive, and Courageous—we foster a culture that inspires our people to achieve common goals. Together, let's build a brighter, healthier future for all.\n\nPosition Summary\n\nThe Packaging Engineering Intern/Co-op will support the development, qualification, and implementation of packaging solutions for pet food products at Hill’s Pet Nutrition. This role partners closely with cross-functional teams to deliver consumer-centric packaging that meets performance, quality, cost, and manufacturability requirements.\n\nPrincipal Duties and Responsibilities\n\nSupport packaging project execution\n\n• Assist packaging engineers in driving packaging projects to closure from concept through commercialization. Contribute to project documentation, timelines, and progress updates.\n\n• Support LCA (Life cycle assessment) on packaging solutions and provide recommendations.\n\n• Cross-functional collaboration: Work with Product Development, Marketing,Design, Supply Chain, and other functional groups to identify and develop packaging technologies.\n\n• Help ensure solutions meet key attributes such as cost targets, consumer usage/functionality, manufacturability, and compatibility of materials with product formulations.\n\nTechnical communication and reporting\n\n• Prepare and present clear technical summaries, packaging concepts, test results, and business impact to both technical and non-technical stakeholders.\n\n• Develop written reports, slide presentations, and supporting documentation.\n\nPackaging development, scale-up, and technology transfer\n\n• Support packaging development through pilot and manufacturing scale-up.\n\n• Partner with Quality, Product Development, and manufacturing site teams to: Ensure packaging equipment/material system specifications, functionality, and design are appropriate for intended use.\n\n• Confirm that packaging maintains product integrity and visual appeal under various shipping, handling, and display conditions.\n\nTesting, analysis, and recommendations\n\n• Monitor and/or conduct package testing (e.g., stability, transit, drop, compression, sealing, etc.).\n\n• Analyze test data and prepare reports including conclusions and recommendations for design or process changes.\n\n• Case/cube information, cost estimates, and savings estimates\n\nLaboratory and equipment understanding\n\n• Develop a working knowledge of Packaging Laboratory test equipment and capabilities.\n\n• Learn and apply standard operating procedures for equipment use and data collection.\n\nEducation & Qualifications\n\nCurrently enrolled in a Bachelor’s degree program in:\n\nPackaging Engineering / Packaging Science\n\nMaterials Science\n\nOr a closely related technical field\n\nMinimum GPA : 3.0 (on a 4.0 scale)\n\nStrong analytical, problem-solving, and communication skills\n\nAbility to work effectively in a cross-functional, team-oriented environment\n\nProficiency in Microsoft Office (Excel, PowerPoint, Word); familiarity with CAD or packaging-related software is a plus\n\nCompensation and Benefits\n\nSalary Range\n\n$26.00 - $38.00 USD\n\nPay is determined based on experience, qualifications, and location. Salaried employees may also be eligible for discretionary bonuses, profit-sharing, and long-term incentives for Executive-level roles.\n\nBenefits\n\nSalaried employees enjoy a comprehensive benefits package, including medical, dental, vision, basic life insurance, paid parental leave, disability coverage, and participation in the 401(k) retirement plan with company matching contributions subject to eligibility requirements. Additional benefits include a minimum of 15 vacation/PTO days (hourly employees receive a minimum of 120 hours) and 13 paid holidays (vacation days are prorated based on the employee's hire date within the calendar year). Paid sick leave is adjusted based on role and location in accordance with local laws. Detailed information regarding paid sick leave entitlements will be provided to employees upon hiring and may be subject to adjustments based on changes in legislation or company policies.\n\nOur Commitment to Inclusion\nOur journey begins with our people—developing strong talent with diverse backgrounds and perspectives to best serve our consumers around the world and fostering an inclusive environment where everyone feels a true sense of belonging. We are dedicated to ensuring that each individual can be their authentic self, is treated with respect, and is empowered by leadership to contribute meaningfully to our business.\n\nEqual Opportunity Employer\n\nColgate is an equal opportunity employer and all qualified applicants will receive consideration for employment without regard to race, color, religion, gender, gender identity, sexual orientation, national origin, ethnicity, age, disability, marital status, veteran status (United States positions), or any other characteristic protected by law.\n\nReasonable accommodation during the application process is available for persons with disabilities. Please complete this request form should you require accommodation.\n\nFor additional Colgate terms and conditions, please click here .\n\n#LI-Hybrid",
-      "salary": null,
-      "niche": "cpg",
-      "source": "successfactors"
     }
   ],
   "reports": [
     {
       "company": "Aptar",
       "ats": "successfactors",
-      "scanned": 25,
+      "scanned": 211,
       "classifierPass": 0,
       "kept": 0,
       "fetched": 0,
       "classifierDrops": {
-        "warehouse/ops title": 4,
-        "not a packaging role": 19,
-        "off-target function": 2
+        "not a packaging role": 182,
+        "warehouse/ops title": 12,
+        "off-target function": 13,
+        "high-level leadership": 3,
+        "plant process engineering": 1
       }
     },
     {
       "company": "Autoliv",
       "ats": "teamtailor",
-      "scanned": 51,
+      "scanned": 52,
       "classifierPass": 1,
       "kept": 1,
       "fetched": 1,
       "classifierDrops": {
         "warehouse/ops title": 1,
         "not a packaging role": 43,
-        "plant process engineering": 5,
-        "off-target function": 1
+        "off-target function": 2,
+        "plant process engineering": 5
       }
     },
     {
@@ -774,8 +795,8 @@
       "kept": 1,
       "fetched": 1,
       "classifierDrops": {
-        "not a packaging role": 38,
-        "warehouse/ops title": 5,
+        "not a packaging role": 37,
+        "warehouse/ops title": 6,
         "off-target function": 6
       }
     },
@@ -792,12 +813,13 @@
     {
       "company": "Procter & Gamble",
       "ats": "phenom",
-      "scanned": 146,
+      "scanned": 150,
       "classifierPass": 0,
       "kept": 0,
       "fetched": 0,
       "classifierDrops": {
-        "not a packaging role": 133,
+        "not a packaging role": 131,
+        "high-level leadership": 6,
         "off-target function": 13
       }
     },
@@ -809,7 +831,8 @@
       "kept": 0,
       "fetched": 0,
       "classifierDrops": {
-        "not a packaging role": 10,
+        "not a packaging role": 9,
+        "high-level leadership": 1,
         "warehouse/ops title": 1
       }
     },
@@ -821,11 +844,12 @@
       "kept": 0,
       "fetched": 0,
       "classifierDrops": {
+        "not a packaging role": 62,
+        "off-target function": 52,
         "warehouse/ops title": 3,
-        "not a packaging role": 64,
-        "off-target function": 53,
         "semiconductor/electronics packaging": 1,
-        "plant process engineering": 1
+        "plant process engineering": 1,
+        "high-level leadership": 3
       }
     },
     {
@@ -836,7 +860,8 @@
       "kept": 0,
       "fetched": 0,
       "classifierDrops": {
-        "not a packaging role": 23,
+        "not a packaging role": 22,
+        "high-level leadership": 1,
         "off-target function": 4
       }
     },
@@ -844,50 +869,52 @@
       "company": "Mars",
       "ats": "phenom",
       "scanned": 416,
-      "classifierPass": 7,
-      "kept": 5,
-      "fetched": 7,
+      "classifierPass": 6,
+      "kept": 4,
+      "fetched": 6,
       "classifierDrops": {
-        "not a packaging role": 218,
-        "off-target function": 167,
-        "warehouse/ops title": 24
+        "not a packaging role": 196,
+        "off-target function": 174,
+        "high-level leadership": 17,
+        "warehouse/ops title": 23
       }
     },
     {
       "company": "Ball Corporation",
       "ats": "successfactors",
-      "scanned": 23,
+      "scanned": 26,
       "classifierPass": 0,
       "kept": 0,
       "fetched": 0,
       "classifierDrops": {
         "not a packaging role": 21,
+        "high-level leadership": 1,
+        "off-target function": 1,
+        "plant process engineering": 1,
         "warehouse/ops title": 2
       }
     },
     {
       "company": "Sealed Air",
       "ats": "successfactors",
-      "scanned": 21,
+      "scanned": 0,
       "classifierPass": 0,
       "kept": 0,
       "fetched": 0,
-      "classifierDrops": {
-        "not a packaging role": 19,
-        "warehouse/ops title": 1,
-        "plant process engineering": 1
-      }
+      "classifierDrops": {},
+      "error": "SuccessFactors public JSON not available for Sealed Air"
     },
     {
       "company": "Amcor",
       "ats": "successfactors",
-      "scanned": 30,
+      "scanned": 29,
       "classifierPass": 0,
       "kept": 0,
       "fetched": 0,
       "classifierDrops": {
-        "not a packaging role": 25,
-        "off-target function": 5
+        "not a packaging role": 24,
+        "high-level leadership": 1,
+        "off-target function": 4
       }
     },
     {
@@ -903,12 +930,12 @@
     {
       "company": "Berlin Packaging",
       "ats": "greenhouse",
-      "scanned": 19,
+      "scanned": 20,
       "classifierPass": 0,
       "kept": 0,
       "fetched": 0,
       "classifierDrops": {
-        "not a packaging role": 12,
+        "not a packaging role": 13,
         "warehouse/ops title": 7
       }
     },
@@ -921,7 +948,8 @@
       "fetched": 0,
       "classifierDrops": {
         "not a packaging role": 8,
-        "off-target function": 27
+        "off-target function": 21,
+        "high-level leadership": 6
       }
     },
     {
@@ -940,104 +968,107 @@
     {
       "company": "The Hershey Company",
       "ats": "successfactors",
-      "scanned": 28,
-      "classifierPass": 1,
-      "kept": 1,
-      "fetched": 1,
+      "scanned": 27,
+      "classifierPass": 2,
+      "kept": 2,
+      "fetched": 2,
       "classifierDrops": {
         "not a packaging role": 15,
-        "warehouse/ops title": 3,
-        "off-target function": 9
+        "off-target function": 10
       }
     },
     {
       "company": "Eastman",
       "ats": "successfactors",
-      "scanned": 32,
+      "scanned": 89,
       "classifierPass": 0,
       "kept": 0,
       "fetched": 0,
       "classifierDrops": {
-        "off-target function": 3,
-        "not a packaging role": 26,
-        "warehouse/ops title": 1,
+        "off-target function": 10,
+        "not a packaging role": 75,
+        "warehouse/ops title": 2,
         "plant process engineering": 2
       }
     },
     {
       "company": "Molson Coors",
       "ats": "successfactors",
-      "scanned": 28,
+      "scanned": 224,
       "classifierPass": 1,
       "kept": 1,
       "fetched": 1,
       "classifierDrops": {
-        "not a packaging role": 25,
-        "off-target function": 2
+        "not a packaging role": 179,
+        "high-level leadership": 5,
+        "off-target function": 37,
+        "warehouse/ops title": 1,
+        "semiconductor/electronics packaging": 1
       }
     },
     {
       "company": "Reckitt",
       "ats": "successfactors",
-      "scanned": 28,
-      "classifierPass": 0,
-      "kept": 0,
-      "fetched": 0,
-      "classifierDrops": {
-        "off-target function": 7,
-        "not a packaging role": 20,
-        "warehouse/ops title": 1
-      }
-    },
-    {
-      "company": "E&J Gallo",
-      "ats": "successfactors",
-      "scanned": 34,
+      "scanned": 30,
       "classifierPass": 0,
       "kept": 0,
       "fetched": 0,
       "classifierDrops": {
         "not a packaging role": 26,
-        "off-target function": 8
+        "off-target function": 4
+      }
+    },
+    {
+      "company": "E&J Gallo",
+      "ats": "successfactors",
+      "scanned": 42,
+      "classifierPass": 0,
+      "kept": 0,
+      "fetched": 0,
+      "classifierDrops": {
+        "not a packaging role": 38,
+        "off-target function": 4
       }
     },
     {
       "company": "Colgate-Palmolive",
       "ats": "successfactors",
-      "scanned": 25,
-      "classifierPass": 1,
-      "kept": 1,
-      "fetched": 1,
+      "scanned": 530,
+      "classifierPass": 6,
+      "kept": 4,
+      "fetched": 6,
       "classifierDrops": {
-        "not a packaging role": 21,
-        "off-target function": 2,
-        "warehouse/ops title": 1
+        "not a packaging role": 458,
+        "off-target function": 44,
+        "high-level leadership": 13,
+        "plant process engineering": 2,
+        "warehouse/ops title": 6,
+        "semiconductor/electronics packaging": 1
       }
     },
     {
       "company": "Perrigo",
       "ats": "successfactors",
-      "scanned": 27,
+      "scanned": 26,
       "classifierPass": 0,
       "kept": 0,
       "fetched": 0,
       "classifierDrops": {
         "not a packaging role": 24,
-        "plant process engineering": 2,
+        "plant process engineering": 1,
         "warehouse/ops title": 1
       }
     },
     {
       "company": "Ford",
       "ats": "talentbrew",
-      "scanned": 38,
+      "scanned": 39,
       "classifierPass": 1,
       "kept": 1,
       "fetched": 1,
       "classifierDrops": {
-        "semiconductor/electronics packaging": 3,
-        "not a packaging role": 33,
-        "plant process engineering": 1
+        "semiconductor/electronics packaging": 2,
+        "not a packaging role": 36
       }
     },
     {
@@ -1048,46 +1079,47 @@
       "kept": 0,
       "fetched": 0,
       "classifierDrops": {
-        "off-target function": 4,
-        "not a packaging role": 19
+        "off-target function": 5,
+        "not a packaging role": 18
       }
     },
     {
       "company": "Zimmer Biomet",
       "ats": "phenom",
-      "scanned": 356,
+      "scanned": 351,
       "classifierPass": 1,
       "kept": 0,
       "fetched": 1,
       "classifierDrops": {
-        "not a packaging role": 223,
-        "off-target function": 130,
-        "warehouse/ops title": 2
+        "not a packaging role": 213,
+        "off-target function": 122,
+        "warehouse/ops title": 2,
+        "high-level leadership": 13
       }
     },
     {
       "company": "Sargento",
       "ats": "phenom",
-      "scanned": 24,
+      "scanned": 23,
       "classifierPass": 1,
       "kept": 1,
       "fetched": 1,
       "classifierDrops": {
         "not a packaging role": 16,
         "warehouse/ops title": 1,
-        "off-target function": 6
+        "off-target function": 5
       }
     },
     {
       "company": "Amway",
       "ats": "successfactors",
-      "scanned": 21,
+      "scanned": 26,
       "classifierPass": 0,
       "kept": 0,
       "fetched": 0,
       "classifierDrops": {
-        "off-target function": 1,
-        "not a packaging role": 20
+        "not a packaging role": 25,
+        "off-target function": 1
       }
     },
     {
@@ -1106,25 +1138,25 @@
     {
       "company": "General Mills",
       "ats": "workday",
-      "scanned": 90,
-      "classifierPass": 4,
+      "scanned": 92,
+      "classifierPass": 3,
       "kept": 1,
-      "fetched": 4,
+      "fetched": 3,
       "classifierDrops": {
         "off-target function": 6,
-        "not a packaging role": 78,
-        "warehouse/ops title": 2
+        "not a packaging role": 80,
+        "warehouse/ops title": 3
       }
     },
     {
       "company": "Sonoco",
       "ats": "workday",
-      "scanned": 83,
+      "scanned": 82,
       "classifierPass": 0,
       "kept": 0,
       "fetched": 0,
       "classifierDrops": {
-        "not a packaging role": 70,
+        "not a packaging role": 69,
         "off-target function": 4,
         "warehouse/ops title": 4,
         "plant process engineering": 5
@@ -1140,21 +1172,23 @@
       "classifierDrops": {
         "off-target function": 17,
         "semiconductor/electronics packaging": 4,
-        "not a packaging role": 39,
-        "warehouse/ops title": 1
+        "not a packaging role": 38,
+        "warehouse/ops title": 1,
+        "high-level leadership": 1
       }
     },
     {
       "company": "Kenvue",
       "ats": "workday",
-      "scanned": 57,
-      "classifierPass": 2,
+      "scanned": 54,
+      "classifierPass": 1,
       "kept": 0,
-      "fetched": 2,
+      "fetched": 1,
       "classifierDrops": {
-        "not a packaging role": 49,
+        "not a packaging role": 42,
         "plant process engineering": 1,
-        "off-target function": 5
+        "off-target function": 5,
+        "high-level leadership": 5
       }
     },
     {
@@ -1166,21 +1200,23 @@
       "fetched": 5,
       "classifierDrops": {
         "warehouse/ops title": 17,
-        "not a packaging role": 40,
-        "off-target function": 7
+        "not a packaging role": 38,
+        "off-target function": 7,
+        "high-level leadership": 2
       }
     },
     {
       "company": "Conagra Brands",
       "ats": "workday",
-      "scanned": 78,
+      "scanned": 81,
       "classifierPass": 1,
       "kept": 1,
       "fetched": 1,
       "classifierDrops": {
-        "off-target function": 4,
-        "warehouse/ops title": 18,
-        "not a packaging role": 50,
+        "off-target function": 5,
+        "warehouse/ops title": 17,
+        "not a packaging role": 52,
+        "high-level leadership": 1,
         "plant process engineering": 5
       }
     },
@@ -1192,8 +1228,9 @@
       "kept": 3,
       "fetched": 3,
       "classifierDrops": {
-        "not a packaging role": 117,
-        "warehouse/ops title": 26,
+        "warehouse/ops title": 27,
+        "not a packaging role": 111,
+        "high-level leadership": 5,
         "plant process engineering": 1,
         "off-target function": 11
       }
@@ -1208,33 +1245,35 @@
       "classifierDrops": {
         "warehouse/ops title": 7,
         "off-target function": 1,
-        "not a packaging role": 32
+        "not a packaging role": 27,
+        "high-level leadership": 5
       }
     },
     {
       "company": "SC Johnson",
       "ats": "workday",
-      "scanned": 48,
+      "scanned": 45,
       "classifierPass": 3,
       "kept": 1,
       "fetched": 3,
       "classifierDrops": {
-        "not a packaging role": 36,
-        "off-target function": 7,
-        "warehouse/ops title": 2
+        "not a packaging role": 35,
+        "off-target function": 7
       }
     },
     {
       "company": "J.M. Smucker",
       "ats": "workday",
-      "scanned": 40,
+      "scanned": 41,
       "classifierPass": 0,
       "kept": 0,
       "fetched": 0,
       "classifierDrops": {
-        "not a packaging role": 33,
+        "not a packaging role": 32,
+        "plant process engineering": 1,
         "warehouse/ops title": 2,
-        "off-target function": 5
+        "off-target function": 5,
+        "high-level leadership": 1
       }
     },
     {
@@ -1245,8 +1284,9 @@
       "kept": 0,
       "fetched": 0,
       "classifierDrops": {
-        "not a packaging role": 50,
-        "warehouse/ops title": 11,
+        "warehouse/ops title": 12,
+        "not a packaging role": 47,
+        "high-level leadership": 2,
         "off-target function": 2
       }
     },
@@ -1283,8 +1323,8 @@
       "kept": 0,
       "fetched": 1,
       "classifierDrops": {
-        "not a packaging role": 77,
-        "off-target function": 1
+        "not a packaging role": 72,
+        "off-target function": 6
       }
     },
     {
@@ -1295,114 +1335,119 @@
       "kept": 3,
       "fetched": 3,
       "classifierDrops": {
-        "not a packaging role": 68,
-        "warehouse/ops title": 5,
-        "plant process engineering": 3,
-        "off-target function": 3
+        "not a packaging role": 69,
+        "off-target function": 3,
+        "warehouse/ops title": 4,
+        "plant process engineering": 3
       }
     },
     {
       "company": "Unilever",
       "ats": "workday",
-      "scanned": 50,
+      "scanned": 48,
       "classifierPass": 2,
       "kept": 0,
       "fetched": 2,
       "classifierDrops": {
         "warehouse/ops title": 5,
-        "off-target function": 5,
-        "not a packaging role": 37,
+        "off-target function": 4,
+        "not a packaging role": 36,
         "plant process engineering": 1
       }
     },
     {
       "company": "Johnson & Johnson",
       "ats": "workday",
-      "scanned": 123,
-      "classifierPass": 2,
+      "scanned": 119,
+      "classifierPass": 1,
       "kept": 1,
-      "fetched": 2,
+      "fetched": 1,
       "classifierDrops": {
-        "not a packaging role": 101,
-        "plant process engineering": 3,
-        "off-target function": 17
+        "not a packaging role": 93,
+        "plant process engineering": 2,
+        "high-level leadership": 7,
+        "off-target function": 16
       }
     },
     {
       "company": "Abbott",
       "ats": "workday",
-      "scanned": 83,
-      "classifierPass": 5,
-      "kept": 2,
-      "fetched": 5,
+      "scanned": 81,
+      "classifierPass": 4,
+      "kept": 1,
+      "fetched": 4,
       "classifierDrops": {
-        "off-target function": 8,
+        "high-level leadership": 1,
+        "off-target function": 9,
         "not a packaging role": 64,
-        "warehouse/ops title": 6
+        "warehouse/ops title": 3
       }
     },
     {
       "company": "Pfizer",
-      "ats": "workday",
-      "scanned": 64,
-      "classifierPass": 0,
-      "kept": 0,
-      "fetched": 0,
-      "classifierDrops": {
-        "not a packaging role": 63,
-        "off-target function": 1
-      }
-    },
-    {
-      "company": "Baxter",
       "ats": "workday",
       "scanned": 70,
       "classifierPass": 0,
       "kept": 0,
       "fetched": 0,
       "classifierDrops": {
-        "off-target function": 2,
-        "not a packaging role": 57,
-        "warehouse/ops title": 11
+        "not a packaging role": 51,
+        "high-level leadership": 19
+      }
+    },
+    {
+      "company": "Baxter",
+      "ats": "workday",
+      "scanned": 74,
+      "classifierPass": 0,
+      "kept": 0,
+      "fetched": 0,
+      "classifierDrops": {
+        "off-target function": 1,
+        "not a packaging role": 56,
+        "high-level leadership": 2,
+        "warehouse/ops title": 15
       }
     },
     {
       "company": "Stryker",
       "ats": "workday",
-      "scanned": 85,
+      "scanned": 84,
       "classifierPass": 1,
       "kept": 0,
       "fetched": 1,
       "classifierDrops": {
-        "not a packaging role": 67,
-        "off-target function": 16,
+        "not a packaging role": 65,
+        "off-target function": 17,
         "warehouse/ops title": 1
       }
     },
     {
       "company": "Catalent",
       "ats": "workday",
-      "scanned": 60,
+      "scanned": 58,
       "classifierPass": 0,
       "kept": 0,
       "fetched": 0,
       "classifierDrops": {
         "warehouse/ops title": 3,
-        "plant process engineering": 1,
-        "not a packaging role": 53,
+        "plant process engineering": 2,
+        "not a packaging role": 45,
+        "high-level leadership": 5,
         "off-target function": 3
       }
     },
     {
       "company": "Tyson Foods",
       "ats": "workday",
-      "scanned": 31,
+      "scanned": 28,
       "classifierPass": 0,
       "kept": 0,
       "fetched": 0,
       "classifierDrops": {
-        "not a packaging role": 24,
-        "off-target function": 7
+        "not a packaging role": 19,
+        "off-target function": 8,
+        "high-level leadership": 1
       }
     },
     {
@@ -1413,7 +1458,8 @@
       "kept": 0,
       "fetched": 0,
       "classifierDrops": {
-        "not a packaging role": 33,
+        "not a packaging role": 32,
+        "high-level leadership": 1,
         "off-target function": 2,
         "semiconductor/electronics packaging": 1
       }
@@ -1421,41 +1467,41 @@
     {
       "company": "Target",
       "ats": "workday",
-      "scanned": 53,
+      "scanned": 52,
       "classifierPass": 0,
       "kept": 0,
       "fetched": 0,
       "classifierDrops": {
         "not a packaging role": 47,
-        "off-target function": 4,
+        "off-target function": 3,
         "warehouse/ops title": 2
       }
     },
     {
       "company": "CHEP",
       "ats": "workday",
-      "scanned": 32,
+      "scanned": 33,
       "classifierPass": 0,
       "kept": 0,
       "fetched": 0,
       "classifierDrops": {
-        "not a packaging role": 22,
+        "not a packaging role": 23,
         "off-target function": 10
       }
     },
     {
       "company": "Thermo Fisher Scientific",
       "ats": "workday",
-      "scanned": 530,
-      "classifierPass": 11,
-      "kept": 7,
-      "fetched": 11,
+      "scanned": 535,
+      "classifierPass": 10,
+      "kept": 6,
+      "fetched": 10,
       "classifierDrops": {
-        "not a packaging role": 476,
+        "semiconductor/electronics packaging": 2,
+        "not a packaging role": 465,
+        "high-level leadership": 17,
         "warehouse/ops title": 3,
-        "off-target function": 38,
-        "semiconductor/electronics packaging": 1,
-        "plant process engineering": 1
+        "off-target function": 38
       }
     },
     {
@@ -1466,9 +1512,10 @@
       "kept": 0,
       "fetched": 0,
       "classifierDrops": {
-        "not a packaging role": 86,
-        "off-target function": 7,
+        "not a packaging role": 78,
+        "off-target function": 8,
         "plant process engineering": 3,
+        "high-level leadership": 7,
         "warehouse/ops title": 3
       }
     },
@@ -1486,27 +1533,29 @@
     {
       "company": "Edwards Lifesciences",
       "ats": "workday",
-      "scanned": 41,
+      "scanned": 42,
       "classifierPass": 1,
       "kept": 1,
       "fetched": 1,
       "classifierDrops": {
-        "packaging as commodity/category scope": 3,
-        "not a packaging role": 35,
+        "not a packaging role": 34,
+        "packaging as commodity/category scope": 2,
+        "high-level leadership": 3,
         "off-target function": 2
       }
     },
     {
       "company": "Medtronic",
       "ats": "workday",
-      "scanned": 74,
+      "scanned": 75,
       "classifierPass": 2,
       "kept": 1,
       "fetched": 2,
       "classifierDrops": {
-        "not a packaging role": 68,
+        "not a packaging role": 63,
+        "high-level leadership": 4,
         "plant process engineering": 1,
-        "off-target function": 3
+        "off-target function": 5
       }
     },
     {
@@ -1517,7 +1566,8 @@
       "kept": 0,
       "fetched": 0,
       "classifierDrops": {
-        "not a packaging role": 10
+        "not a packaging role": 9,
+        "high-level leadership": 1
       }
     }
   ]
