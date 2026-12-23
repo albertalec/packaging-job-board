@@ -96,7 +96,11 @@ const RESILIENCE_NOISE =
   /\b(?:site reliability|\bsre\b|chaos engineering|product resilience|brand resilience|application resilience|platform resilience|service resilience|reliability engineering|customer resilienc[ey]|data scientist|resiliency intelligence|ai resilienc[ey]|software engineer[\w\s,/-]{0,40}resilienc|resilienc[\w\s,/-]{0,40}software engineer|data engineer[\w\s,()/-]{0,50}resilienc|resilienc[\w\s,()/-]{0,50}data engineer|cloud operations resilienc|product simplification[\w\s,&/-]{0,40}resilienc)/i;
 
 const CONTINUITY_SIGNAL =
-  /\b(business continuity|continuity of (?:operations|business)|cob\b|bcm\b|disaster recovery|\bdr\b|bc\/dr|bcdr|crisis management|emergency management|it continuity|technology continuity|recovery manager|continuity manager|continuity planner|resilience engineer|resilience manager|resilience architect|dr architect|bcp\b|crisis response|operational resilienc[ey]|enterprise resilienc[ey]|global business resilienc[ey]|business(?:\s*(?:[&+/]|and)\s*\w+)?\s+resilienc[ey]|technology resilienc[ey]|organizational resilienc[ey]|operations resilienc[ey]|cyber resilienc[ey]|resiliency)\b/i;
+  /\b(business continuity|continuity of (?:operations|business)|cob\b|bcm\b|disaster recovery|bc\/dr|bcdr|crisis management|emergency management|it continuity|technology continuity|recovery manager|continuity manager|continuity planner|resilience engineer|resilience manager|resilience architect|dr architect|bcp\b|crisis response|operational resilienc[ey]|enterprise resilienc[ey]|global business resilienc[ey]|business(?:\s*(?:[&+/]|and)\s*\w+)?\s+resilienc[ey]|technology resilienc[ey]|organizational resilienc[ey]|operations resilienc[ey]|cyber resilienc[ey]|resiliency)\b/i;
+
+/** Retail bank branch leadership — not BCM/DR. Street suffix "Dr." is not disaster recovery. */
+const RETAIL_BRANCH =
+  /\b(branch manager|branch director|personal banker|relationship banker|teller)\b/i;
 
 const CORE_ROLE =
   /\b(business continuity|continuity of (?:operations|business)|disaster recovery|operational resilienc[ey]|enterprise resilienc[ey]|global business resilienc[ey]|business(?:\s*(?:[&+/]|and)\s*\w+)?\s+resilienc[ey]|technology resilienc[ey]|organizational resilienc[ey]|operations resilienc[ey]|cyber resilienc[ey]|crisis management|emergency (?:management|preparedness)|it continuity|technology continuity|recovery manager|continuity manager|continuity planner|bcm (?:manager|director|analyst|coordinator|specialist|lead)|bc\/dr|bcdr|resilienc[ey] (?:engineer|manager|director|architect|lead|analyst|specialist|advisor|risk|governance|program)|dr (?:architect|engineer|manager|director|lead|specialist|analyst|coordinator)|crisis (?:manager|director|lead|specialist|response)|continuity of business)\b/i;
@@ -143,6 +147,9 @@ export function classifyBusinessContinuityJob(input: {
   }
   if (OFF_TARGET.test(title) && !CONTINUITY_SIGNAL.test(title)) {
     return { keep: false, reason: "off-target function" };
+  }
+  if (RETAIL_BRANCH.test(title) && !CONTINUITY_SIGNAL.test(title)) {
+    return { keep: false, reason: "retail branch banking" };
   }
   if (CORE_ROLE.test(title)) {
     return { keep: true, reason: "BCM/DR role match" };
