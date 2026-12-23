@@ -79,6 +79,16 @@ describe("classifyBusinessContinuityJob", () => {
     }
   });
 
+  it("drops retail branch manager titles even when the street suffix is Dr.", () => {
+    const result = classifyBusinessContinuityJob({
+      title: "Branch Manager - New Build - Airport & Office Park Dr. - Mobile, AL",
+      description:
+        "Deliver exceptional client and employee experience as a Branch Manager, embodying our commitment to hospitality and care.",
+    });
+    assert.equal(result.keep, false);
+    assert.equal(result.reason, "retail branch banking");
+  });
+
   it("drops software application packaging", () => {
     const result = classifyBusinessContinuityJob({
       title: "Application Packaging Engineer",
